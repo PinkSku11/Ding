@@ -720,6 +720,56 @@ rm -f "$SUPPORT/alarms.json"
 [ "$TEST_OK" = 1 ] || fail "test run"
 
 echo
+echo "== Battery: what Ding uses while it waits for its alarms (2 minutes, nothing ringing)"
+echo "Mac: $(sysctl -n machdep.cpu.brand_string 2>/dev/null) ($(uname -m)), $(sysctl -n hw.ncpu) cores"
+# A day's alarms, none of which rings in the next hour.
+python3 - "$SUPPORT/alarms.json" <<'PY'
+import json, sys, time
+lt = time.localtime()
+now = lt.tm_hour * 60 + lt.tm_min
+later = lambda m: (now + m) % 1440
+alarms = [
+    dict(name="Water break", kind="repeating", fromMinute=later(60), untilMinute=later(300), every=15, everyUnit="minutes"),
+    dict(name="Stretch", kind="repeating", fromMinute=later(75), untilMinute=later(400), every=1, everyUnit="hours"),
+    dict(name="Medicine", kind="once", timeMinute=later(120)),
+]
+full = []
+for i, a in enumerate(alarms):
+    alarm = dict(id=f"5E5E5E5E-0000-4000-8000-00000000000{i + 1}", isOn=True, kind="repeating", fromMinute=0,
+                 untilMinute=0, every=15, everyUnit="minutes", timeMinute=0, days=[1, 2, 3, 4, 5, 6, 7],
+                 sound="Glass", plays=1, playUnit="times", volume=0.5, ringWhenMuted=False, keepAwake=False)
+    alarm.update(a)
+    full.append(alarm)
+json.dump(full, open(sys.argv[1], "w"))
+PY
+pkill -x Ding 2>/dev/null; sleep 1
+open -n "$APP"
+sleep 15     # let it settle after starting
+PID=$(pgrep -x Ding | head -n 1)
+if [ -n "$PID" ]; then
+    vmmap --summary "$PID" 2>/dev/null | grep -E "^Code Type|^Physical footprint:" || true
+    START=$(date +%s); CPU_START=$(ps -o time= -p "$PID")
+    sudo powermetrics --samplers tasks --show-process-energy -i 60000 -n 2 > /tmp/ding-power.txt 2>&1 || true
+    END=$(date +%s); CPU_END=$(ps -o time= -p "$PID")
+    grep -E "^Name|^Ding |^ControlCenter |^Finder |^Dock " /tmp/ding-power.txt || tail -n 5 /tmp/ding-power.txt
+    python3 - "$CPU_START" "$CPU_END" "$START" "$END" <<'PY'
+import sys
+def seconds(t):   # ps time: [[hh:]mm:]ss.cc
+    total = 0.0
+    for part in t.strip().split(":"):
+        total = total * 60 + float(part)
+    return total
+used = seconds(sys.argv[2]) - seconds(sys.argv[1])
+span = int(sys.argv[4]) - int(sys.argv[3])
+print(f"CPU time used in {span} s: {used:.2f} s, {100 * used / span:.3f}% of one core")
+PY
+else
+    echo "Ding isn't running, so nothing was measured"
+fi
+pkill -x Ding 2>/dev/null; sleep 1
+rm -f "$SUPPORT/alarms.json"
+
+echo
 echo "== Making Ding.dmg"
 STAGE="$WORK/dmg"
 mkdir -p "$STAGE"
