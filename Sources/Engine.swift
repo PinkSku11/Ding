@@ -31,12 +31,17 @@ final class Engine: NSObject {
 
     var onStateChange: (() -> Void)?
 
-    private var ticker: Timer?   // once a second
     private var due: [UUID: Date] = [:]
     private var snoozes: [UUID: Date] = [:]   // snoozed alarms and when each rings again
     private var napBlocker: NSObjectProtocol?
     private var sleepBlocker: NSObjectProtocol?
-    private var ticks = 0
+
+    /// Set for the next ring, so Ding sleeps until then. It goes by the clock on the wall, so it still comes on
+    /// time after the Mac has slept.
+    private let ringTimer = DispatchSource.makeTimerSource(queue: DispatchQueue(label: "Ding ring timer"))
+    private var ringTimerSetFor: Date?
+    /// A check twice a minute besides, as a safety net: it also keeps "Keep Mac awake" up to date.
+    private var heartbeat: Timer?
 
     private override init() {
         super.init()
@@ -48,15 +53,23 @@ final class Engine: NSObject {
             options: .userInitiatedAllowingIdleSystemSleep,
             reason: "Ding keeps time for your alarms")
 
-        loadSnoozes()
-        recompute()
+        ringTimer.setEventHandler {
+            // Over to the main thread, in a way that still gets through while a menu is open.
+            RunLoop.main.perform(inModes: [.common]) { Engine.shared.tick() }
+            CFRunLoopWakeUp(CFRunLoopGetMain())
+        }
+        ringTimer.schedule(wallDeadline: .distantFuture)
+        ringTimer.activate()
 
-        let ticker = Timer(timeInterval: 1, repeats: true) { [weak self] _ in
+        loadSnoozes()
+        recompute()   // sets the ring timer too
+
+        let heartbeat = Timer(timeInterval: 30, repeats: true) { [weak self] _ in
             self?.tick()
         }
-        ticker.tolerance = 0.2
-        RunLoop.main.add(ticker, forMode: .common)
-        self.ticker = ticker
+        heartbeat.tolerance = 5   // lets macOS fold it in with other work
+        RunLoop.main.add(heartbeat, forMode: .common)
+        self.heartbeat = heartbeat
 
         let center = NotificationCenter.default
         center.addObserver(self, selector: #selector(clockChanged), name: .NSSystemClockDidChange, object: nil)
@@ -67,6 +80,27 @@ final class Engine: NSObject {
             DistributedNotificationCenter.default().addObserver(self, selector: #selector(clockChanged),
                                                                 name: NSNotification.Name(name), object: nil)
         }
+        // Waking from sleep: catch up at once, as Ding did when it checked the clock every second.
+        NSWorkspace.shared.notificationCenter.addObserver(self, selector: #selector(didWake),
+                                                          name: NSWorkspace.didWakeNotification, object: nil)
+    }
+
+    @objc private func didWake() {
+        tick()
+    }
+
+    /// Sets the ring timer for the next ring, of an alarm that's on or of a snooze.
+    private func schedule() {
+        let now = Date()
+        let times = AlarmStore.shared.alarms.filter(\.isOn).compactMap { due[$0.id] } + snoozes.values
+        var fire = times.min() ?? .distantFuture
+        if fire <= now {
+            fire = now.addingTimeInterval(1)   // due already but not handled yet: in a second, as before
+        }
+        guard fire != ringTimerSetFor else { return }
+        ringTimerSetFor = fire
+        ringTimer.schedule(wallDeadline: fire == .distantFuture ? .distantFuture : DispatchWallTime(date: fire),
+                           leeway: .milliseconds(100))
     }
 
     /// The clock, the time zone, the region or the 24-hour switch changed: work out the times on screen and the
@@ -102,6 +136,7 @@ final class Engine: NSObject {
             snoozes = snoozes.filter { ids.contains($0.key) }
             saveSnoozes()
         }
+        schedule()
         updateKeepAwake(now)
         onStateChange?()
     }
@@ -142,6 +177,7 @@ final class Engine: NSObject {
         let time = Date().addingTimeInterval(snoozeLength(minutes))
         snoozes[id] = time
         saveSnoozes()
+        schedule()
         RingLog.write("snooze \(id.uuidString) for \(minutes) min until \(time.timeIntervalSince1970)")
         updateKeepAwake(Date())
         onStateChange?()
@@ -151,6 +187,7 @@ final class Engine: NSObject {
     func cancelSnooze(_ id: UUID) {
         guard snoozes.removeValue(forKey: id) != nil else { return }
         saveSnoozes()
+        schedule()
         updateKeepAwake(Date())
         onStateChange?()
     }
@@ -223,10 +260,8 @@ final class Engine: NSObject {
             Notifier.shared.postMissed(ring, now: now)
         }
 
-        ticks += 1
-        if changed || ticks % 30 == 0 {
-            updateKeepAwake(now)
-        }
+        schedule()
+        updateKeepAwake(now)
         if changed {
             onStateChange?()
         }
@@ -246,5 +281,13 @@ final class Engine: NSObject {
             ProcessInfo.processInfo.endActivity(token)
             sleepBlocker = nil
         }
+    }
+}
+
+private extension DispatchWallTime {
+    init(date: Date) {
+        let seconds = date.timeIntervalSince1970
+        let whole = seconds.rounded(.down)
+        self.init(timespec: timespec(tv_sec: Int(whole), tv_nsec: Int((seconds - whole) * 1_000_000_000)))
     }
 }
