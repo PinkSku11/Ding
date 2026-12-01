@@ -1,0 +1,77 @@
+1796139045.531959 picked Glass (was Glass)
+1796139045.607314 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+1796139045.607905 volume saved 0.30 muted false
+1796139045.677918 preview played sound Glass volume 0.80 plays 2 times
+1796139049.061796 player finished ok after 3.38s 
+1796139049.062206 preview stopped (it ended) after 3.38s
+1796139049.064217 volume restored 0.30
+1796139049.2775989 picked Hero (was Glass)
+1796139049.284662 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+1796139049.285281 volume saved 0.30 muted false
+1796139049.303492 preview played sound Hero volume 0.80 plays 2 times
+1796139051.503487 player finished ok after 2.20s 
+1796139051.5038629 preview stopped (it ended) after 2.20s
+1796139051.5067239 volume restored 0.30
+1796139053.675132 picked Morse (was Hero)
+1796139053.684188 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+1796139053.685534 volume saved 0.30 muted false
+1796139053.715699 preview played sound Morse volume 0.80 plays 2 times
+1796139055.198577 player finished ok after 1.48s 
+1796139055.198834 preview stopped (it ended) after 1.48s
+1796139055.2007232 volume restored 0.30
+1796139055.818187 picked Ping (was Morse)
+1796139055.826139 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+1796139055.827605 volume saved 0.30 muted false
+1796139055.84939 preview played sound Ping volume 0.80 plays 2 times
+1796139058.815824 picked Pop (was Ping)
+1796139058.816206 preview stopped (a new one started) after 2.97s
+1796139058.831675 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+1796139058.8319678 volume kept 0.30
+1796139058.8460522 preview played sound Pop volume 0.80 plays 2 times
+1796139061.2144709 picked Purr (was Pop)
+1796139061.2152681 preview stopped (a new one started) after 2.37s
+1796139061.235043 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+1796139061.235293 volume kept 0.30
+1796139061.2589831 preview played sound Purr volume 0.80 plays 2 times
+1796139062.856776 player finished ok after 1.60s 
+1796139062.85718 preview stopped (it ended) after 1.60s
+1796139062.858031 volume restored 0.30
+1796139063.348664 picked Sosumi (was Purr)
+1796139063.3532438 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+1796139063.353903 volume saved 0.30 muted false
+1796139063.369122 preview played sound Sosumi volume 0.80 plays 2 times
+1796139065.711092 slider pressed at 0.80
+1796139066.52628 player finished ok after 3.16s 
+1796139066.526834 preview stopped (it ended) after 3.16s
+1796139066.528919 volume restored 0.30
+1796139066.545022 slider let go at 0.22
+1796139066.54826 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.22105263
+1796139066.548787 volume saved 0.30 muted false
+1796139066.5690289 preview played sound Sosumi volume 0.22 plays 1 times
+1796139068.191926 player finished ok after 1.62s 
+1796139068.192387 preview stopped (it ended) after 1.62s
+1796139068.194222 volume restored 0.30
+1796139068.920033 slider pressed at 0.22
+1796139070.0450602 slider let go at 0.64
+1796139070.0530329 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.6421053
+1796139070.054173 volume saved 0.30 muted false
+1796139070.079864 preview played sound Sosumi volume 0.64 plays 1 times
+1796139071.702524 player finished ok after 1.62s 
+1796139071.7029681 preview stopped (it ended) after 1.62s
+1796139071.705634 volume restored 0.30
+1796139072.3023229 slider pressed at 0.64
+1796139072.4558182 slider let go at 0.49
+1796139072.4606209 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.49473685
+1796139072.4611459 volume saved 0.30 muted false
+1796139072.4790401 preview played sound Sosumi volume 0.49 plays 1 times
+1796139074.1001549 player finished ok after 1.62s 
+1796139074.100544 preview stopped (it ended) after 1.62s
+1796139074.1025949 volume restored 0.30
+1796139075.039531 slider pressed at 0.49
+1796139076.031955 slider let go at 0.02
+1796139076.040125 sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.021052632
+1796139076.040841 volume saved 0.30 muted false
+1796139076.05233 preview played sound Sosumi volume 0.02 plays 1 times
+1796139077.6769152 player finished ok after 1.62s 
+1796139077.677243 preview stopped (it ended) after 1.62s
+1796139077.6784701 volume restored 0.30

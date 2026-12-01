@@ -1,0 +1,435 @@
+== Machine
+ProductName:		macOS
+ProductVersion:		26.7.2
+BuildVersion:		25G332
+Xcode 26.6
+Build version 17F113
+SDK 26.5
+swift-driver version: 1.148.6 Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+
+== Compiling for arm64
+
+== Compiling for x86_64
+
+== Scheduling tests
+118 of 118 checks passed
+
+== Putting Ding.app together
+/Users/runner/work/Ding/Ding/src/.ci-work/Ding.app/Contents/Info.plist: OK
+/Users/runner/work/Ding/Ding/src/.ci-work/Ding.app: replacing existing signature
+/Users/runner/work/Ding/Ding/src/.ci-work/Ding.app: valid on disk
+/Users/runner/work/Ding/Ding/src/.ci-work/Ding.app: satisfies its Designated Requirement
+Architectures in the fat file: /Users/runner/work/Ding/Ding/src/.ci-work/Ding.app/Contents/MacOS/Ding are: x86_64 arm64 
+2.4M	/Users/runner/work/Ding/Ding/src/.ci-work/Ding.app
+
+== Test run, with screenshots
+OK: menu
+OK: editor
+OK: new-alarm
+OK: new-from-menu
+OK: menu-light
+OK: options
+
+== Opening Ding again while it runs (as a click on its notification does): macOS gets its answer at once,
+   and the alarm list shows, without the options
+The build before this one: answered after 0.1 s (exit 0) 
+This build: answered after 0.1 s (exit 0) 
+pressed escape
+OK: opening Ding again is answered at once, and the list still shows
+
+== Switch test: film the menu while an alarm is switched off
+clicked at 965.0 120.0
+-rw-------  1 runner  staff  6445 Dec  1 15:20 /Users/runner/work/Ding/Ding/src/out/switch.mov
+
+== Click test: another app in front; open the editor, close it, open it again, then use it
+Front app while the editor is open: Finder
+triple-clicked at 960.0 101.0
+typed 'Morning stretch'
+clicked at 958.0 144.0
+pressed return
+Saved by typing and pressing Return: name 'Morning stretch', rings once
+
+== Arrows in the editor: From, Until, Every and Play sound; then typing, Tab and Return
+1796138430.832926 arrows From 969 176 13 22
+1796138430.836053 arrows Until 969 216 13 22
+1796138430.83654 arrows Every 879 257 13 22
+1796138430.837029 arrows Play_sound 879 389 13 22
+clicked at 975.0 182.0
+clicked at 975.0 232.0
+clicked at 885.0 263.0
+clicked at 885.0 263.0
+clicked at 885.0 405.0
+clicked at 885.0 395.0
+clicked at 885.0 395.0
+pressed return
+After the arrows: from 600, until 1320, every 17, plays 3
+OK: the arrows moved the hours and the numbers by one
+Where the arrows were each time: {'From': [('969', '176', '13', '22')], 'Until': [('969', '216', '13', '22')], 'Every': [('879', '257', '13', '22')], 'Play_sound': [('879', '389', '13', '22')]}
+OK: no box moved, even when 'time' became 'times'
+triple-clicked at 859.0 268.0
+typed '2x0'
+pressed tab
+typed '5'
+pressed up
+pressed return
+After typing: every 20, plays 6
+OK: typing, Tab to the next box and the up arrow key work
+-- a time typed into From, then the minutes stepped with the up arrow key and the arrows
+triple-clicked at 949.0 187.0
+typed '7:45'
+pressed up
+clicked at 975.0 182.0
+pressed tab
+-- the pointer over the arrows and over the text
+moved to 885.0 263.0
+moved to 859.0 268.0
+moved to 975.0 222.0
+pressed return
+After typing a time: from 467, until 1320
+OK: a typed time counts, and with the cursor in the minutes the key and the arrows change the minutes
+
+== Done in the editor opened from the list: the list comes back
+clicked at 760.0 121.0
+pressed escape
+moved to 760.0 160.0
+clicked at 760.0 121.0
+pressed return
+pressed escape
+    0.00 s  list shown | Next: Water break at 3:30 PM
+    6.42 s  editor done, back to the list
+    6.67 s  list shown | Next: Water break at 3:30 PM
+   12.68 s  editor done, back to the list
+   12.94 s  list shown | Next: Water break at 3:30 PM
+OK: after Escape and after Save, the list came back
+OK: empty
+
+== Ring test: an alarm set two minutes ahead should ring on time
+Alarm due at minute 923 of the day; waiting...
+OK: ringing
+
+== Live test: real alarms over the next few minutes
+First ring at 1796138640, waiting 374 s
+Output and volume for the first ring: to Apple_Virtual_Sound_Device worn false level 0.3
+  Every minute  due +0 min, started  0.1 s after, sound played
+  Every minute  due +1 min, started  0.1 s after, sound played
+  Every minute  due +2 min, started  0.1 s after, sound played
+  Every minute  due +3 min, started  0.1 s after, sound played
+  Every minute  due +4 min, started  0.1 s after, sound played
+  One-off       due +1 min, started  1.9 s after, sound played
+  The one-off was snoozed with the Snooze 15 min button: snooze for 15 min
+  Snoozed       due 63 s after its first ring, started  0.2 s after, sound played
+  Same minute   due +2 min, started  1.8 s after, sound played
+  After a snooze due +1 min, started  3.4 s after, sound played
+  Silent        due +3 min, started  1.8 s after, sound silent
+  Long sound    due +4 min, started  1.9 s after, sound played
+  Long sound    due +5 min while still playing: let the first finish
+  Notifications left in Notification Center: ['Same minute']; cleared: ['After a snooze', 'Every minute', 'Long sound', 'One-off', 'Silent']
+  Seconds each notification stayed after its ring: [0.0, 15.3, 15.4, 15.5, 15.5, 15.6, 15.7, 15.7, 15.7]
+Live test: every ring came on time, the one-off switched itself off, the switched-off alarm stayed quiet,
+a sound longer than its gap finished without piling up rings, and a snoozed alarm rang again on time.
+
+== Over a blue desktop: the editor and the menu
+wrote /tmp/ding-blue.png
+OK: blue-editor
+OK: blue-new
+OK: blue-menu
+OK: blue-options
+
+== One of your sounds deleted: the editor shows Glass, which plays instead
+OK: blue-editor-missing-sound
+
+== A snoozed alarm that's off (a one-time alarm switches itself off): the Next line shows it
+OK: blue-menu-snoozed
+
+== Duplicate: the editor becomes an unsaved copy named "Water break copy"; Return saves it
+clicked at 560.0 55.0
+pressed return
+After Duplicate and Return: 5 alarms (was 4), copies named 'Water break copy': 1
+
+== Preview experiment: pick sounds and move the volume like a person would, and log every step
+-- the same sound again (Glass, already picked)
+clicked at 973.0 358.0
+clicked at 973.0 358.0
+-- the next sound, then quickly the ones after it
+clicked at 973.0 358.0
+pressed down
+pressed return
+clicked at 973.0 358.0
+pressed down
+pressed return
+clicked at 973.0 358.0
+pressed down
+pressed return
+clicked at 973.0 358.0
+pressed down
+pressed return
+clicked at 973.0 358.0
+pressed down
+pressed return
+clicked at 973.0 358.0
+pressed down
+pressed return
+-- the volume slider: drags, and a click on the bar
+dragged from 910.0 441.0 to 800.0 441.0
+dragged from 800.0 441.0 to 880.0 441.0
+clicked at 850.0 441.0
+dragged from 850.0 441.0 to 760.0 441.0
+-- what Ding did:
+    0.00 s  picked Glass (was Glass)
+    0.08 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+    0.08 s  volume saved 0.30 muted false
+    0.15 s  preview played sound Glass volume 0.80 plays 2 times
+    3.53 s  player finished ok after 3.38s 
+    3.53 s  preview stopped (it ended) after 3.38s
+    3.53 s  volume restored 0.30
+    3.75 s  picked Hero (was Glass)
+    3.75 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+    3.75 s  volume saved 0.30 muted false
+    3.77 s  preview played sound Hero volume 0.80 plays 2 times
+    5.97 s  player finished ok after 2.20s 
+    5.97 s  preview stopped (it ended) after 2.20s
+    5.97 s  volume restored 0.30
+    8.14 s  picked Morse (was Hero)
+    8.15 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+    8.15 s  volume saved 0.30 muted false
+    8.18 s  preview played sound Morse volume 0.80 plays 2 times
+    9.67 s  player finished ok after 1.48s 
+    9.67 s  preview stopped (it ended) after 1.48s
+    9.67 s  volume restored 0.30
+   10.29 s  picked Ping (was Morse)
+   10.29 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+   10.30 s  volume saved 0.30 muted false
+   10.32 s  preview played sound Ping volume 0.80 plays 2 times
+   13.28 s  picked Pop (was Ping)
+   13.28 s  preview stopped (a new one started) after 2.97s
+   13.30 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+   13.30 s  volume kept 0.30
+   13.31 s  preview played sound Pop volume 0.80 plays 2 times
+   15.68 s  picked Purr (was Pop)
+   15.68 s  preview stopped (a new one started) after 2.37s
+   15.70 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+   15.70 s  volume kept 0.30
+   15.73 s  preview played sound Purr volume 0.80 plays 2 times
+   17.32 s  player finished ok after 1.60s 
+   17.33 s  preview stopped (it ended) after 1.60s
+   17.33 s  volume restored 0.30
+   17.82 s  picked Sosumi (was Purr)
+   17.82 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+   17.82 s  volume saved 0.30 muted false
+   17.84 s  preview played sound Sosumi volume 0.80 plays 2 times
+   20.18 s  slider pressed at 0.80
+   20.99 s  player finished ok after 3.16s 
+   20.99 s  preview stopped (it ended) after 3.16s
+   21.00 s  volume restored 0.30
+   21.01 s  slider let go at 0.22
+   21.02 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.22105263
+   21.02 s  volume saved 0.30 muted false
+   21.04 s  preview played sound Sosumi volume 0.22 plays 1 times
+   22.66 s  player finished ok after 1.62s 
+   22.66 s  preview stopped (it ended) after 1.62s
+   22.66 s  volume restored 0.30
+   23.39 s  slider pressed at 0.22
+   24.51 s  slider let go at 0.64
+   24.52 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.6421053
+   24.52 s  volume saved 0.30 muted false
+   24.55 s  preview played sound Sosumi volume 0.64 plays 1 times
+   26.17 s  player finished ok after 1.62s 
+   26.17 s  preview stopped (it ended) after 1.62s
+   26.17 s  volume restored 0.30
+   26.77 s  slider pressed at 0.64
+   26.92 s  slider let go at 0.49
+   26.93 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.49473685
+   26.93 s  volume saved 0.30 muted false
+   26.95 s  preview played sound Sosumi volume 0.49 plays 1 times
+   28.57 s  player finished ok after 1.62s 
+   28.57 s  preview stopped (it ended) after 1.62s
+   28.57 s  volume restored 0.30
+   29.51 s  slider pressed at 0.49
+   30.50 s  slider let go at 0.02
+   30.51 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.021052632
+   30.51 s  volume saved 0.30 muted false
+   30.52 s  preview played sound Sosumi volume 0.02 plays 1 times
+   32.14 s  player finished ok after 1.62s 
+   32.15 s  preview stopped (it ended) after 1.62s
+   32.15 s  volume restored 0.30
+-- the Mac's own volume: 30 before, 30 after
+   saved 9 times, put back 9 times, kept 2 times; 2 sounds replaced another
+OK: one sound replacing another keeps the Mac's own volume, which is put back at the end
+
+== The note next to the sound: why a sound you try stays silent
+Mac muted: true
+clicked at 973.0 358.0
+pressed down
+pressed return
+Mac muted: false
+    0.00 s  picked Hero (was Glass)
+    0.12 s  preview silent-muted sound Hero volume 0.80 plays 2 times
+OK: a sound tried on a muted Mac stays silent, and the note says why
+-- an alarm that rings on a muted Mac: its notification says why it's silent
+    0.00 s  notification ding.19C58E34-9D9C-42C3-ABC2-525ECC1FFF50 | Water break | No sound: the Mac is muted | 3:31 PM / Next at 3:45 PM
+    0.00 s  ring 6F1C1D2E-0000-4000-8000-000000000001 due 1796139097.0779672 sound silent silent-muted
+OK: the notification of a silent ring says "No sound: the Mac is muted"
+-- a long app name in the note
+
+== The Mac's time format: Ding shows times as the Mac does, 24-hour or AM/PM
+OK: blue-options-mac24
+OK: blue-editor-mac24
+Next time on this Mac as it is: '3:45 PM'; with the Mac's 24-hour switch on: '15:45'
+OK: times follow the Mac's format
+
+== Microphone: a call keeps Ding quiet, Siri listening for "Hey Siri" doesn't
+clicked at 973.0 358.0
+pressed down
+pressed return
+clicked at 973.0 358.0
+pressed down
+pressed return
+"corespeechd": recorded 120 buffers in 12 s
+"Recorder": recorded 120 buffers in 12 s
+    0.00 s  picked Hero (was Glass)
+    0.14 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Apple_Virtual_Sound_Device worn false level 0.8
+    0.14 s  volume saved 0.30 muted false
+    0.27 s  preview played sound Hero volume 0.80 plays 2 times
+    2.47 s  player finished ok after 2.19s 
+    2.47 s  preview stopped (it ended) after 2.20s
+    2.47 s  volume restored 0.30
+   12.25 s  picked Morse (was Hero)
+   12.26 s  preview silent-mic:Recorder sound Morse volume 0.80 plays 2 times
+OK: the sound played while "corespeechd" recorded, and stayed quiet while "Recorder" did
+
+== Missed while asleep: an alarm whose time passes while Ding can't run says so afterwards
+Morning walk is due in 65 s; Ding stands still for 140 s, as if the Mac were asleep...
+    0.00 s  skipped 6F1C1D2E-0000-4000-8000-0000000000C1 due 1796139240.0
+    0.01 s  skipped 6F1C1D2E-0000-4000-8000-0000000000C2 due 1796139180.0
+    0.01 s  missed 6F1C1D2E-0000-4000-8000-0000000000C1 due 1796139240.0
+    0.02 s  notification ding.missed.6F1C1D2E-0000-4000-8000-0000000000C1 | Morning walk |  | Missed at 3:34 PM while your Mac was asleep
+OK: the missed alarm set for a time didn't ring late; a notification says it was missed, and the
+    alarm that rings every minute just carried on
+
+== Snoozed for longer than its gap: an alarm that rings every minute stays quiet until the snooze is up
+A ring is due in 150 s; the alarm is snoozed until 190 s from now...
+    0.00 s  list shown | Next: Water break at 3:38 PM (snoozed)
+   35.22 s  quiet 6F1C1D2E-0000-4000-8000-0000000000D1 due 1796139360.0
+   95.22 s  quiet 6F1C1D2E-0000-4000-8000-0000000000D1 due 1796139420.0
+  155.22 s  quiet 6F1C1D2E-0000-4000-8000-0000000000D1 due 1796139480.0
+  195.36 s  sound 6F1C1D2E-0000-4000-8000-0000000000D1 to Apple_Virtual_Sound_Device worn false level 0.3
+  195.36 s  volume saved 0.30 muted false
+  195.42 s  notification ding.107A674F-87AE-4031-B9D8-7294D4B40EE1 | Water break |  | 3:38 PM (snoozed) / Next at 3:39 PM
+  195.42 s  ring 6F1C1D2E-0000-4000-8000-0000000000D1 due 1796139520.0 sound played played
+  197.15 s  player finished ok after 1.73s 
+  197.15 s  clear 6F1C1D2E-0000-4000-8000-0000000000D1 ding.107A674F-87AE-4031-B9D8-7294D4B40EE1
+  197.15 s  volume restored 0.30
+  212.47 s  removed ding.107A674F-87AE-4031-B9D8-7294D4B40EE1
+  215.26 s  sound 6F1C1D2E-0000-4000-8000-0000000000D1 to Apple_Virtual_Sound_Device worn false level 0.3
+  215.26 s  volume saved 0.30 muted false
+  215.32 s  notification ding.F964C122-CD34-47EF-8F40-B35B4D9DCE77 | Water break |  | 3:39 PM / Next at 3:40 PM
+  215.32 s  ring 6F1C1D2E-0000-4000-8000-0000000000D1 due 1796139540.0 sound played played
+  217.05 s  player finished ok after 1.73s 
+  217.05 s  clear 6F1C1D2E-0000-4000-8000-0000000000D1 ding.F964C122-CD34-47EF-8F40-B35B4D9DCE77
+  217.05 s  volume restored 0.30
+OK: while snoozed, the alarm that rings every minute stayed quiet; it rang when the snooze was up and
+    then carried on as usual, and the list's Next line showed the snooze
+
+== A ring comes on time while the alarm list is open
+The list opens now; the alarm is due in 48 s...
+    0.00 s  list shown | Next: Water break at 3:40 PM
+   46.49 s  sound 6F1C1D2E-0000-4000-8000-0000000000E1 to Apple_Virtual_Sound_Device worn false level 0.3
+   46.49 s  volume saved 0.30 muted false
+   46.56 s  notification ding.0D5F1D2F-CFD3-4823-B670-F19A459DC0DA | Water break |  | 3:40 PM / Next at 3:41 PM
+   46.56 s  ring 6F1C1D2E-0000-4000-8000-0000000000E1 due 1796139600.0 sound played played
+OK: with the list open, the alarm rang 0.25 s after it was due
+
+== Battery: what Ding uses while it waits for its alarms (2 minutes, nothing ringing)
+Mac: Apple M1 (Virtual) (arm64), 3 cores
+Code Type:       ARM64
+Physical footprint:         9538K
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)  Energy Impact
+ControlCenter                      330    1.68      91.19  0.00    0.00               0.23    0.13              0.17            
+Finder                             332    0.50      93.93  0.00    0.00               0.07    0.00              0.05            
+Ding                               33071  0.32      84.04  0.00    0.00               0.10    0.02              0.03            
+Dock                               329    0.12      84.62  0.00    0.00               0.00    0.00              0.01            
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)  Energy Impact
+ControlCenter                      330    0.39      97.35  0.00    0.00               0.03    0.02              0.04            
+Dock                               329    0.07      83.70  0.00    0.00               0.00    0.00              0.01            
+Ding                               33071  0.04      80.25  0.00    0.00               0.03    0.03              0.00            
+Finder                             332    0.01      73.13  0.00    0.00               0.00    0.00              0.00            
+CPU time used in 120 s: 0.02 s, 0.017% of one core
+
+== Making Ding.dmg
+created: /Users/runner/work/Ding/Ding/src/out/Ding.dmg
+Checksumming Protective Master Boot Record (MBR : 0)…
+Protective Master Boot Record (MBR :: verified   CRC32 $D4EC2501
+Checksumming GPT Header (Primary GPT Header : 1)…
+ GPT Header (Primary GPT Header : 1): verified   CRC32 $7287DDBB
+Checksumming GPT Partition Data (Primary GPT Table : 2)…
+GPT Partition Data (Primary GPT Tabl: verified   CRC32 $6B2C82DF
+Checksumming  (Apple_Free : 3)…
+                    (Apple_Free : 3): verified   CRC32 $00000000
+Checksumming disk image (Apple_APFS : 4)…
+         disk image (Apple_APFS : 4): verified   CRC32 $EA2D4278
+Checksumming  (Apple_Free : 5)…
+                    (Apple_Free : 5): verified   CRC32 $00000000
+Checksumming GPT Partition Data (Backup GPT Table : 6)…
+GPT Partition Data (Backup GPT Table: verified   CRC32 $6B2C82DF
+Checksumming GPT Header (Backup GPT Header : 7)…
+  GPT Header (Backup GPT Header : 7): verified   CRC32 $6017C1D8
+verified   CRC32 $F8442258
+hdiutil: verify: checksum of "/Users/runner/work/Ding/Ding/src/out/Ding.dmg" is VALID
+
+== Making Ding.zip
+/Users/runner/work/Ding/Ding/src/.ci-work/zip-check/Ding.app: valid on disk
+/Users/runner/work/Ding/Ding/src/.ci-work/zip-check/Ding.app: satisfies its Designated Requirement
+OK: unzipped app starts
+total 13928
+drwxr-xr-x  50 runner  staff     1600 Dec  1 15:42 .
+drwxr-xr-x  15 runner  staff      480 Dec  1 15:17 ..
+-rw-r--r--@  1 runner  staff   127357 Dec  1 15:20 arrows-after.png
+-rw-r--r--@  1 runner  staff   126444 Dec  1 15:20 arrows-before.png
+-rw-r--r--@  1 runner  staff   127384 Dec  1 15:21 arrows-time-typed.png
+-rw-r--r--@  1 runner  staff   127341 Dec  1 15:20 arrows-typed.png
+-rw-r--r--@  1 runner  staff   110343 Dec  1 15:21 back-after-escape.png
+-rw-r--r--@  1 runner  staff   110261 Dec  1 15:21 back-after-save.png
+-rw-r--r--@  1 runner  staff   126348 Dec  1 15:21 back-editor-again.png
+-rw-r--r--@  1 runner  staff   141837 Dec  1 15:30 blue-editor-duplicate.png
+-rw-r--r--@  1 runner  staff   142934 Dec  1 15:32 blue-editor-mac24.png
+-rw-r--r--@  1 runner  staff   143799 Dec  1 15:30 blue-editor-missing-sound.png
+-rw-r--r--@  1 runner  staff   143778 Dec  1 15:29 blue-editor.png
+-rw-r--r--@  1 runner  staff   139638 Dec  1 15:32 blue-menu-mac24.png
+-rw-r--r--@  1 runner  staff   142664 Dec  1 15:30 blue-menu-snoozed.png
+-rw-r--r--@  1 runner  staff   140853 Dec  1 15:29 blue-menu.png
+-rw-r--r--@  1 runner  staff   130806 Dec  1 15:29 blue-new.png
+-rw-r--r--@  1 runner  staff   105113 Dec  1 15:32 blue-options-mac24.png
+-rw-r--r--@  1 runner  staff   105791 Dec  1 15:30 blue-options.png
+-rw-r--r--@  1 runner  staff   129057 Dec  1 15:20 click-after.png
+-rw-r--r--@  1 runner  staff   134652 Dec  1 15:20 click-before.png
+-rw-r--r--@  1 runner  staff    82219 Dec  1 15:20 click-saved.png
+-rw-r--r--@  1 runner  staff   134816 Dec  1 15:20 click-typed.png
+-rw-r--r--@  1 runner  staff  1203668 Dec  1 15:42 Ding.dmg
+-rw-r--r--   1 runner  staff   821933 Dec  1 15:42 Ding.zip
+-rw-r--r--@  1 runner  staff   126373 Dec  1 15:18 editor.png
+-rw-r--r--@  1 runner  staff    93766 Dec  1 15:21 empty.png
+-rw-r--r--@  1 runner  staff   109185 Dec  1 15:19 menu-light.png
+-rw-r--r--@  1 runner  staff   116297 Dec  1 15:35 menu-snoozed-every-minute.png
+-rw-r--r--@  1 runner  staff   110168 Dec  1 15:18 menu.png
+-rw-r--r--@  1 runner  staff   146767 Dec  1 15:32 mic-call.png
+-rw-r--r--@  1 runner  staff   143384 Dec  1 15:32 mic-siri-listening.png
+-rw-r--r--@  1 runner  staff   113105 Dec  1 15:19 new-alarm.png
+-rw-r--r--@  1 runner  staff   113105 Dec  1 15:19 new-from-menu.png
+-rw-r--r--@  1 runner  staff    89076 Dec  1 15:19 options.png
+-rw-r--r--@  1 runner  staff     4709 Dec  1 15:21 pointer-every-arrows.png
+-rw-r--r--@  1 runner  staff     4796 Dec  1 15:21 pointer-every-text.png
+-rw-r--r--@  1 runner  staff     5652 Dec  1 15:21 pointer-until-arrows.png
+-rw-r--r--@  1 runner  staff   143716 Dec  1 15:31 preview-after.png
+-rw-r--r--@  1 runner  staff     4623 Dec  1 15:31 preview-log.txt
+-rw-r--r--@  1 runner  staff   143183 Dec  1 15:31 preview-note-gone.png
+-rw-r--r--@  1 runner  staff   147121 Dec  1 15:31 preview-note-long.png
+-rw-r--r--@  1 runner  staff   145958 Dec  1 15:31 preview-note-muted.png
+-rw-r--r--@  1 runner  staff   161183 Dec  1 15:30 preview-popup-open.png
+-rw-r--r--@  1 runner  staff   106216 Dec  1 15:19 reopen.png
+-rw-r--r--@  1 runner  staff     6525 Dec  1 15:29 ring-log.txt
+-rw-r--r--@  1 runner  staff   113302 Dec  1 15:40 ring-with-list-open.png
+-rw-r--r--@  1 runner  staff    82928 Dec  1 15:23 ringing.png
+-rw-r--r--@  1 runner  staff   108416 Dec  1 15:20 switch-after.png
+-rw-------   1 runner  staff     6445 Dec  1 15:20 switch.mov
+
+BUILD SUCCEEDED
