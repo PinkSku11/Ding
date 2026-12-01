@@ -717,6 +717,45 @@ else
     echo "FAIL: the snoozed alarm didn't stay quiet until its snooze was up"; TEST_OK=0
 fi
 rm -f "$SUPPORT/alarms.json"
+
+echo
+echo "== A ring comes on time while the alarm list is open"
+EPOCH=$(date +%s)
+WAIT=$(( 60 - 10#$(date -r "$EPOCH" +%S) ))      # seconds until the next minute
+[ "$WAIT" -lt 15 ] && WAIT=$(( WAIT + 60 ))      # time for Ding to start and open the list first
+DUE=$(( EPOCH + WAIT ))
+LISTED=6F1C1D2E-0000-4000-8000-0000000000E1
+cat > "$SUPPORT/alarms.json" <<JSON
+[{"id": "$LISTED", "name": "Water break", "isOn": true, "kind": "repeating",
+  "fromMinute": 0, "untilMinute": 0, "every": 1, "everyUnit": "minutes", "timeMinute": 0,
+  "days": [1, 2, 3, 4, 5, 6, 7], "sound": "Glass", "plays": 1, "playUnit": "times", "volume": 0.3,
+  "ringWhenMuted": true, "keepAwake": false}]
+JSON
+rm -f /tmp/ding-open-list.log
+pkill -x Ding 2>/dev/null; sleep 1
+open -n "$APP" --args -DingShow menu -DingRingLog /tmp/ding-open-list.log
+echo "The list opens now; the alarm is due in $(( DUE - $(date +%s) )) s..."
+sleep $(( DUE - $(date +%s) + 5 ))
+screencapture -x "$OUT/ring-with-list-open.png"
+pkill -x Ding; sleep 1
+show_log /tmp/ding-open-list.log
+LATE=$(python3 - /tmp/ding-open-list.log "$LISTED" "$DUE" <<'PY'
+import sys
+log, alarm, due = sys.argv[1], sys.argv[2], float(sys.argv[3])
+for line in open(log):
+    p = line.split()
+    if len(p) > 4 and p[1] == "ring" and p[2] == alarm and float(p[4]) == due:
+        print(f"{float(p[0]) - due:.2f}")
+        break
+PY
+)
+if grep -q " list shown " /tmp/ding-open-list.log && [ -n "$LATE" ] \
+   && python3 -c "import sys; sys.exit(0 if float(sys.argv[1]) <= 2 else 1)" "$LATE"; then
+    echo "OK: with the list open, the alarm rang $LATE s after it was due"
+else
+    echo "FAIL: with the list open, the alarm didn't ring on time (${LATE:-no ring})"; TEST_OK=0
+fi
+rm -f "$SUPPORT/alarms.json"
 [ "$TEST_OK" = 1 ] || fail "test run"
 
 echo
