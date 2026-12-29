@@ -1,0 +1,217 @@
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+version: new
+work/Ding.app: replacing existing signature
+work/clean/Ding.app: replacing existing signature
+-- the list test, turn 1
+  The switches are at [(966.0, 121.0), (966.0, 175.0), (966.0, 229.0), (966.0, 283.0)]
+  OK: Trade 30 off: Trade 15 / Sleep / Wind down / Trade 30 (1 move)
+  OK: the row now under the pointer: Sleep lit up
+  OK: the pointer away from the list: none lit up
+  OK: the pointer on the third row: Wind down lit up
+  OK: Trade 30 on again, with a tap: Trade 15 / Trade 30 / Sleep / Wind down (1 move)
+  OK: Trade 30 off and on with a quick double click: Trade 15 / Trade 30 / Sleep / Wind down (0 moves)
+  OK: pressed on one switch, let go on the next: Trade 15 / Trade 30 / Sleep / Wind down (0 moves)
+  OK: Trade 15 off, with a second click during the slide: Trade 30 / Sleep / Wind down / Trade 15 (1 move)
+  OK: Trade 15 off, then Sleep off with a slow press: Trade 30 / Wind down / Trade 15 / Sleep (2 moves)
+  OK: a click on a row opens the editor, Escape comes back: editor done, back to the list / list shown at 666, 31, 352, 292
+  OK: a click on + opens the editor, Escape comes back: editor done, back to the list / list shown at 666, 31, 352, 292
+-- the list test, turn 2
+  The switches are at [(966.0, 121.0), (966.0, 175.0), (966.0, 229.0), (966.0, 283.0)]
+  OK: Trade 30 off: Trade 15 / Sleep / Wind down / Trade 30 (1 move)
+  OK: the row now under the pointer: Sleep lit up
+  OK: the pointer away from the list: none lit up
+  OK: the pointer on the third row: Wind down lit up
+  OK: Trade 30 on again, with a tap: Trade 15 / Trade 30 / Sleep / Wind down (1 move)
+  OK: Trade 30 off and on with a quick double click: Trade 15 / Trade 30 / Sleep / Wind down (0 moves)
+  OK: pressed on one switch, let go on the next: Trade 15 / Trade 30 / Sleep / Wind down (0 moves)
+  OK: Trade 15 off, with a second click during the slide: Trade 30 / Sleep / Wind down / Trade 15 (1 move)
+  OK: Trade 15 off, then Sleep off with a slow press: Trade 30 / Wind down / Trade 15 / Sleep (2 moves)
+  OK: a click on a row opens the editor, Escape comes back: editor done, back to the list / list shown at 666, 31, 352, 292
+  OK: a click on + opens the editor, Escape comes back: editor done, back to the list / list shown at 666, 31, 352, 292
+-- the list test, turn 3
+  The switches are at [(966.0, 121.0), (966.0, 175.0), (966.0, 229.0), (966.0, 283.0)]
+  OK: Trade 30 off: Trade 15 / Sleep / Wind down / Trade 30 (1 move)
+  OK: the row now under the pointer: Sleep lit up
+  OK: the pointer away from the list: none lit up
+  OK: the pointer on the third row: Wind down lit up
+  OK: Trade 30 on again, with a tap: Trade 15 / Trade 30 / Sleep / Wind down (1 move)
+  OK: Trade 30 off and on with a quick double click: Trade 15 / Trade 30 / Sleep / Wind down (0 moves)
+  OK: pressed on one switch, let go on the next: Trade 15 / Trade 30 / Sleep / Wind down (0 moves)
+  OK: Trade 15 off, with a second click during the slide: Trade 30 / Sleep / Wind down / Trade 15 (1 move)
+  OK: Trade 15 off, then Sleep off with a slow press: Trade 30 / Wind down / Trade 15 / Sleep (2 moves)
+  OK: a click on a row opens the editor, Escape comes back: editor done, back to the list / list shown at 666, 31, 352, 292
+  OK: a click on + opens the editor, Escape comes back: editor done, back to the list / list shown at 666, 31, 352, 292
+  1798573770.5330 listening
+  double click, the program quits at once: 1 ends and 1 flips arrived, not 2
+        0.209  test   posted move
+        0.221  Ding   trace app-got 309.096 moved window 17
+        0.223  Ding   trace app-got 309.098 exited window 115
+        0.225  Ding   trace app-sends 309.098 exited
+        0.226  Ding   trace app-got 309.098 entered window 115
+        0.226  Ding   trace app-sends 309.098 entered
+        0.226  Ding   highlight on Alarm 1
+        0.343  test   posted down
+        0.345  macOS  button pressed
+        0.349  Ding   trace app-got 309.221 down window 115
+        0.357  Ding   trace down 309.221
+        0.360  macOS  passes down from 5702
+        0.394  test   posted up
+        0.397  Ding   trace app-got 309.273 up window 115
+        0.398  Ding   trace up 309.273
+        0.398  Ding   trace flip off
+        0.402  macOS  passes up from 5702
+        0.403  macOS  button free
+        0.562  test   posted down
+        0.563  test   posted up
+        0.598  Ding   trace app-got 309.472 down window 115
+        0.598  Ding   trace down 309.472
+        0.601  macOS  button pressed
+        0.601  macOS  passes down from 5702
+  double click, the program quits at once: 2 ends and 1 flips arrived, not 2
+        0.252  test   posted move
+        0.262  Ding   trace app-got 311.756 moved window 115
+        0.263  Ding   trace app-got 311.757 entered window 115
+        0.264  Ding   trace app-sends 311.757 entered
+        0.264  Ding   highlight on Alarm 1
+        0.373  test   posted down
+        0.375  macOS  passes down from 5775
+        0.375  Ding   trace app-got 311.868 down window 115
+        0.377  Ding   trace down 311.868
+        0.470  test   posted up
+        0.473  Ding   trace app-got 311.964 up window 115
+        0.474  Ding   trace up 311.964
+        0.474  Ding   trace flip on
+        0.475  Ding   list order | Alarm 2, Alarm 3, Alarm 1
+        0.475  Ding   highlight on Alarm 2
+        0.476  Ding   highlight off Alarm 1
+        0.509  macOS  passes up from 5775
+        0.509  macOS  button free
+        0.622  test   posted down
+        0.625  test   posted up
+        0.631  Ding   trace app-got 312.117 down window 115
+        0.633  Ding   trace down 312.117
+        0.639  Ding   trace app-got 312.125 up window 115
+        0.640  Ding   trace up 312.125
+        0.692  macOS  passes down from 5775
+        0.692  macOS  passes up from 5775
+        0.829  Ding   list order | Alarm 1, Alarm 2, Alarm 3
+        0.830  Ding   highlight on Alarm 1
+        0.831  Ding   highlight off Alarm 2
+  double click, the program quits at once: 1 ends and 1 flips arrived, not 2
+        0.031  test   posted move
+        0.044  Ding   trace app-got 315.565 moved window 115
+        0.197  test   posted down
+        0.200  Ding   trace app-got 315.721 down window 115
+        0.201  Ding   trace down 315.721
+        0.203  macOS  button pressed
+        0.204  macOS  passes down from 6109
+        0.294  test   posted up
+        0.315  Ding   trace app-got 315.838 up window 115
+        0.316  Ding   trace up 315.838
+        0.316  Ding   trace flip off
+        0.325  macOS  passes up from 6109
+        0.325  macOS  button free
+        0.412  test   posted down
+        0.413  test   posted up
+        0.424  Ding   trace app-got 315.945 down window 115
+        0.425  Ding   trace down 315.945
+        0.428  macOS  passes down from 6109
+        0.429  macOS  button pressed
+  double click, the program quits at once: 2 ends and 1 flips arrived, not 2
+        0.135  test   posted move
+        0.150  Ding   trace app-got 318.341 moved window 115
+        0.152  Ding   trace app-got 318.341 entered window 115
+        0.152  Ding   trace app-sends 318.341 entered
+        0.152  Ding   highlight on Alarm 1
+        0.260  test   posted down
+        0.261  Ding   trace app-got 318.451 down window 115
+        0.262  Ding   trace down 318.451
+        0.262  macOS  passes down from 6131
+        0.392  test   posted up
+        0.397  macOS  passes up from 6131
+        0.402  macOS  button free
+        0.428  Ding   trace app-got 318.587 up window 115
+        0.430  Ding   trace up 318.587
+        0.430  Ding   trace flip on
+        0.431  Ding   list order | Alarm 2, Alarm 3, Alarm 1
+        0.431  Ding   highlight on Alarm 2
+        0.431  Ding   highlight off Alarm 1
+        0.502  test   posted down
+        0.503  Ding   trace app-got 318.693 down window 115
+        0.504  Ding   trace down 318.693
+        0.506  test   posted up
+        0.510  Ding   trace app-got 318.697 up window 115
+        0.510  Ding   trace up 318.697
+        0.521  macOS  passes down from 6131
+        0.522  macOS  passes up from 6131
+        0.785  Ding   list order | Alarm 1, Alarm 2, Alarm 3
+        0.785  Ding   highlight on Alarm 1
+        0.786  Ding   highlight off Alarm 2
+  double click, the program quits at once: 1 ends and 1 flips arrived, not 2
+        0.038  test   posted move
+        0.046  Ding   trace app-got 338.819 moved window 115
+        0.161  test   posted down
+        0.162  macOS  passes down from 6793
+        0.163  Ding   trace app-got 338.935 down window 115
+        0.163  Ding   trace down 338.935
+        0.165  macOS  button pressed
+        0.217  test   posted up
+        0.220  macOS  passes up from 6793
+        0.220  Ding   trace app-got 338.992 up window 115
+        0.221  Ding   trace up 338.992
+        0.221  Ding   trace flip off
+        0.227  macOS  button free
+        0.378  test   posted down
+        0.379  test   posted up
+        0.388  macOS  passes down from 6793
+        0.390  Ding   trace app-got 339.160 down window 115
+        0.391  Ding   trace down 339.160
+        0.391  macOS  button pressed
+  double click, the program quits at once: 2 ends and 1 flips arrived, not 2
+        0.045  test   posted move
+        0.057  Ding   trace app-got 341.018 moved window 115
+        0.058  Ding   trace app-got 341.019 entered window 115
+        0.058  Ding   trace app-sends 341.019 entered
+        0.059  Ding   highlight on Alarm 1
+        0.227  test   posted down
+        0.228  test   posted up
+        0.229  macOS  passes down from 6804
+        0.229  macOS  passes up from 6804
+        0.230  Ding   trace app-got 341.190 down window 115
+        0.230  Ding   trace down 341.190
+        0.231  Ding   trace app-got 341.191 up window 115
+        0.231  Ding   trace up 341.191
+        0.231  Ding   trace flip on
+        0.231  Ding   list order | Alarm 2, Alarm 3, Alarm 1
+        0.231  Ding   highlight on Alarm 2
+        0.231  Ding   highlight off Alarm 1
+        0.235  macOS  button free
+        0.363  test   posted down
+        0.364  macOS  passes down from 6804
+        0.364  Ding   trace app-got 341.325 down window 115
+        0.365  Ding   trace down 341.325
+        0.367  macOS  button pressed
+        0.404  test   posted up
+        0.405  macOS  button free
+        0.405  macOS  passes up from 6804
+        0.410  Ding   trace app-got 341.367 up window 115
+        0.411  Ding   trace up 341.367
+        0.585  Ding   list order | Alarm 1, Alarm 2, Alarm 3
+        0.585  Ding   highlight on Alarm 1
+        0.585  Ding   highlight off Alarm 2
+  double click, the program quits at once: 1 ends and 1 flips arrived, not 2
+  double click, the program quits at once: 2 ends and 1 flips arrived, not 2
+  double click, the program quits at once: 1 ends and 1 flips arrived, not 2
+  double click, the program quits at once: 2 ends and 1 flips arrived, not 2
+  double click, the program quits at once: 1 ends and 1 flips arrived, not 2
+  double click, the program quits at once: 2 ends and 1 flips arrived, not 2
+  double click, the program quits at once: 1 ends and 1 flips arrived, not 2
+  double click, the program quits at once: 2 ends and 1 flips arrived, not 2
+  double click, the program quits at once: 1 ends and 1 flips arrived, not 2
+  double click, the program quits at once: 2 ends and 1 flips arrived, not 2
+DOUBLE CLICKS, the program quits at once: 16 of 150 lost something
+DOUBLE CLICKS, the program stays half a second: 0 of 150 lost something
+== Crash reports
+none
