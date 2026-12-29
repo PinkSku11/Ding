@@ -1,0 +1,3929 @@
+1798569983.0783749 list shown | Next: Alarm 1 at 7:47 PM
+1798569983.090975 list order | Alarm 1, Alarm 2, Alarm 3
+1798569983.2063851 trace app-got 444.076 entered window 87
+1798569983.207573 trace app-got 444.098 entered window 87
+1798569983.207796 trace app-sends 444.098 entered
+1798569983.2086558 highlight on Alarm 1
+1798569984.579166 switch 1862 121 Alarm 1
+1798569984.579443 switch 1862 175 Alarm 2
+1798569984.579772 switch 1862 229 Alarm 3
+1798569986.9707541 trace app-got 447.860 moved window 15
+1798569987.14038 trace app-got 448.029 down window 87
+1798569987.14234 trace down 448.029
+1798569987.143021 trace begin
+1798569987.1435971 trace app-got 448.030 up window 87
+1798569987.143955 trace up 448.030
+1798569987.144248 trace end
+1798569987.144743 trace flip off
+1798569987.243109 trace app-got 448.132 down window 87
+1798569987.244391 trace down 448.132
+1798569987.244868 trace begin
+1798569987.277878 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569987.305821 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569987.336224 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569987.345996 trace app-got 448.235 up window 87
+1798569987.346686 trace up 448.235
+1798569987.347176 trace end
+1798569987.34783 trace flip on
+1798569988.3508248 trace app-got 449.239 moved window 87
+1798569988.458806 trace app-got 449.348 down window 87
+1798569988.459832 trace down 449.348
+1798569988.460125 trace begin
+1798569988.490628 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569988.5213351 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569988.5507011 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569988.551969 trace app-got 449.440 up window 87
+1798569988.5523992 trace up 449.440
+1798569988.5527449 trace end
+1798569988.553427 trace flip off
+1798569988.651884 trace app-got 449.541 down window 87
+1798569988.65293 trace down 449.541
+1798569988.6532679 trace begin
+1798569988.681648 trace app-got 449.570 up window 87
+1798569988.682092 trace up 449.570
+1798569988.682306 trace end
+1798569988.6828098 trace flip on
+1798569989.639546 trace app-got 450.528 moved window 87
+1798569989.745532 trace app-got 450.634 down window 87
+1798569989.746598 trace down 450.634
+1798569989.746968 trace begin
+1798569989.778184 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569989.808238 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569989.8373709 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569989.842245 trace app-got 450.730 up window 87
+1798569989.842695 trace up 450.730
+1798569989.842969 trace end
+1798569989.8433452 trace flip off
+1798569989.978571 trace app-got 450.866 down window 87
+1798569989.980505 trace down 450.866
+1798569989.981199 trace begin
+1798569989.982006 trace app-got 450.866 up window 87
+1798569989.9823198 trace up 450.866
+1798569989.982668 trace end
+1798569989.983166 trace flip on
+1798569990.963426 trace app-got 451.850 moved window 87
+1798569991.07969 trace app-got 451.967 down window 87
+1798569991.080764 trace down 451.967
+1798569991.08108 trace begin
+1798569991.111528 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569991.1341372 trace app-got 452.021 up window 87
+1798569991.13455 trace up 452.021
+1798569991.134783 trace end
+1798569991.135288 trace flip off
+1798569991.25928 trace app-got 452.147 down window 87
+1798569991.260357 trace down 452.147
+1798569991.4042912 trace begin
+1798569991.409562 trace app-got 452.217 up window 87
+1798569991.409961 trace up 452.217
+1798569991.410174 trace end
+1798569991.4105902 trace flip on
+1798569992.2625299 trace app-got 453.149 moved window 87
+1798569992.372081 trace app-got 453.259 down window 87
+1798569992.373044 trace down 453.259
+1798569992.3733811 trace begin
+1798569992.404201 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569992.4338078 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569992.464007 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569992.4762158 trace app-got 453.363 up window 87
+1798569992.476598 trace up 453.363
+1798569992.476822 trace end
+1798569992.477263 trace flip off
+1798569992.5966492 trace app-got 453.483 down window 87
+1798569992.597882 trace down 453.483
+1798569992.59845 trace begin
+1798569992.598947 trace app-got 453.483 up window 87
+1798569992.599225 trace up 453.483
+1798569992.599447 trace end
+1798569992.600028 trace flip on
+1798569993.592773 trace app-got 454.479 moved window 87
+1798569993.708547 trace app-got 454.593 down window 87
+1798569993.712161 trace down 454.593
+1798569993.712871 trace begin
+1798569993.74471 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569993.7670321 trace app-got 454.649 up window 87
+1798569993.768347 trace up 454.649
+1798569993.768676 trace end
+1798569993.771175 trace flip off
+1798569993.868535 trace app-got 454.753 down window 87
+1798569993.871975 trace down 454.753
+1798569993.874382 trace begin
+1798569993.90772 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569993.927336 trace app-got 454.810 up window 87
+1798569993.928299 trace up 454.810
+1798569993.930114 trace end
+1798569993.9318 trace flip on
+1798569995.04159 trace app-got 455.926 moved window 87
+1798569995.211551 trace app-got 456.096 down window 87
+1798569995.212976 trace down 456.096
+1798569995.2133641 trace begin
+1798569995.213928 trace app-got 456.097 up window 87
+1798569995.2142801 trace up 456.097
+1798569995.214528 trace end
+1798569995.215008 trace flip off
+1798569995.316245 trace app-got 456.201 down window 87
+1798569995.318524 trace down 456.201
+1798569995.31939 trace begin
+1798569995.350894 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569995.380187 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569995.410963 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798569995.4118009 trace app-got 456.296 up window 87
+1798569995.41228 trace up 456.296
+1798569995.412677 trace end
+1798569995.4131799 trace flip on
+1798569996.4424 trace app-got 457.327 moved window 87
+1798569996.578547 trace app-got 457.463 down window 87
+1798569996.5800672 trace down 457.463
+1798569996.580457 trace begin
+1798569996.611679 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569996.615869 trace app-got 457.500 up window 87
+1798569996.616703 trace up 457.500
+1798569996.6174989 trace end
+1798569996.6185641 trace flip off
+1798569996.732696 trace app-got 457.617 down window 87
+1798569996.733829 trace down 457.617
+1798569996.7342958 trace begin
+1798569996.764847 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569996.769203 trace app-got 457.654 up window 87
+1798569996.769697 trace up 457.654
+1798569996.7699919 trace end
+1798569996.770612 trace flip on
+1798569997.800597 trace app-got 458.684 moved window 87
+1798569997.96558 trace app-got 458.849 down window 87
+1798569997.9672441 trace down 458.849
+1798569997.967639 trace begin
+1798569997.9798698 trace app-got 458.850 up window 87
+1798569997.980503 trace up 458.850
+1798569997.980781 trace end
+1798569997.981306 trace flip off
+1798569998.1194282 trace app-got 459.002 down window 87
+1798569998.12156 trace down 459.002
+1798569998.1223478 trace begin
+1798569998.145916 trace app-got 459.012 up window 87
+1798569998.146658 trace up 459.012
+1798569998.147067 trace end
+1798569998.147639 trace flip on
+1798569999.2298899 trace app-got 460.113 moved window 87
+1798569999.340791 trace app-got 460.224 down window 87
+1798569999.342389 trace down 460.224
+1798569999.3428721 trace begin
+1798569999.373783 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569999.3996859 trace app-got 460.283 up window 87
+1798569999.4001079 trace up 460.283
+1798569999.400492 trace end
+1798569999.40099 trace flip off
+1798569999.503423 trace app-got 460.386 down window 87
+1798569999.504871 trace down 460.386
+1798569999.505622 trace begin
+1798569999.536094 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798569999.565977 trace app-got 460.449 up window 87
+1798569999.566617 trace up 460.449
+1798569999.56688 trace end
+1798569999.567513 trace flip on
+1798570000.557085 trace app-got 461.439 moved window 87
+1798570000.7139559 trace app-got 461.596 down window 87
+1798570000.715461 trace down 461.596
+1798570000.715862 trace begin
+1798570000.7458072 trace app-got 461.609 up window 87
+1798570000.7462912 trace up 461.609
+1798570000.746654 trace end
+1798570000.747167 trace flip off
+1798570000.8271332 trace app-got 461.710 down window 87
+1798570000.828395 trace down 461.710
+1798570000.828876 trace begin
+1798570000.8600621 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570000.890341 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570000.8913522 trace app-got 461.773 up window 87
+1798570000.891758 trace up 461.773
+1798570000.891982 trace end
+1798570000.892479 trace flip on
+1798570001.8640342 trace app-got 462.746 moved window 87
+1798570001.998314 trace app-got 462.880 down window 87
+1798570001.999899 trace down 462.880
+1798570002.000383 trace begin
+1798570002.031681 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570002.0335932 trace app-got 462.915 up window 87
+1798570002.03407 trace up 462.915
+1798570002.0343518 trace end
+1798570002.034934 trace flip off
+1798570002.133457 trace app-got 463.015 down window 87
+1798570002.134737 trace down 463.015
+1798570002.135213 trace begin
+1798570002.166156 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570002.195179 trace app-got 463.077 up window 87
+1798570002.195736 trace up 463.077
+1798570002.19608 trace end
+1798570002.196638 trace flip on
+1798570003.2267652 trace app-got 464.108 moved window 87
+1798570003.3757272 trace app-got 464.256 down window 87
+1798570003.3774729 trace down 464.256
+1798570003.3782039 trace begin
+1798570003.4093819 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570003.4400969 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570003.458053 trace app-got 464.339 up window 87
+1798570003.458528 trace up 464.339
+1798570003.458816 trace end
+1798570003.459419 trace flip off
+1798570003.4984741 trace app-got 464.380 down window 87
+1798570003.499769 trace down 464.380
+1798570003.5002499 trace begin
+1798570003.531317 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570003.561174 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570003.58208 trace app-got 464.463 up window 87
+1798570003.5828152 trace up 464.463
+1798570003.583256 trace end
+1798570003.583894 trace flip on
+1798570004.639989 trace app-got 465.520 moved window 87
+1798570004.7499309 trace app-got 465.630 down window 87
+1798570004.751584 trace down 465.630
+1798570004.752243 trace begin
+1798570004.783756 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570004.8128982 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570004.843034 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570004.872745 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570004.8824081 trace app-got 465.763 up window 87
+1798570004.882808 trace up 465.763
+1798570004.883219 trace end
+1798570004.883923 trace flip off
+1798570004.983671 trace app-got 465.864 down window 87
+1798570004.988735 trace down 465.864
+1798570004.98974 trace begin
+1798570004.990736 trace app-got 465.864 up window 87
+1798570004.991894 trace up 465.864
+1798570004.9926739 trace end
+1798570004.993775 trace flip on
+1798570005.9574199 trace app-got 466.837 moved window 87
+1798570006.099925 trace app-got 466.980 down window 87
+1798570006.101241 trace down 466.980
+1798570006.1016278 trace begin
+1798570006.1320782 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570006.162782 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570006.193665 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570006.19678 trace app-got 467.076 up window 87
+1798570006.197289 trace up 467.076
+1798570006.197617 trace end
+1798570006.198139 trace flip off
+1798570006.2345529 trace app-got 467.114 down window 87
+1798570006.2357101 trace down 467.114
+1798570006.236084 trace begin
+1798570006.2675319 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570006.297231 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570006.3271751 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570006.357318 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570006.358533 trace app-got 467.238 up window 87
+1798570006.3589702 trace up 467.238
+1798570006.359232 trace end
+1798570006.359698 trace flip on
+1798570007.33983 trace app-got 468.219 moved window 87
+1798570007.44852 trace app-got 468.326 down window 87
+1798570007.4495811 trace down 468.326
+1798570007.449868 trace begin
+1798570007.480885 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570007.510932 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570007.5120149 trace app-got 468.391 up window 87
+1798570007.512357 trace up 468.391
+1798570007.512607 trace end
+1798570007.51303 trace flip off
+1798570007.620621 trace app-got 468.499 down window 87
+1798570007.622264 trace down 468.499
+1798570007.62305 trace begin
+1798570007.653583 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570007.669924 trace app-got 468.549 up window 87
+1798570007.670299 trace up 468.549
+1798570007.670486 trace end
+1798570007.671004 trace flip on
+1798570008.6159492 trace app-got 469.495 moved window 87
+1798570008.747843 trace app-got 469.626 down window 87
+1798570008.749144 trace down 469.626
+1798570008.749557 trace begin
+1798570008.780561 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570008.784312 trace app-got 469.663 up window 87
+1798570008.7847118 trace up 469.663
+1798570008.785132 trace end
+1798570008.785599 trace flip off
+1798570008.884959 trace app-got 469.763 down window 87
+1798570008.887779 trace down 469.763
+1798570008.888351 trace begin
+1798570008.91923 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570008.949748 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570008.9654999 trace app-got 469.844 up window 87
+1798570008.965888 trace up 469.844
+1798570008.966073 trace end
+1798570008.966573 trace flip on
+1798570009.938037 trace app-got 470.816 moved window 87
+1798570010.118818 trace app-got 470.995 down window 87
+1798570010.120521 trace down 470.995
+1798570010.1210132 trace begin
+1798570010.1216578 trace app-got 470.995 up window 87
+1798570010.1220798 trace up 470.995
+1798570010.122437 trace end
+1798570010.122836 trace flip off
+1798570010.20714 trace app-got 471.085 down window 87
+1798570010.208125 trace down 471.085
+1798570010.208499 trace begin
+1798570010.239005 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570010.269664 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570010.288344 trace app-got 471.165 up window 87
+1798570010.289198 trace up 471.165
+1798570010.289586 trace end
+1798570010.290141 trace flip on
+1798570011.435436 trace app-got 472.313 moved window 87
+1798570011.58605 trace app-got 472.463 down window 87
+1798570011.587381 trace down 472.463
+1798570011.587898 trace begin
+1798570011.618932 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570011.648653 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570011.6793032 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570011.680383 trace app-got 472.557 up window 87
+1798570011.680908 trace up 472.557
+1798570011.681234 trace end
+1798570011.681833 trace flip off
+1798570011.730118 trace app-got 472.607 down window 87
+1798570011.731497 trace down 472.607
+1798570011.731977 trace begin
+1798570011.763161 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570011.791492 trace app-got 472.664 up window 87
+1798570011.792794 trace up 472.664
+1798570011.793292 trace end
+1798570011.793891 trace flip on
+1798570012.784564 trace app-got 473.661 moved window 87
+1798570012.971043 trace app-got 473.847 down window 87
+1798570012.9726539 trace down 473.847
+1798570012.97326 trace begin
+1798570012.973957 trace app-got 473.847 up window 87
+1798570012.974489 trace up 473.847
+1798570012.9749022 trace end
+1798570012.9754028 trace flip off
+1798570013.0718632 trace app-got 473.948 down window 87
+1798570013.0729551 trace down 473.948
+1798570013.073322 trace begin
+1798570013.104888 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570013.1190329 trace app-got 473.993 up window 87
+1798570013.119488 trace up 473.993
+1798570013.119851 trace end
+1798570013.120424 trace flip on
+1798570014.160747 trace app-got 475.036 moved window 87
+1798570014.293051 trace app-got 475.169 down window 87
+1798570014.294119 trace down 475.169
+1798570014.294447 trace begin
+1798570014.325083 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570014.3400578 trace app-got 475.216 up window 87
+1798570014.340482 trace up 475.216
+1798570014.340716 trace end
+1798570014.3412828 trace flip off
+1798570014.440435 trace app-got 475.316 down window 87
+1798570014.4415889 trace down 475.316
+1798570014.442313 trace begin
+1798570014.473007 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570014.503292 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570014.5337682 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570014.5584831 trace app-got 475.430 up window 87
+1798570014.559109 trace up 475.430
+1798570014.559596 trace end
+1798570014.560411 trace flip on
+1798570015.498248 trace app-got 476.373 moved window 87
+1798570015.6546478 trace app-got 476.529 down window 87
+1798570015.6559381 trace down 476.529
+1798570015.6565409 trace begin
+1798570015.687665 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570015.693301 trace app-got 476.568 up window 87
+1798570015.6938581 trace up 476.568
+1798570015.694343 trace end
+1798570015.6949282 trace flip off
+1798570015.805149 trace app-got 476.680 down window 87
+1798570015.806207 trace down 476.680
+1798570015.806644 trace begin
+1798570015.837175 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570015.867412 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570015.891426 trace app-got 476.765 up window 87
+1798570015.892128 trace up 476.765
+1798570015.903261 trace end
+1798570015.9036899 trace flip on
+1798570016.864129 trace app-got 477.738 moved window 87
+1798570016.9692411 trace app-got 477.844 down window 87
+1798570016.970396 trace down 477.844
+1798570016.970748 trace begin
+1798570017.001649 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570017.03158 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570017.061703 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570017.0889091 trace app-got 477.963 up window 87
+1798570017.0894608 trace up 477.963
+1798570017.0898209 trace end
+1798570017.090293 trace flip off
+1798570017.1597981 trace app-got 478.034 down window 87
+1798570017.160882 trace down 478.034
+1798570017.1612911 trace begin
+1798570017.1919708 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570017.2220678 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570017.2230392 trace app-got 478.097 up window 87
+1798570017.223421 trace up 478.097
+1798570017.2236462 trace end
+1798570017.2241569 trace flip on
+1798570018.180161 trace app-got 479.054 moved window 87
+1798570018.358485 trace app-got 479.230 down window 87
+1798570018.359757 trace down 479.230
+1798570018.3600469 trace begin
+1798570018.3609161 trace app-got 479.231 up window 87
+1798570018.361151 trace up 479.231
+1798570018.361815 trace end
+1798570018.362309 trace flip off
+1798570018.485196 trace app-got 479.359 down window 87
+1798570018.4861178 trace down 479.359
+1798570018.486453 trace begin
+1798570018.506298 trace app-got 479.380 up window 87
+1798570018.506779 trace up 479.380
+1798570018.506974 trace end
+1798570018.508082 trace flip on
+1798570019.503981 trace app-got 480.377 moved window 87
+1798570019.6862679 trace app-got 480.559 down window 87
+1798570019.687402 trace down 480.559
+1798570019.687716 trace begin
+1798570019.6881042 trace app-got 480.559 up window 87
+1798570019.688376 trace up 480.559
+1798570019.6886559 trace end
+1798570019.6891499 trace flip off
+1798570019.801147 trace app-got 480.674 down window 87
+1798570019.8022199 trace down 480.674
+1798570019.802628 trace begin
+1798570019.833272 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570019.8463979 trace app-got 480.719 up window 87
+1798570019.847146 trace up 480.719
+1798570019.847681 trace end
+1798570019.848166 trace flip on
+1798570020.884976 trace app-got 481.757 moved window 87
+1798570021.002516 trace app-got 481.875 down window 87
+1798570021.003726 trace down 481.875
+1798570021.004138 trace begin
+1798570021.034816 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570021.0652251 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570021.076025 trace app-got 481.948 up window 87
+1798570021.076478 trace up 481.948
+1798570021.076694 trace end
+1798570021.0770922 trace flip off
+1798570021.175195 trace app-got 482.048 down window 87
+1798570021.176117 trace down 482.048
+1798570021.176445 trace begin
+1798570021.20749 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570021.213536 trace app-got 482.086 up window 87
+1798570021.2140331 trace up 482.086
+1798570021.2142549 trace end
+1798570021.2147589 trace flip on
+1798570022.1344008 trace app-got 483.006 moved window 87
+1798570022.292296 trace app-got 483.164 down window 87
+1798570022.2933621 trace down 483.164
+1798570022.293709 trace begin
+1798570022.323605 trace app-got 483.176 up window 87
+1798570022.324049 trace up 483.176
+1798570022.324284 trace end
+1798570022.324825 trace flip off
+1798570022.4169369 trace app-got 483.289 down window 87
+1798570022.417839 trace down 483.289
+1798570022.418164 trace begin
+1798570022.448633 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570022.478498 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570022.491273 trace app-got 483.363 up window 87
+1798570022.491813 trace up 483.363
+1798570022.492052 trace end
+1798570022.492543 trace flip on
+1798570023.490063 trace app-got 484.361 moved window 87
+1798570023.6537929 trace app-got 484.523 down window 87
+1798570023.655277 trace down 484.523
+1798570023.655828 trace begin
+1798570023.686276 trace app-got 484.529 up window 87
+1798570023.686682 trace up 484.529
+1798570023.6870031 trace end
+1798570023.687454 trace flip off
+1798570023.762636 trace app-got 484.633 down window 87
+1798570023.7644238 trace down 484.633
+1798570023.7654428 trace begin
+1798570023.7962198 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570023.826405 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570023.8561811 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570023.8768601 trace app-got 484.748 up window 87
+1798570023.8772578 trace up 484.748
+1798570023.8776488 trace end
+1798570023.878107 trace flip on
+1798570024.92202 trace app-got 485.792 moved window 87
+1798570025.0647569 trace app-got 485.935 down window 87
+1798570025.065742 trace down 485.935
+1798570025.0660229 trace begin
+1798570025.095696 trace app-got 485.965 up window 87
+1798570025.0966601 trace up 485.965
+1798570025.0970569 trace end
+1798570025.097674 trace flip off
+1798570025.261975 trace app-got 486.132 down window 87
+1798570025.264138 trace down 486.132
+1798570025.26476 trace begin
+1798570025.265341 trace app-got 486.132 up window 87
+1798570025.265691 trace up 486.132
+1798570025.2659721 trace end
+1798570025.2665238 trace flip on
+1798570026.223625 trace app-got 487.094 moved window 87
+1798570026.331417 trace app-got 487.201 down window 87
+1798570026.3325229 trace down 487.201
+1798570026.332892 trace begin
+1798570026.36335 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570026.389708 trace app-got 487.259 up window 87
+1798570026.3901591 trace up 487.259
+1798570026.39045 trace end
+1798570026.39084 trace flip off
+1798570026.497044 trace app-got 487.366 down window 87
+1798570026.4983702 trace down 487.366
+1798570026.498909 trace begin
+1798570026.529876 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570026.560035 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570026.571739 trace app-got 487.441 up window 87
+1798570026.572186 trace up 487.441
+1798570026.572406 trace end
+1798570026.572876 trace flip on
+1798570027.59897 trace app-got 488.468 moved window 87
+1798570027.717051 trace app-got 488.586 down window 87
+1798570027.718328 trace down 488.586
+1798570027.718735 trace begin
+1798570027.749264 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570027.77967 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570027.794321 trace app-got 488.663 up window 87
+1798570027.795035 trace up 488.663
+1798570027.795356 trace end
+1798570027.795805 trace flip off
+1798570027.912469 trace app-got 488.765 down window 87
+1798570027.9145641 trace down 488.765
+1798570027.915226 trace begin
+1798570027.946169 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570027.969518 trace app-got 488.838 up window 87
+1798570027.970047 trace up 488.838
+1798570027.97034 trace end
+1798570027.970951 trace flip on
+1798570029.1135402 trace app-got 489.982 moved window 87
+1798570029.248738 trace app-got 490.117 down window 87
+1798570029.2502918 trace down 490.117
+1798570029.251018 trace begin
+1798570029.281663 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570029.311903 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570029.313374 trace app-got 490.181 up window 87
+1798570029.313921 trace up 490.181
+1798570029.314238 trace end
+1798570029.314951 trace flip off
+1798570029.414483 trace app-got 490.283 down window 87
+1798570029.41558 trace down 490.283
+1798570029.415989 trace begin
+1798570029.447264 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570029.469475 trace app-got 490.337 up window 87
+1798570029.470026 trace up 490.337
+1798570029.470316 trace end
+1798570029.470998 trace flip on
+1798570030.612906 trace app-got 491.480 moved window 87
+1798570030.723023 trace app-got 491.590 down window 87
+1798570030.724516 trace down 491.590
+1798570030.7252212 trace begin
+1798570030.756366 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570030.785742 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570030.7876968 trace app-got 491.655 up window 87
+1798570030.788381 trace up 491.655
+1798570030.7888741 trace end
+1798570030.790555 trace flip off
+1798570030.9217281 trace app-got 491.789 down window 87
+1798570030.923265 trace down 491.789
+1798570030.9239368 trace begin
+1798570030.95456 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570030.985005 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570031.001375 trace app-got 491.867 up window 87
+1798570031.002356 trace up 491.867
+1798570031.00298 trace end
+1798570031.003675 trace flip on
+1798570031.9525099 trace app-got 492.819 moved window 87
+1798570032.0682979 trace app-got 492.935 down window 87
+1798570032.069572 trace down 492.935
+1798570032.0700989 trace begin
+1798570032.100955 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570032.130923 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570032.134324 trace app-got 493.000 up window 87
+1798570032.1349049 trace up 493.000
+1798570032.1352038 trace end
+1798570032.1357532 trace flip off
+1798570032.2436972 trace app-got 493.111 down window 87
+1798570032.244769 trace down 493.111
+1798570032.2452688 trace begin
+1798570032.276108 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570032.280592 trace app-got 493.147 up window 87
+1798570032.2810102 trace up 493.147
+1798570032.281384 trace end
+1798570032.281745 trace flip on
+1798570033.209073 trace app-got 494.075 moved window 87
+1798570033.345007 trace app-got 494.211 down window 87
+1798570033.346497 trace down 494.211
+1798570033.346983 trace begin
+1798570033.378152 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570033.380065 trace app-got 494.246 up window 87
+1798570033.380501 trace up 494.246
+1798570033.380789 trace end
+1798570033.381165 trace flip off
+1798570033.473803 trace app-got 494.340 down window 87
+1798570033.47472 trace down 494.340
+1798570033.4750528 trace begin
+1798570033.5058742 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570033.536763 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570033.565528 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570033.595459 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570033.598082 trace app-got 494.463 up window 87
+1798570033.598518 trace up 494.463
+1798570033.598737 trace end
+1798570033.599179 trace flip on
+1798570034.633565 trace app-got 495.499 moved window 87
+1798570034.752598 trace app-got 495.618 down window 87
+1798570034.753854 trace down 495.618
+1798570034.754229 trace begin
+1798570034.784971 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570034.816021 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570034.8383532 trace app-got 495.704 up window 87
+1798570034.838825 trace up 495.704
+1798570034.839106 trace end
+1798570034.83953 trace flip off
+1798570034.9727201 trace app-got 495.838 down window 87
+1798570034.9737802 trace down 495.838
+1798570034.974144 trace begin
+1798570034.974522 trace app-got 495.838 up window 87
+1798570034.974766 trace up 495.838
+1798570034.974968 trace end
+1798570034.975428 trace flip on
+1798570035.9851398 trace app-got 496.850 moved window 87
+1798570036.13234 trace app-got 496.997 down window 87
+1798570036.134031 trace down 496.997
+1798570036.140063 trace begin
+1798570036.1707659 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570036.200828 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570036.222897 trace app-got 497.088 up window 87
+1798570036.22725 trace up 497.088
+1798570036.2274551 trace end
+1798570036.22788 trace flip off
+1798570036.2696872 trace app-got 497.134 down window 87
+1798570036.2716498 trace down 497.134
+1798570036.2726521 trace begin
+1798570036.3036032 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570036.3345451 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570036.356792 trace app-got 497.217 up window 87
+1798570036.3585958 trace up 497.217
+1798570036.3783932 trace end
+1798570036.383617 trace flip on
+1798570037.38046 trace app-got 498.241 moved window 87
+1798570037.509196 trace app-got 498.373 down window 87
+1798570037.5107179 trace down 498.373
+1798570037.5111752 trace begin
+1798570037.542233 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570037.572207 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570037.601918 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570037.603502 trace app-got 498.467 up window 87
+1798570037.604171 trace up 498.467
+1798570037.6046329 trace end
+1798570037.6052341 trace flip off
+1798570037.648104 trace app-got 498.512 down window 87
+1798570037.649616 trace down 498.512
+1798570037.650039 trace begin
+1798570037.6806989 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570037.710525 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570037.723699 trace app-got 498.588 up window 87
+1798570037.7242389 trace up 498.588
+1798570037.724541 trace end
+1798570037.725097 trace flip on
+1798570038.75416 trace app-got 499.615 moved window 87
+1798570038.872882 trace app-got 499.733 down window 87
+1798570038.877215 trace down 499.733
+1798570038.880259 trace begin
+1798570038.91179 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570038.943193 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570038.997503 trace app-got 499.851 up window 87
+1798570039.002092 trace up 499.851
+1798570039.002872 trace end
+1798570039.020094 trace flip off
+1798570039.0744128 trace app-got 499.908 down window 87
+1798570039.0918999 trace down 499.908
+1798570039.093206 trace begin
+1798570039.1006541 trace app-got 499.956 up window 87
+1798570039.101207 trace up 499.956
+1798570039.101499 trace end
+1798570039.102274 trace flip on
+1798570040.1269078 trace app-got 500.990 moved window 87
+1798570040.2350059 trace app-got 501.097 down window 87
+1798570040.236071 trace down 501.097
+1798570040.2363892 trace begin
+1798570040.267879 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570040.2969189 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570040.299994 trace app-got 501.161 up window 87
+1798570040.3003879 trace up 501.161
+1798570040.300715 trace end
+1798570040.301118 trace flip off
+1798570040.405191 trace app-got 501.267 down window 87
+1798570040.4065719 trace down 501.267
+1798570040.407212 trace begin
+1798570040.437652 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570040.468401 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570040.4759479 trace app-got 501.338 up window 87
+1798570040.47634 trace up 501.338
+1798570040.476554 trace end
+1798570040.477137 trace flip on
+1798570041.409569 trace app-got 502.272 moved window 87
+1798570041.516576 trace app-got 502.379 down window 87
+1798570041.517685 trace down 502.379
+1798570041.518017 trace begin
+1798570041.548563 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570041.5751371 trace app-got 502.437 up window 87
+1798570041.575551 trace up 502.437
+1798570041.575772 trace end
+1798570041.576164 trace flip off
+1798570041.729278 trace app-got 502.591 down window 87
+1798570041.730315 trace down 502.591
+1798570041.730696 trace begin
+1798570041.750665 trace app-got 502.613 up window 87
+1798570041.751065 trace up 502.613
+1798570041.751256 trace end
+1798570041.7517881 trace flip on
+1798570042.713412 trace app-got 503.575 moved window 87
+1798570042.8365722 trace app-got 503.698 down window 87
+1798570042.837863 trace down 503.698
+1798570042.838253 trace begin
+1798570042.869149 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570042.899112 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570042.9046788 trace app-got 503.766 up window 87
+1798570042.905164 trace up 503.766
+1798570042.90561 trace end
+1798570042.906083 trace flip off
+1798570042.982377 trace app-got 503.844 down window 87
+1798570042.983504 trace down 503.844
+1798570042.9838982 trace begin
+1798570043.014272 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570043.0447888 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570043.0458379 trace app-got 503.907 up window 87
+1798570043.046235 trace up 503.907
+1798570043.046414 trace end
+1798570043.046938 trace flip on
+1798570044.096165 trace app-got 504.957 moved window 87
+1798570044.226583 trace app-got 505.088 down window 87
+1798570044.227644 trace down 505.088
+1798570044.227942 trace begin
+1798570044.25875 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570044.262975 trace app-got 505.124 up window 87
+1798570044.263341 trace up 505.124
+1798570044.263541 trace end
+1798570044.264031 trace flip off
+1798570044.37319 trace app-got 505.233 down window 87
+1798570044.3746371 trace down 505.233
+1798570044.375166 trace begin
+1798570044.405607 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570044.43573 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570044.439587 trace app-got 505.300 up window 87
+1798570044.440143 trace up 505.300
+1798570044.440528 trace end
+1798570044.441032 trace flip on
+1798570045.425112 trace app-got 506.285 moved window 87
+1798570045.529917 trace app-got 506.390 down window 87
+1798570045.531019 trace down 506.390
+1798570045.531414 trace begin
+1798570045.562392 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570045.591793 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570045.604898 trace app-got 506.465 up window 87
+1798570045.605458 trace up 506.465
+1798570045.605898 trace end
+1798570045.6064792 trace flip off
+1798570045.763277 trace app-got 506.623 down window 87
+1798570045.7641559 trace down 506.623
+1798570045.764488 trace begin
+1798570045.764848 trace app-got 506.623 up window 87
+1798570045.7651 trace up 506.623
+1798570045.76537 trace end
+1798570045.765676 trace flip on
+1798570046.761363 trace app-got 507.621 moved window 87
+1798570046.903572 trace app-got 507.763 down window 87
+1798570046.90537 trace down 507.763
+1798570046.9063292 trace begin
+1798570046.937777 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570046.967716 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570046.9843822 trace app-got 507.844 up window 87
+1798570046.9847631 trace up 507.844
+1798570046.984963 trace end
+1798570046.985375 trace flip off
+1798570047.069886 trace app-got 507.929 down window 87
+1798570047.074029 trace down 507.929
+1798570047.07445 trace begin
+1798570047.105546 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570047.107067 trace app-got 507.966 up window 87
+1798570047.107623 trace up 507.966
+1798570047.107877 trace end
+1798570047.108304 trace flip on
+1798570048.108227 trace app-got 508.967 moved window 87
+1798570048.2515678 trace app-got 509.110 down window 87
+1798570048.252615 trace down 509.110
+1798570048.25295 trace begin
+1798570048.2838922 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570048.284945 trace app-got 509.144 up window 87
+1798570048.28528 trace up 509.144
+1798570048.285492 trace end
+1798570048.2859 trace flip off
+1798570048.387747 trace app-got 509.247 down window 87
+1798570048.3886409 trace down 509.247
+1798570048.3889508 trace begin
+1798570048.419904 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570048.4498081 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570048.478724 trace app-got 509.337 up window 87
+1798570048.479115 trace up 509.337
+1798570048.479298 trace end
+1798570048.479727 trace flip on
+1798570049.492027 trace app-got 510.350 moved window 87
+1798570049.657964 trace app-got 510.516 down window 87
+1798570049.659237 trace down 510.516
+1798570049.659639 trace begin
+1798570049.660102 trace app-got 510.516 up window 87
+1798570049.6604362 trace up 510.516
+1798570049.660737 trace end
+1798570049.661055 trace flip off
+1798570049.804878 trace app-got 510.663 down window 87
+1798570049.808972 trace down 510.663
+1798570049.809649 trace begin
+1798570049.840825 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570049.8610048 trace app-got 510.719 up window 87
+1798570049.861418 trace up 510.719
+1798570049.861613 trace end
+1798570049.862086 trace flip on
+1798570050.874645 trace app-got 511.732 moved window 87
+1798570051.001296 trace app-got 511.858 down window 87
+1798570051.0024629 trace down 511.858
+1798570051.002862 trace begin
+1798570051.034477 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570051.063338 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570051.079488 trace app-got 511.937 up window 87
+1798570051.173057 trace up 511.937
+1798570051.173527 trace end
+1798570051.17417 trace flip off
+1798570051.182671 trace app-got 511.999 down window 87
+1798570051.184541 trace down 511.999
+1798570051.189003 trace begin
+1798570051.220326 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570051.236176 trace app-got 512.093 up window 87
+1798570051.236597 trace up 512.093
+1798570051.236799 trace end
+1798570051.237362 trace flip on
+1798570052.324533 trace app-got 513.170 moved window 87
+1798570052.522143 trace app-got 513.378 down window 87
+1798570052.523602 trace down 513.378
+1798570052.524015 trace begin
+1798570052.554591 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570052.563815 trace app-got 513.420 up window 87
+1798570052.564238 trace up 513.420
+1798570052.5644522 trace end
+1798570052.564821 trace flip off
+1798570052.643736 trace app-got 513.500 down window 87
+1798570052.644999 trace down 513.500
+1798570052.645523 trace begin
+1798570052.676104 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570052.706699 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570052.736851 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570052.7617311 trace app-got 513.618 up window 87
+1798570052.7621841 trace up 513.618
+1798570052.7624369 trace end
+1798570052.76279 trace flip on
+1798570054.1494179 trace app-got 515.005 moved window 87
+1798570054.260828 trace app-got 515.117 down window 87
+1798570054.2618809 trace down 515.117
+1798570054.276917 trace begin
+1798570054.308144 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570054.337709 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570054.365018 trace app-got 515.217 up window 87
+1798570054.371455 trace up 515.217
+1798570054.372408 trace end
+1798570054.378244 trace flip off
+1798570054.432973 trace app-got 515.285 down window 87
+1798570054.437187 trace down 515.285
+1798570054.437755 trace begin
+1798570054.468318 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570054.4989 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570054.5100951 trace app-got 515.365 up window 87
+1798570054.5110059 trace up 515.365
+1798570054.511602 trace end
+1798570054.512144 trace flip on
+1798570055.477363 trace app-got 516.333 moved window 87
+1798570055.613167 trace app-got 516.468 down window 87
+1798570055.614192 trace down 516.468
+1798570055.614495 trace begin
+1798570055.644831 trace app-got 516.500 up window 87
+1798570055.6452851 trace up 516.500
+1798570055.64553 trace end
+1798570055.645893 trace flip off
+1798570055.757934 trace app-got 516.613 down window 87
+1798570055.7588959 trace down 516.613
+1798570055.7592568 trace begin
+1798570055.7908669 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570055.820322 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570055.849966 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570055.85788 trace app-got 516.713 up window 87
+1798570055.858213 trace up 516.713
+1798570055.858407 trace end
+1798570055.858805 trace flip on
+1798570056.842864 trace app-got 517.697 moved window 87
+1798570056.960737 trace app-got 517.815 down window 87
+1798570056.9618711 trace down 517.815
+1798570056.962178 trace begin
+1798570056.992914 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570057.023223 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570057.042704 trace app-got 517.895 up window 87
+1798570057.04321 trace up 517.895
+1798570057.043433 trace end
+1798570057.043905 trace flip off
+1798570057.134743 trace app-got 517.989 down window 87
+1798570057.13568 trace down 517.989
+1798570057.1360512 trace begin
+1798570057.166686 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570057.167767 trace app-got 518.022 up window 87
+1798570057.168089 trace up 518.022
+1798570057.1682758 trace end
+1798570057.1687288 trace flip on
+1798570058.094182 trace app-got 518.948 moved window 87
+1798570058.233535 trace app-got 519.087 down window 87
+1798570058.234534 trace down 519.087
+1798570058.2348862 trace begin
+1798570058.2659779 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570058.2762852 trace app-got 519.130 up window 87
+1798570058.277015 trace up 519.130
+1798570058.277334 trace end
+1798570058.277714 trace flip off
+1798570058.3783588 trace app-got 519.232 down window 87
+1798570058.379494 trace down 519.232
+1798570058.3800092 trace begin
+1798570058.4110441 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570058.422368 trace app-got 519.276 up window 87
+1798570058.422731 trace up 519.276
+1798570058.4229121 trace end
+1798570058.423305 trace flip on
+1798570059.3706532 trace app-got 520.224 moved window 87
+1798570059.485501 trace app-got 520.339 down window 87
+1798570059.48652 trace down 520.339
+1798570059.486841 trace begin
+1798570059.517838 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570059.5480862 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570059.5778232 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570059.588234 trace app-got 520.441 up window 87
+1798570059.588656 trace up 520.441
+1798570059.5889401 trace end
+1798570059.5892758 trace flip off
+1798570059.679222 trace app-got 520.532 down window 87
+1798570059.68078 trace down 520.532
+1798570059.681405 trace begin
+1798570059.711981 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570059.7421951 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570059.756346 trace app-got 520.609 up window 87
+1798570059.756726 trace up 520.609
+1798570059.756897 trace end
+1798570059.757376 trace flip on
+1798570060.749393 trace app-got 521.602 moved window 87
+1798570060.877696 trace app-got 521.730 down window 87
+1798570060.8787909 trace down 521.730
+1798570060.879082 trace begin
+1798570060.9101238 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570060.9221401 trace app-got 521.775 up window 87
+1798570060.922522 trace up 521.775
+1798570060.922725 trace end
+1798570060.923108 trace flip off
+1798570061.08202 trace app-got 521.933 down window 87
+1798570061.083212 trace down 521.933
+1798570061.083689 trace begin
+1798570061.084132 trace app-got 521.934 up window 87
+1798570061.084383 trace up 521.934
+1798570061.084539 trace end
+1798570061.084972 trace flip on
+1798570062.3123488 trace app-got 523.164 moved window 87
+1798570062.4944038 trace app-got 523.340 down window 87
+1798570062.498814 trace down 523.340
+1798570062.4994001 trace begin
+1798570062.499943 trace app-got 523.341 up window 87
+1798570062.500228 trace up 523.341
+1798570062.500474 trace end
+1798570062.5007892 trace flip off
+1798570062.5815148 trace app-got 523.432 down window 87
+1798570062.583136 trace down 523.432
+1798570062.583757 trace begin
+1798570062.614303 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570062.64496 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570062.674666 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570062.68203 trace app-got 523.530 up window 87
+1798570062.682776 trace up 523.530
+1798570062.683089 trace end
+1798570062.683611 trace flip on
+1798570063.927387 trace app-got 524.778 moved window 87
+1798570064.059953 trace app-got 524.911 down window 87
+1798570064.061178 trace down 524.911
+1798570064.061763 trace begin
+1798570064.0928369 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570064.11869 trace app-got 524.968 up window 87
+1798570064.119638 trace up 524.968
+1798570064.1201382 trace end
+1798570064.120708 trace flip off
+1798570064.274444 trace app-got 525.125 down window 87
+1798570064.275429 trace down 525.125
+1798570064.275858 trace begin
+1798570064.276328 trace app-got 525.125 up window 87
+1798570064.276669 trace up 525.125
+1798570064.276912 trace end
+1798570064.277358 trace flip on
+1798570065.2451072 trace app-got 526.095 moved window 87
+1798570065.350718 trace app-got 526.201 down window 87
+1798570065.351997 trace down 526.201
+1798570065.352462 trace begin
+1798570065.383014 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570065.413847 trace app-got 526.262 up window 87
+1798570065.414322 trace up 526.262
+1798570065.41461 trace end
+1798570065.415028 trace flip off
+1798570065.5173159 trace app-got 526.367 down window 87
+1798570065.51904 trace down 526.367
+1798570065.519562 trace begin
+1798570065.550133 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570065.580381 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570065.6104321 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570065.6167688 trace app-got 526.466 up window 87
+1798570065.617631 trace up 526.466
+1798570065.6179929 trace end
+1798570065.618473 trace flip on
+1798570066.665669 trace app-got 527.515 moved window 87
+1798570066.78146 trace app-got 527.631 down window 87
+1798570066.782563 trace down 527.631
+1798570066.782872 trace begin
+1798570066.813415 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570066.843934 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570066.8632379 trace app-got 527.713 up window 87
+1798570066.863607 trace up 527.713
+1798570066.863805 trace end
+1798570066.8642411 trace flip off
+1798570066.941834 trace app-got 527.791 down window 87
+1798570066.942772 trace down 527.791
+1798570066.943095 trace begin
+1798570066.974158 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570066.997762 trace app-got 527.847 up window 87
+1798570066.998141 trace up 527.847
+1798570066.99831 trace end
+1798570066.9987512 trace flip on
+1798570067.9432259 trace app-got 528.792 moved window 87
+1798570068.120947 trace app-got 528.970 down window 87
+1798570068.121949 trace down 528.970
+1798570068.12222 trace begin
+1798570068.1226711 trace app-got 528.970 up window 87
+1798570068.122939 trace up 528.970
+1798570068.123238 trace end
+1798570068.123497 trace flip off
+1798570068.238665 trace app-got 529.088 down window 87
+1798570068.2395391 trace down 529.088
+1798570068.2398372 trace begin
+1798570068.270688 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570068.286673 trace app-got 529.133 up window 87
+1798570068.2872992 trace up 529.133
+1798570068.2876182 trace end
+1798570068.288161 trace flip on
+1798570069.330991 trace app-got 530.179 moved window 87
+1798570069.4462628 trace app-got 530.294 down window 87
+1798570069.448149 trace down 530.294
+1798570069.4487581 trace begin
+1798570069.4793348 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570069.509808 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570069.514546 trace app-got 530.363 up window 87
+1798570069.5149279 trace up 530.363
+1798570069.515139 trace end
+1798570069.515541 trace flip off
+1798570069.6157088 trace app-got 530.463 down window 87
+1798570069.619215 trace down 530.463
+1798570069.6200671 trace begin
+1798570069.6507568 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570069.681161 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570069.6861792 trace app-got 530.534 up window 87
+1798570069.6867151 trace up 530.534
+1798570069.686977 trace end
+1798570069.687509 trace flip on
+1798570070.726085 trace app-got 531.574 moved window 87
+1798570070.851767 trace app-got 531.699 down window 87
+1798570070.8527489 trace down 531.699
+1798570070.8530111 trace begin
+1798570070.883338 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570070.8955312 trace app-got 531.743 up window 87
+1798570070.896019 trace up 531.743
+1798570070.896216 trace end
+1798570070.896635 trace flip off
+1798570070.9996681 trace app-got 531.847 down window 87
+1798570071.0006309 trace down 531.847
+1798570071.0010061 trace begin
+1798570071.032084 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570071.061719 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570071.091959 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570071.12188 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570071.1243029 trace app-got 531.972 up window 87
+1798570071.124779 trace up 531.972
+1798570071.125071 trace end
+1798570071.125473 trace flip on
+1798570072.101565 trace app-got 532.949 moved window 87
+1798570072.24992 trace app-got 533.096 down window 87
+1798570072.250941 trace down 533.096
+1798570072.251219 trace begin
+1798570072.2823281 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570072.283539 trace app-got 533.122 up window 87
+1798570072.2839189 trace up 533.122
+1798570072.2841802 trace end
+1798570072.284543 trace flip off
+1798570072.429179 trace app-got 533.276 down window 87
+1798570072.43006 trace down 533.276
+1798570072.430377 trace begin
+1798570072.430716 trace app-got 533.276 up window 87
+1798570072.430944 trace up 533.276
+1798570072.4311352 trace end
+1798570072.431462 trace flip on
+1798570073.418468 trace app-got 534.264 moved window 87
+1798570073.5224938 trace app-got 534.369 down window 87
+1798570073.52348 trace down 534.369
+1798570073.523771 trace begin
+1798570073.55486 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570073.584766 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570073.614528 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570073.6194701 trace app-got 534.463 up window 87
+1798570073.6203341 trace up 534.463
+1798570073.620698 trace end
+1798570073.621149 trace flip off
+1798570073.716735 trace app-got 534.563 down window 87
+1798570073.7177548 trace down 534.563
+1798570073.7182631 trace begin
+1798570073.742851 trace app-got 534.589 up window 87
+1798570073.743273 trace up 534.589
+1798570073.743603 trace end
+1798570073.74408 trace flip on
+1798570074.7406359 trace app-got 535.586 moved window 87
+1798570074.885984 trace app-got 535.730 down window 87
+1798570074.88702 trace down 535.730
+1798570074.887296 trace begin
+1798570074.917951 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570074.922566 trace app-got 535.767 up window 87
+1798570074.923208 trace up 535.767
+1798570074.923554 trace end
+1798570074.923936 trace flip off
+1798570075.0192719 trace app-got 535.865 down window 87
+1798570075.0205941 trace down 535.865
+1798570075.021195 trace begin
+1798570075.052326 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570075.067462 trace app-got 535.913 up window 87
+1798570075.0678592 trace up 535.913
+1798570075.068036 trace end
+1798570075.068444 trace flip on
+1798570076.064851 trace app-got 536.910 moved window 87
+1798570076.174872 trace app-got 537.020 down window 87
+1798570076.176135 trace down 537.020
+1798570076.176508 trace begin
+1798570076.207584 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570076.237115 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570076.2677112 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570076.2872338 trace app-got 537.131 up window 87
+1798570076.288087 trace up 537.131
+1798570076.2885199 trace end
+1798570076.289065 trace flip off
+1798570076.33371 trace app-got 537.178 down window 87
+1798570076.334931 trace down 537.178
+1798570076.3356252 trace begin
+1798570076.3661718 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570076.392119 trace app-got 537.236 up window 87
+1798570076.392857 trace up 537.236
+1798570076.393152 trace end
+1798570076.393786 trace flip on
+1798570077.354145 trace app-got 538.198 moved window 87
+1798570077.477325 trace app-got 538.322 down window 87
+1798570077.478469 trace down 538.322
+1798570077.478852 trace begin
+1798570077.5107431 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570077.5399609 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570077.5546122 trace app-got 538.398 up window 87
+1798570077.5556579 trace up 538.398
+1798570077.556016 trace end
+1798570077.556559 trace flip off
+1798570077.622714 trace app-got 538.466 down window 87
+1798570077.624105 trace down 538.466
+1798570077.624844 trace begin
+1798570077.6561189 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570077.686439 trace app-got 538.530 up window 87
+1798570077.686847 trace up 538.530
+1798570077.687069 trace end
+1798570077.687527 trace flip on
+1798570078.735858 trace app-got 539.579 moved window 87
+1798570078.898292 trace app-got 539.742 down window 87
+1798570078.899427 trace down 539.742
+1798570078.899759 trace begin
+1798570078.9222798 trace app-got 539.745 up window 87
+1798570078.923513 trace up 539.745
+1798570078.923949 trace end
+1798570078.924574 trace flip off
+1798570079.002135 trace app-got 539.846 down window 87
+1798570079.003128 trace down 539.846
+1798570079.003461 trace begin
+1798570079.034209 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570079.062694 trace app-got 539.906 up window 87
+1798570079.063105 trace up 539.906
+1798570079.063301 trace end
+1798570079.06385 trace flip on
+1798570080.077598 trace app-got 540.921 moved window 87
+1798570080.188119 trace app-got 541.030 down window 87
+1798570080.1892729 trace down 541.030
+1798570080.18968 trace begin
+1798570080.2207499 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570080.250793 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570080.280729 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570080.311151 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570080.312045 trace app-got 541.155 up window 87
+1798570080.312368 trace up 541.155
+1798570080.312567 trace end
+1798570080.3129191 trace flip off
+1798570080.344495 trace app-got 541.187 down window 87
+1798570080.345487 trace down 541.187
+1798570080.3459601 trace begin
+1798570080.376872 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570080.406414 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570080.436662 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570080.4541268 trace app-got 541.297 up window 87
+1798570080.454505 trace up 541.297
+1798570080.454687 trace end
+1798570080.4551148 trace flip on
+1798570081.48307 trace app-got 542.325 moved window 87
+1798570081.6568341 trace app-got 542.499 down window 87
+1798570081.657793 trace down 542.499
+1798570081.6580548 trace begin
+1798570081.658385 trace app-got 542.499 up window 87
+1798570081.658602 trace up 542.499
+1798570081.658804 trace end
+1798570081.6592112 trace flip off
+1798570081.754437 trace app-got 542.597 down window 87
+1798570081.755806 trace down 542.597
+1798570081.756288 trace begin
+1798570081.7872171 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570081.81727 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570081.8216848 trace app-got 542.663 up window 87
+1798570081.822091 trace up 542.663
+1798570081.822277 trace end
+1798570081.822742 trace flip on
+1798570082.859661 trace app-got 543.701 moved window 87
+1798570082.9959822 trace app-got 543.838 down window 87
+1798570082.996937 trace down 543.838
+1798570082.9972138 trace begin
+1798570083.027776 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570083.038013 trace app-got 543.880 up window 87
+1798570083.038389 trace up 543.880
+1798570083.0386438 trace end
+1798570083.039015 trace flip off
+1798570083.19225 trace app-got 544.032 down window 87
+1798570083.193482 trace down 544.032
+1798570083.193939 trace begin
+1798570083.194406 trace app-got 544.033 up window 87
+1798570083.194672 trace up 544.033
+1798570083.194834 trace end
+1798570083.195236 trace flip on
+1798570084.135139 trace app-got 544.976 moved window 87
+1798570084.24734 trace app-got 545.088 down window 87
+1798570084.248399 trace down 545.088
+1798570084.248677 trace begin
+1798570084.2805948 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570084.305352 trace app-got 545.146 up window 87
+1798570084.305701 trace up 545.146
+1798570084.305904 trace end
+1798570084.306273 trace flip off
+1798570084.47258 trace app-got 545.313 down window 87
+1798570084.4735332 trace down 545.313
+1798570084.47386 trace begin
+1798570084.474201 trace app-got 545.313 up window 87
+1798570084.4744248 trace up 545.313
+1798570084.474611 trace end
+1798570084.474927 trace flip on
+1798570085.4325728 trace app-got 546.273 moved window 87
+1798570085.563482 trace app-got 546.404 down window 87
+1798570085.564575 trace down 546.404
+1798570085.564991 trace begin
+1798570085.596367 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570085.625739 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570085.655797 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570085.668767 trace app-got 546.509 up window 87
+1798570085.669138 trace up 546.509
+1798570085.669337 trace end
+1798570085.669726 trace flip off
+1798570085.725548 trace app-got 546.565 down window 87
+1798570085.726832 trace down 546.565
+1798570085.72739 trace begin
+1798570085.757928 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570085.759542 trace app-got 546.599 up window 87
+1798570085.7602801 trace up 546.599
+1798570085.760771 trace end
+1798570085.761322 trace flip on
+1798570086.731708 trace app-got 547.571 moved window 87
+1798570086.892548 trace app-got 547.732 down window 87
+1798570086.893549 trace down 547.732
+1798570086.8939219 trace begin
+1798570086.9245281 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570086.926626 trace app-got 547.744 up window 87
+1798570086.927135 trace up 547.744
+1798570086.927494 trace end
+1798570086.928102 trace flip off
+1798570086.9984488 trace app-got 547.838 down window 87
+1798570086.999586 trace down 547.838
+1798570087.000121 trace begin
+1798570087.030652 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570087.0611749 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570087.090691 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570087.120817 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570087.1263108 trace app-got 547.965 up window 87
+1798570087.127029 trace up 547.965
+1798570087.1275868 trace end
+1798570087.128272 trace flip on
+1798570088.393923 trace app-got 549.232 moved window 87
+1798570088.512807 trace app-got 549.351 down window 87
+1798570088.514276 trace down 549.351
+1798570088.514851 trace begin
+1798570088.5462608 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570088.575498 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570088.605542 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570088.6246939 trace app-got 549.463 up window 87
+1798570088.625283 trace up 549.463
+1798570088.625589 trace end
+1798570088.626223 trace flip off
+1798570088.67243 trace app-got 549.511 down window 87
+1798570088.673835 trace down 549.511
+1798570088.674347 trace begin
+1798570088.7052479 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570088.734824 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570088.749325 trace app-got 549.588 up window 87
+1798570088.749881 trace up 549.588
+1798570088.7501721 trace end
+1798570088.750737 trace flip on
+1798570089.69415 trace app-got 550.532 moved window 87
+1798570089.825608 trace app-got 550.663 down window 87
+1798570089.826806 trace down 550.663
+1798570089.8271198 trace begin
+1798570089.8579059 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570089.888423 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570089.895128 trace app-got 550.733 up window 87
+1798570089.8958259 trace up 550.733
+1798570089.8962069 trace end
+1798570089.8966398 trace flip off
+1798570089.9635859 trace app-got 550.801 down window 87
+1798570089.965841 trace down 550.801
+1798570089.96657 trace begin
+1798570089.997232 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570090.027618 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570090.029758 trace app-got 550.867 up window 87
+1798570090.0307121 trace up 550.867
+1798570090.031296 trace end
+1798570090.0321789 trace flip on
+1798570090.958497 trace app-got 551.796 moved window 87
+1798570091.092566 trace app-got 551.930 down window 87
+1798570091.0936918 trace down 551.930
+1798570091.094064 trace begin
+1798570091.12465 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570091.1257591 trace app-got 551.963 up window 87
+1798570091.126121 trace up 551.963
+1798570091.126429 trace end
+1798570091.126771 trace flip off
+1798570091.2301102 trace app-got 552.067 down window 87
+1798570091.231684 trace down 552.067
+1798570091.232233 trace begin
+1798570091.263454 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570091.293179 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570091.323139 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570091.3353128 trace app-got 552.173 up window 87
+1798570091.335795 trace up 552.173
+1798570091.3360682 trace end
+1798570091.3365479 trace flip on
+1798570092.295008 trace app-got 553.132 moved window 87
+1798570092.413738 trace app-got 553.251 down window 87
+1798570092.414719 trace down 553.251
+1798570092.4150062 trace begin
+1798570092.445544 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570092.47541 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570092.496101 trace app-got 553.330 up window 87
+1798570092.4969292 trace up 553.330
+1798570092.497323 trace end
+1798570092.497788 trace flip off
+1798570092.6264381 trace app-got 553.462 down window 87
+1798570092.6287231 trace down 553.462
+1798570092.629251 trace begin
+1798570092.629887 trace app-got 553.463 up window 87
+1798570092.630446 trace up 553.463
+1798570092.6307812 trace end
+1798570092.631165 trace flip on
+1798570093.56081 trace app-got 554.397 moved window 87
+1798570093.685124 trace app-got 554.521 down window 87
+1798570093.6861858 trace down 554.521
+1798570093.686576 trace begin
+1798570093.718923 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570093.7318292 trace app-got 554.567 up window 87
+1798570093.732473 trace up 554.567
+1798570093.7327719 trace end
+1798570093.7331362 trace flip off
+1798570093.887659 trace app-got 554.724 down window 87
+1798570093.8885322 trace down 554.724
+1798570093.8888369 trace begin
+1798570093.889176 trace app-got 554.724 up window 87
+1798570093.889401 trace up 554.724
+1798570093.88956 trace end
+1798570093.889913 trace flip on
+1798570094.856938 trace app-got 555.693 moved window 87
+1798570095.003078 trace app-got 555.839 down window 87
+1798570095.00401 trace down 555.839
+1798570095.004331 trace begin
+1798570095.0329971 trace app-got 555.868 up window 87
+1798570095.033457 trace up 555.868
+1798570095.033736 trace end
+1798570095.034137 trace flip off
+1798570095.127909 trace app-got 555.963 down window 87
+1798570095.131429 trace down 555.963
+1798570095.132062 trace begin
+1798570095.162672 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570095.193279 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570095.222714 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570095.2442288 trace app-got 556.080 up window 87
+1798570095.244822 trace up 556.080
+1798570095.245003 trace end
+1798570095.245389 trace flip on
+1798570096.1741261 trace app-got 557.009 moved window 87
+1798570096.332037 trace app-got 557.167 down window 87
+1798570096.332989 trace down 557.167
+1798570096.333329 trace begin
+1798570096.3641639 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570096.365773 trace app-got 557.200 up window 87
+1798570096.366236 trace up 557.200
+1798570096.366488 trace end
+1798570096.366909 trace flip off
+1798570096.4627252 trace app-got 557.297 down window 87
+1798570096.465771 trace down 557.297
+1798570096.4662251 trace begin
+1798570096.497189 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570096.507772 trace app-got 557.342 up window 87
+1798570096.508102 trace up 557.342
+1798570096.508265 trace end
+1798570096.508718 trace flip on
+1798570097.4317641 trace app-got 558.266 moved window 87
+1798570097.555094 trace app-got 558.389 down window 87
+1798570097.556387 trace down 558.389
+1798570097.556855 trace begin
+1798570097.587297 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570097.6174421 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570097.6287122 trace app-got 558.463 up window 87
+1798570097.629163 trace up 558.463
+1798570097.629431 trace end
+1798570097.629796 trace flip off
+1798570097.729341 trace app-got 558.563 down window 87
+1798570097.732349 trace down 558.563
+1798570097.732858 trace begin
+1798570097.764442 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570097.7663631 trace app-got 558.600 up window 87
+1798570097.76689 trace up 558.600
+1798570097.767222 trace end
+1798570097.767839 trace flip on
+1798570098.7409759 trace app-got 559.575 moved window 87
+1798570098.901432 trace app-got 559.735 down window 87
+1798570098.902514 trace down 559.735
+1798570098.902854 trace begin
+1798570098.9324079 trace app-got 559.740 up window 87
+1798570098.933103 trace up 559.740
+1798570098.9338179 trace end
+1798570098.9346051 trace flip off
+1798570099.0351892 trace app-got 559.868 down window 87
+1798570099.036699 trace down 559.868
+1798570099.037276 trace begin
+1798570099.067719 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570099.0690598 trace app-got 559.901 up window 87
+1798570099.069571 trace up 559.901
+1798570099.069828 trace end
+1798570099.0704432 trace flip on
+1798570100.082344 trace app-got 560.915 moved window 87
+1798570100.1895862 trace app-got 561.022 down window 87
+1798570100.191061 trace down 561.022
+1798570100.191924 trace begin
+1798570100.222647 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570100.249738 trace app-got 561.082 up window 87
+1798570100.2502332 trace up 561.082
+1798570100.2505221 trace end
+1798570100.250997 trace flip off
+1798570100.389027 trace app-got 561.222 down window 87
+1798570100.390359 trace down 561.222
+1798570100.390912 trace begin
+1798570100.4121919 trace app-got 561.244 up window 87
+1798570100.412833 trace up 561.244
+1798570100.4130712 trace end
+1798570100.4137821 trace flip on
+1798570101.4061542 trace app-got 562.238 moved window 87
+1798570101.517633 trace app-got 562.350 down window 87
+1798570101.518811 trace down 562.350
+1798570101.51912 trace begin
+1798570101.549959 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570101.579945 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570101.6008282 trace app-got 562.432 up window 87
+1798570101.6018748 trace up 562.432
+1798570101.6023679 trace end
+1798570101.603004 trace flip off
+1798570101.732137 trace app-got 562.563 down window 87
+1798570101.735637 trace down 562.563
+1798570101.7361732 trace begin
+1798570101.736825 trace app-got 562.563 up window 87
+1798570101.737473 trace up 562.563
+1798570101.737832 trace end
+1798570101.738422 trace flip on
+1798570102.668161 trace app-got 563.500 moved window 87
+1798570102.7831712 trace app-got 563.615 down window 87
+1798570102.7847009 trace down 563.615
+1798570102.785233 trace begin
+1798570102.815961 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570102.846452 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570102.87572 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570102.9055781 trace app-got 563.736 up window 87
+1798570102.906137 trace up 563.736
+1798570102.906533 trace end
+1798570102.90709 trace flip off
+1798570103.0064158 trace app-got 563.838 down window 87
+1798570103.0074391 trace down 563.838
+1798570103.0078049 trace begin
+1798570103.0081902 trace app-got 563.838 up window 87
+1798570103.008498 trace up 563.838
+1798570103.008724 trace end
+1798570103.009218 trace flip on
+1798570104.29846 trace app-got 565.120 moved window 87
+1798570104.4871922 trace app-got 565.314 down window 87
+1798570104.5196261 trace down 565.314
+1798570104.5222101 trace begin
+1798570104.588341 trace app-got 565.389 up window 87
+1798570104.59323 trace up 565.389
+1798570104.593842 trace end
+1798570104.6027899 trace flip off
+1798570104.693608 trace app-got 565.465 down window 87
+1798570104.697184 trace down 565.465
+1798570104.6976829 trace begin
+1798570104.728149 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570104.758309 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570104.7702699 trace app-got 565.600 up window 87
+1798570104.7713919 trace up 565.600
+1798570104.771836 trace end
+1798570104.772386 trace flip on
+1798570105.833683 trace app-got 566.662 moved window 87
+1798570105.952069 trace app-got 566.782 down window 87
+1798570105.9532099 trace down 566.782
+1798570105.9535642 trace begin
+1798570105.984577 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570106.014019 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570106.0144138 trace app-got 566.844 up window 87
+1798570106.0147672 trace up 566.844
+1798570106.0150042 trace end
+1798570106.015655 trace flip off
+1798570106.15222 trace app-got 566.982 down window 87
+1798570106.153137 trace down 566.982
+1798570106.1534681 trace begin
+1798570106.171002 trace app-got 567.000 up window 87
+1798570106.1716099 trace up 567.000
+1798570106.172151 trace end
+1798570106.1728249 trace flip on
+1798570107.191917 trace app-got 568.021 moved window 87
+1798570107.3537111 trace app-got 568.183 down window 87
+1798570107.3551102 trace down 568.183
+1798570107.355572 trace begin
+1798570107.384458 trace app-got 568.214 up window 87
+1798570107.385169 trace up 568.214
+1798570107.385582 trace end
+1798570107.386087 trace flip off
+1798570107.565418 trace app-got 568.365 down window 87
+1798570107.573622 trace down 568.365
+1798570107.574339 trace begin
+1798570107.5762858 trace app-got 568.365 up window 87
+1798570107.577503 trace up 568.365
+1798570107.578031 trace end
+1798570107.5787191 trace flip on
+1798570108.510983 trace app-got 569.340 moved window 87
+1798570108.634439 trace app-got 569.463 down window 87
+1798570108.6355128 trace down 569.463
+1798570108.635867 trace begin
+1798570108.666877 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570108.696882 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570108.6977382 trace app-got 569.526 up window 87
+1798570108.698075 trace up 569.526
+1798570108.698295 trace end
+1798570108.698705 trace flip off
+1798570108.777457 trace app-got 569.606 down window 87
+1798570108.778544 trace down 569.606
+1798570108.778997 trace begin
+1798570108.810234 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570108.840116 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570108.869502 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570108.900311 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570108.9063969 trace app-got 569.734 up window 87
+1798570108.907157 trace up 569.734
+1798570108.907475 trace end
+1798570108.908105 trace flip on
+1798570109.888098 trace app-got 570.716 moved window 87
+1798570110.0029302 trace app-got 570.831 down window 87
+1798570110.004004 trace down 570.831
+1798570110.004395 trace begin
+1798570110.035578 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570110.0553122 trace app-got 570.883 up window 87
+1798570110.0557132 trace up 570.883
+1798570110.055932 trace end
+1798570110.0563312 trace flip off
+1798570110.181425 trace app-got 571.009 down window 87
+1798570110.182454 trace down 571.009
+1798570110.1829681 trace begin
+1798570110.214404 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570110.215801 trace app-got 571.043 up window 87
+1798570110.216346 trace up 571.043
+1798570110.216638 trace end
+1798570110.21738 trace flip on
+1798570111.214549 trace app-got 572.042 moved window 87
+1798570111.386088 trace app-got 572.213 down window 87
+1798570111.387683 trace down 572.213
+1798570111.388161 trace begin
+1798570111.388664 trace app-got 572.213 up window 87
+1798570111.3890162 trace up 572.213
+1798570111.3892698 trace end
+1798570111.3897781 trace flip off
+1798570111.48612 trace app-got 572.313 down window 87
+1798570111.487358 trace down 572.313
+1798570111.487783 trace begin
+1798570111.5189571 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570111.5483298 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570111.57393 trace app-got 572.400 up window 87
+1798570111.574949 trace up 572.400
+1798570111.575736 trace end
+1798570111.57653 trace flip on
+1798570112.665093 trace app-got 573.492 moved window 87
+1798570112.771872 trace app-got 573.598 down window 87
+1798570112.773071 trace down 573.598
+1798570112.773413 trace begin
+1798570112.804662 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570112.834515 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570112.863862 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570112.893976 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570112.908566 trace app-got 573.733 up window 87
+1798570112.909141 trace up 573.733
+1798570112.909404 trace end
+1798570112.909957 trace flip off
+1798570113.009439 trace app-got 573.834 down window 87
+1798570113.0110412 trace down 573.834
+1798570113.011639 trace begin
+1798570113.012199 trace app-got 573.835 up window 87
+1798570113.012576 trace up 573.835
+1798570113.0127969 trace end
+1798570113.013301 trace flip on
+1798570113.9540648 trace app-got 574.780 moved window 87
+1798570114.0746799 trace app-got 574.901 down window 87
+1798570114.0757232 trace down 574.901
+1798570114.0760288 trace begin
+1798570114.106837 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570114.136639 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570114.138 trace app-got 574.963 up window 87
+1798570114.13837 trace up 574.963
+1798570114.138803 trace end
+1798570114.1392379 trace flip off
+1798570114.2764878 trace app-got 575.102 down window 87
+1798570114.277545 trace down 575.102
+1798570114.277965 trace begin
+1798570114.303811 trace app-got 575.114 up window 87
+1798570114.304515 trace up 575.114
+1798570114.304747 trace end
+1798570114.3053331 trace flip on
+1798570115.2612262 trace app-got 576.087 moved window 87
+1798570115.371367 trace app-got 576.197 down window 87
+1798570115.37257 trace down 576.197
+1798570115.3729591 trace begin
+1798570115.404169 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570115.43418 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570115.444337 trace app-got 576.269 up window 87
+1798570115.444828 trace up 576.269
+1798570115.445105 trace end
+1798570115.445638 trace flip off
+1798570115.554977 trace app-got 576.380 down window 87
+1798570115.555937 trace down 576.380
+1798570115.556279 trace begin
+1798570115.5872688 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570115.587768 trace app-got 576.413 up window 87
+1798570115.58808 trace up 576.413
+1798570115.588326 trace end
+1798570115.58888 trace flip on
+1798570116.553314 trace app-got 577.378 moved window 87
+1798570116.671802 trace app-got 577.497 down window 87
+1798570116.6727629 trace down 577.497
+1798570116.6730251 trace begin
+1798570116.70408 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570116.734581 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570116.763428 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570116.763853 trace app-got 577.588 up window 87
+1798570116.764124 trace up 577.588
+1798570116.764313 trace end
+1798570116.764777 trace flip off
+1798570116.855334 trace app-got 577.680 down window 87
+1798570116.856216 trace down 577.680
+1798570116.856607 trace begin
+1798570116.8871489 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570116.9056668 trace app-got 577.730 up window 87
+1798570116.906097 trace up 577.730
+1798570116.906291 trace end
+1798570116.906723 trace flip on
+1798570117.8825889 trace app-got 578.707 moved window 87
+1798570118.019878 trace app-got 578.844 down window 87
+1798570118.020885 trace down 578.844
+1798570118.0212069 trace begin
+1798570118.051826 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570118.082195 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570118.1062431 trace app-got 578.929 up window 87
+1798570118.106628 trace up 578.929
+1798570118.1068559 trace end
+1798570118.107325 trace flip off
+1798570118.150764 trace app-got 578.975 down window 87
+1798570118.1516318 trace down 578.975
+1798570118.151938 trace begin
+1798570118.182817 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570118.212716 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570118.242405 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570118.272804 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570118.277718 trace app-got 579.101 up window 87
+1798570118.278372 trace up 579.101
+1798570118.278687 trace end
+1798570118.279191 trace flip on
+1798570119.217808 trace app-got 580.041 moved window 87
+1798570119.341693 trace app-got 580.163 down window 87
+1798570119.342649 trace down 580.163
+1798570119.342905 trace begin
+1798570119.374127 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570119.383315 trace app-got 580.207 up window 87
+1798570119.383707 trace up 580.207
+1798570119.383935 trace end
+1798570119.384258 trace flip off
+1798570119.4901671 trace app-got 580.313 down window 87
+1798570119.491364 trace down 580.313
+1798570119.491736 trace begin
+1798570119.5228472 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570119.553015 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570119.583126 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570119.6106749 trace app-got 580.433 up window 87
+1798570119.611127 trace up 580.433
+1798570119.61152 trace end
+1798570119.612093 trace flip on
+1798570120.541129 trace app-got 581.364 moved window 87
+1798570120.701484 trace app-got 581.524 down window 87
+1798570120.70252 trace down 581.524
+1798570120.702862 trace begin
+1798570120.724165 trace app-got 581.547 up window 87
+1798570120.724537 trace up 581.547
+1798570120.724729 trace end
+1798570120.7250729 trace flip off
+1798570120.810159 trace app-got 581.633 down window 87
+1798570120.811471 trace down 581.633
+1798570120.812042 trace begin
+1798570120.842948 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570120.8728518 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570120.890619 trace app-got 581.713 up window 87
+1798570120.89108 trace up 581.713
+1798570120.891324 trace end
+1798570120.891924 trace flip on
+1798570121.821404 trace app-got 582.643 moved window 87
+1798570121.929582 trace app-got 582.752 down window 87
+1798570121.930711 trace down 582.752
+1798570121.9309978 trace begin
+1798570121.96214 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570121.991856 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570121.9930282 trace app-got 582.815 up window 87
+1798570121.993367 trace up 582.815
+1798570121.9935598 trace end
+1798570121.99396 trace flip off
+1798570122.090857 trace app-got 582.913 down window 87
+1798570122.0917392 trace down 582.913
+1798570122.0920439 trace begin
+1798570122.1227279 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570122.153545 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570122.183197 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570122.211734 trace app-got 583.033 up window 87
+1798570122.2124681 trace up 583.033
+1798570122.2128658 trace end
+1798570122.21347 trace flip on
+1798570123.189194 trace app-got 584.010 moved window 87
+1798570123.29991 trace app-got 584.121 down window 87
+1798570123.301065 trace down 584.121
+1798570123.301415 trace begin
+1798570123.332571 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570123.363052 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570123.3795981 trace app-got 584.200 up window 87
+1798570123.380548 trace up 584.200
+1798570123.381225 trace end
+1798570123.3818731 trace flip off
+1798570123.458685 trace app-got 584.280 down window 87
+1798570123.4597058 trace down 584.280
+1798570123.4600759 trace begin
+1798570123.4907 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570123.517322 trace app-got 584.338 up window 87
+1798570123.517922 trace up 584.338
+1798570123.518241 trace end
+1798570123.5187979 trace flip on
+1798570124.466487 trace app-got 585.287 moved window 87
+1798570124.574321 trace app-got 585.393 down window 87
+1798570124.575398 trace down 585.393
+1798570124.575717 trace begin
+1798570124.606777 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570124.632862 trace app-got 585.453 up window 87
+1798570124.6333141 trace up 585.453
+1798570124.633603 trace end
+1798570124.633975 trace flip off
+1798570124.792516 trace app-got 585.613 down window 87
+1798570124.793735 trace down 585.613
+1798570124.794245 trace begin
+1798570124.794822 trace app-got 585.613 up window 87
+1798570124.795274 trace up 585.613
+1798570124.795578 trace end
+1798570124.795992 trace flip on
+1798570125.753902 trace app-got 586.574 moved window 87
+1798570125.8774571 trace app-got 586.696 down window 87
+1798570125.878437 trace down 586.696
+1798570125.8787231 trace begin
+1798570125.90938 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570125.9211621 trace app-got 586.741 up window 87
+1798570125.921566 trace up 586.741
+1798570125.921777 trace end
+1798570125.922289 trace flip off
+1798570126.049151 trace app-got 586.869 down window 87
+1798570126.050616 trace down 586.869
+1798570126.051218 trace begin
+1798570126.082346 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570126.111954 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570126.1421099 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570126.146034 trace app-got 586.965 up window 87
+1798570126.146939 trace up 586.965
+1798570126.147454 trace end
+1798570126.1481109 trace flip on
+1798570127.081389 trace app-got 587.901 moved window 87
+1798570127.23112 trace app-got 588.051 down window 87
+1798570127.2321439 trace down 588.051
+1798570127.2324572 trace begin
+1798570127.2482538 trace app-got 588.067 up window 87
+1798570127.248942 trace up 588.067
+1798570127.249264 trace end
+1798570127.249631 trace flip off
+1798570127.348027 trace app-got 588.167 down window 87
+1798570127.349272 trace down 588.167
+1798570127.349762 trace begin
+1798570127.3803082 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570127.411181 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570127.413866 trace app-got 588.233 up window 87
+1798570127.414407 trace up 588.233
+1798570127.414785 trace end
+1798570127.415221 trace flip on
+1798570128.40732 trace app-got 589.226 moved window 87
+1798570128.578192 trace app-got 589.397 down window 87
+1798570128.579216 trace down 589.397
+1798570128.57952 trace begin
+1798570128.579875 trace app-got 589.397 up window 87
+1798570128.580111 trace up 589.397
+1798570128.580316 trace end
+1798570128.580615 trace flip off
+1798570128.6812491 trace app-got 589.497 down window 87
+1798570128.682787 trace down 589.497
+1798570128.683286 trace begin
+1798570128.7139401 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570128.743727 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570128.774321 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570128.802119 trace app-got 589.621 up window 87
+1798570128.802597 trace up 589.621
+1798570128.8028212 trace end
+1798570128.8033562 trace flip on
+1798570129.75105 trace app-got 590.569 moved window 87
+1798570129.915598 trace app-got 590.733 down window 87
+1798570129.916678 trace down 590.733
+1798570129.916977 trace begin
+1798570129.917337 trace app-got 590.734 up window 87
+1798570129.91756 trace up 590.734
+1798570129.917762 trace end
+1798570129.9180999 trace flip off
+1798570130.0160332 trace app-got 590.834 down window 87
+1798570130.017284 trace down 590.834
+1798570130.01777 trace begin
+1798570130.048336 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570130.078157 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570130.0814319 trace app-got 590.899 up window 87
+1798570130.082312 trace up 590.899
+1798570130.082685 trace end
+1798570130.083229 trace flip on
+1798570131.06336 trace app-got 591.881 moved window 87
+1798570131.188386 trace app-got 592.006 down window 87
+1798570131.1893969 trace down 592.006
+1798570131.189678 trace begin
+1798570131.22009 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570131.229161 trace app-got 592.047 up window 87
+1798570131.229525 trace up 592.047
+1798570131.229828 trace end
+1798570131.23027 trace flip off
+1798570131.3964782 trace app-got 592.213 down window 87
+1798570131.397676 trace down 592.213
+1798570131.398073 trace begin
+1798570131.39848 trace app-got 592.214 up window 87
+1798570131.39874 trace up 592.214
+1798570131.399045 trace end
+1798570131.39936 trace flip on
+1798570132.324455 trace app-got 593.141 moved window 87
+1798570132.4462419 trace app-got 593.263 down window 87
+1798570132.447256 trace down 593.263
+1798570132.447598 trace begin
+1798570132.478601 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570132.508232 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570132.521113 trace app-got 593.338 up window 87
+1798570132.521491 trace up 593.338
+1798570132.521683 trace end
+1798570132.522074 trace flip off
+1798570132.592813 trace app-got 593.410 down window 87
+1798570132.5937219 trace down 593.410
+1798570132.594049 trace begin
+1798570132.624426 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570132.655036 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570132.656116 trace app-got 593.473 up window 87
+1798570132.656503 trace up 593.473
+1798570132.656691 trace end
+1798570132.657218 trace flip on
+1798570133.646533 trace app-got 594.463 moved window 87
+1798570133.825883 trace app-got 594.642 down window 87
+1798570133.826898 trace down 594.642
+1798570133.82718 trace begin
+1798570133.827755 trace app-got 594.642 up window 87
+1798570133.828017 trace up 594.642
+1798570133.828351 trace end
+1798570133.828628 trace flip off
+1798570133.963678 trace app-got 594.780 down window 87
+1798570133.96457 trace down 594.780
+1798570133.964885 trace begin
+1798570133.9801369 trace app-got 594.792 up window 87
+1798570133.9805589 trace up 594.792
+1798570133.9807491 trace end
+1798570133.981281 trace flip on
+1798570135.006812 trace app-got 595.822 moved window 87
+1798570135.121433 trace app-got 595.937 down window 87
+1798570135.122563 trace down 595.937
+1798570135.122879 trace begin
+1798570135.153791 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570135.1835918 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570135.186377 trace app-got 596.001 up window 87
+1798570135.1873322 trace up 596.001
+1798570135.187854 trace end
+1798570135.1884809 trace flip off
+1798570135.32634 trace app-got 596.142 down window 87
+1798570135.327395 trace down 596.142
+1798570135.327814 trace begin
+1798570135.358774 trace app-got 596.174 up window 87
+1798570135.3592958 trace up 596.174
+1798570135.359552 trace end
+1798570135.360059 trace flip on
+1798570136.304224 trace app-got 597.119 moved window 87
+1798570136.426207 trace app-got 597.241 down window 87
+1798570136.427281 trace down 597.241
+1798570136.427627 trace begin
+1798570136.458389 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570136.4880772 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570136.51828 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570136.523368 trace app-got 597.338 up window 87
+1798570136.5237498 trace up 597.338
+1798570136.523972 trace end
+1798570136.5243711 trace flip off
+1798570136.573172 trace app-got 597.388 down window 87
+1798570136.5743 trace down 597.388
+1798570136.574669 trace begin
+1798570136.605612 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570136.631795 trace app-got 597.446 up window 87
+1798570136.632359 trace up 597.446
+1798570136.632649 trace end
+1798570136.6330972 trace flip on
+1798570137.562475 trace app-got 598.377 moved window 87
+1798570137.6758142 trace app-got 598.490 down window 87
+1798570137.676873 trace down 598.490
+1798570137.677191 trace begin
+1798570137.708232 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570137.738457 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570137.767905 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570137.798263 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570137.799412 trace app-got 598.613 up window 87
+1798570137.799773 trace up 598.613
+1798570137.7999911 trace end
+1798570137.800434 trace flip off
+1798570137.8993049 trace app-got 598.713 down window 87
+1798570137.900378 trace down 598.713
+1798570137.900828 trace begin
+1798570137.9014292 trace app-got 598.713 up window 87
+1798570137.9017658 trace up 598.713
+1798570137.901974 trace end
+1798570137.902523 trace flip on
+1798570138.8219051 trace app-got 599.636 moved window 87
+1798570138.929307 trace app-got 599.743 down window 87
+1798570138.930274 trace down 599.743
+1798570138.930543 trace begin
+1798570138.9608479 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570138.991582 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570139.02093 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570139.051106 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570139.052275 trace app-got 599.865 up window 87
+1798570139.052794 trace up 599.865
+1798570139.0532398 trace end
+1798570139.053817 trace flip off
+1798570139.1539922 trace app-got 599.967 down window 87
+1798570139.1555362 trace down 599.967
+1798570139.1560578 trace begin
+1798570139.156672 trace app-got 599.967 up window 87
+1798570139.157003 trace up 599.967
+1798570139.157193 trace end
+1798570139.157587 trace flip on
+1798570140.116715 trace app-got 600.928 moved window 87
+1798570140.284807 trace app-got 601.097 down window 87
+1798570140.285887 trace down 601.097
+1798570140.286206 trace begin
+1798570140.286588 trace app-got 601.097 up window 87
+1798570140.2868152 trace up 601.097
+1798570140.287054 trace end
+1798570140.287404 trace flip off
+1798570140.387506 trace app-got 601.200 down window 87
+1798570140.388829 trace down 601.200
+1798570140.3895369 trace begin
+1798570140.420753 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570140.451235 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570140.4703078 trace app-got 601.283 up window 87
+1798570140.470727 trace up 601.283
+1798570140.470937 trace end
+1798570140.471387 trace flip on
+1798570141.4461231 trace app-got 602.258 moved window 87
+1798570141.6198359 trace app-got 602.432 down window 87
+1798570141.6208792 trace down 602.432
+1798570141.621304 trace begin
+1798570141.621714 trace app-got 602.432 up window 87
+1798570141.622013 trace up 602.432
+1798570141.622261 trace end
+1798570141.62255 trace flip off
+1798570141.717904 trace app-got 602.530 down window 87
+1798570141.7212749 trace down 602.530
+1798570141.721966 trace begin
+1798570141.752802 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570141.775928 trace app-got 602.588 up window 87
+1798570141.7764258 trace up 602.588
+1798570141.776694 trace end
+1798570141.777151 trace flip on
+1798570142.724648 trace app-got 603.536 moved window 87
+1798570142.859812 trace app-got 603.671 down window 87
+1798570142.860783 trace down 603.671
+1798570142.861062 trace begin
+1798570142.889544 trace app-got 603.701 up window 87
+1798570142.89003 trace up 603.701
+1798570142.8902822 trace end
+1798570142.89078 trace flip off
+1798570143.060858 trace app-got 603.872 down window 87
+1798570143.06175 trace down 603.872
+1798570143.062083 trace begin
+1798570143.062443 trace app-got 603.872 up window 87
+1798570143.062684 trace up 603.872
+1798570143.062875 trace end
+1798570143.06321 trace flip on
+1798570144.031855 trace app-got 604.843 moved window 87
+1798570144.1894011 trace app-got 605.000 down window 87
+1798570144.190455 trace down 605.000
+1798570144.1907392 trace begin
+1798570144.221232 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570144.221966 trace app-got 605.030 up window 87
+1798570144.222336 trace up 605.030
+1798570144.222691 trace end
+1798570144.2234368 trace flip off
+1798570144.335256 trace app-got 605.146 down window 87
+1798570144.336113 trace down 605.146
+1798570144.336391 trace begin
+1798570144.367353 trace look buttons 1 session true hid false mode NSEventTrackingRunLoopMode
+1798570144.368194 trace app-got 605.179 up window 87
+1798570144.3685641 trace up 605.179
+1798570144.368743 trace end
+1798570144.369175 trace flip on
+1798570145.300489 trace app-got 606.111 moved window 87
+1798570145.428473 trace app-got 606.239 down window 87
+1798570145.429477 trace down 606.239
+1798570145.429776 trace begin
+1798570145.460349 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570145.46959 trace app-got 606.280 up window 87
+1798570145.470038 trace up 606.280
+1798570145.4703112 trace end
+1798570145.470666 trace flip off
+1798570145.567264 trace app-got 606.378 down window 87
+1798570145.568169 trace down 606.378
+1798570145.5685601 trace begin
+1798570145.599271 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570145.6269422 trace app-got 606.437 up window 87
+1798570145.6273289 trace up 606.437
+1798570145.627512 trace end
+1798570145.627914 trace flip on
+1798570146.565731 trace app-got 607.375 moved window 87
+1798570146.690475 trace app-got 607.500 down window 87
+1798570146.691884 trace down 607.500
+1798570146.692266 trace begin
+1798570146.722991 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570146.734654 trace app-got 607.544 up window 87
+1798570146.7350411 trace up 607.544
+1798570146.735499 trace end
+1798570146.735904 trace flip off
+1798570146.831142 trace app-got 607.641 down window 87
+1798570146.832522 trace down 607.641
+1798570146.832951 trace begin
+1798570146.8635511 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570146.894575 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570146.923612 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570146.9244518 trace app-got 607.733 up window 87
+1798570146.925085 trace up 607.733
+1798570146.925421 trace end
+1798570146.926022 trace flip on
+1798570147.874744 trace app-got 608.684 moved window 87
+1798570147.984857 trace app-got 608.793 down window 87
+1798570147.985996 trace down 608.793
+1798570147.9863791 trace begin
+1798570148.0169 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570148.047395 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570148.054644 trace app-got 608.863 up window 87
+1798570148.055256 trace up 608.863
+1798570148.055619 trace end
+1798570148.0560799 trace flip off
+1798570148.142642 trace app-got 608.952 down window 87
+1798570148.14362 trace down 608.952
+1798570148.143972 trace begin
+1798570148.174879 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570148.204752 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570148.234431 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570148.2651749 trace look buttons 1 session true hid false mode NSEventTrackingRunLoopMode
+1798570148.26622 trace app-got 609.075 up window 87
+1798570148.266743 trace up 609.075
+1798570148.2670121 trace end
+1798570148.267544 trace flip on
+1798570149.212812 trace app-got 610.021 moved window 87
+1798570149.321444 trace app-got 610.130 down window 87
+1798570149.3226728 trace down 610.130
+1798570149.3229752 trace begin
+1798570149.354193 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570149.384138 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570149.41354 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570149.44014 trace app-got 610.248 up window 87
+1798570149.440613 trace up 610.248
+1798570149.440887 trace end
+1798570149.441421 trace flip off
+1798570149.5440679 trace app-got 610.352 down window 87
+1798570149.545016 trace down 610.352
+1798570149.545415 trace begin
+1798570149.5458431 trace app-got 610.352 up window 87
+1798570149.5461612 trace up 610.352
+1798570149.546335 trace end
+1798570149.546895 trace flip on
+1798570150.472785 trace app-got 611.281 moved window 87
+1798570150.5969071 trace app-got 611.404 down window 87
+1798570150.598474 trace down 611.404
+1798570150.5988321 trace begin
+1798570150.629591 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570150.639348 trace app-got 611.447 up window 87
+1798570150.6397262 trace up 611.447
+1798570150.639929 trace end
+1798570150.6402888 trace flip off
+1798570150.779875 trace app-got 611.587 down window 87
+1798570150.7810102 trace down 611.587
+1798570150.7813601 trace begin
+1798570150.798617 trace app-got 611.606 up window 87
+1798570150.799128 trace up 611.606
+1798570150.7994041 trace end
+1798570150.799821 trace flip on
+1798570151.723979 trace app-got 612.531 moved window 87
+1798570151.865603 trace app-got 612.673 down window 87
+1798570151.8665829 trace down 612.673
+1798570151.86686 trace begin
+1798570151.8915539 trace app-got 612.698 up window 87
+1798570151.8920379 trace up 612.698
+1798570151.892565 trace end
+1798570151.893052 trace flip off
+1798570152.030616 trace app-got 612.838 down window 87
+1798570152.031517 trace down 612.838
+1798570152.031901 trace begin
+1798570152.059781 trace app-got 612.866 up window 87
+1798570152.060318 trace up 612.866
+1798570152.060886 trace end
+1798570152.061373 trace flip on
+1798570153.031954 trace app-got 613.838 moved window 87
+1798570153.1997771 trace app-got 614.006 down window 87
+1798570153.2010288 trace down 614.006
+1798570153.201405 trace begin
+1798570153.202245 trace app-got 614.006 up window 87
+1798570153.202687 trace up 614.006
+1798570153.203011 trace end
+1798570153.203408 trace flip off
+1798570153.3593202 trace app-got 614.165 down window 87
+1798570153.360804 trace down 614.165
+1798570153.3614159 trace begin
+1798570153.362076 trace app-got 614.165 up window 87
+1798570153.362458 trace up 614.165
+1798570153.362632 trace end
+1798570153.363051 trace flip on
+1798570154.332182 trace app-got 615.138 moved window 87
+1798570154.438535 trace app-got 615.244 down window 87
+1798570154.439493 trace down 615.244
+1798570154.4397678 trace begin
+1798570154.470259 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570154.500279 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570154.501121 trace app-got 615.307 up window 87
+1798570154.501415 trace up 615.307
+1798570154.501605 trace end
+1798570154.501957 trace flip off
+1798570154.661233 trace app-got 615.466 down window 87
+1798570154.662586 trace down 615.466
+1798570154.663177 trace begin
+1798570154.66369 trace app-got 615.466 up window 87
+1798570154.663968 trace up 615.466
+1798570154.664132 trace end
+1798570154.6645808 trace flip on
+1798570155.6077662 trace app-got 616.413 moved window 87
+1798570155.7422 trace app-got 616.547 down window 87
+1798570155.743346 trace down 616.547
+1798570155.743665 trace begin
+1798570155.774385 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570155.775068 trace app-got 616.580 up window 87
+1798570155.775558 trace up 616.580
+1798570155.775852 trace end
+1798570155.77627 trace flip off
+1798570155.9440188 trace app-got 616.749 down window 87
+1798570155.9449348 trace down 616.749
+1798570155.945341 trace begin
+1798570155.945805 trace app-got 616.749 up window 87
+1798570155.9461188 trace up 616.749
+1798570155.946348 trace end
+1798570155.946673 trace flip on
+1798570156.874405 trace app-got 617.679 moved window 87
+1798570157.039572 trace app-got 617.844 down window 87
+1798570157.040554 trace down 617.844
+1798570157.040842 trace begin
+1798570157.041175 trace app-got 617.844 up window 87
+1798570157.041398 trace up 617.844
+1798570157.041607 trace end
+1798570157.0418549 trace flip off
+1798570157.141531 trace app-got 617.946 down window 87
+1798570157.142394 trace down 617.946
+1798570157.1427011 trace begin
+1798570157.173963 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570157.2039409 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570157.228848 trace app-got 618.033 up window 87
+1798570157.2294788 trace up 618.033
+1798570157.2299008 trace end
+1798570157.230643 trace flip on
+1798570158.205869 trace app-got 619.009 moved window 87
+1798570158.360234 trace app-got 619.164 down window 87
+1798570158.361722 trace down 619.164
+1798570158.36221 trace begin
+1798570158.392976 trace app-got 619.180 up window 87
+1798570158.3935142 trace up 619.180
+1798570158.3938298 trace end
+1798570158.394448 trace flip off
+1798570158.4735332 trace app-got 619.277 down window 87
+1798570158.4750462 trace down 619.277
+1798570158.475836 trace begin
+1798570158.506411 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570158.536871 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570158.563998 trace app-got 619.366 up window 87
+1798570158.565239 trace up 619.366
+1798570158.56593 trace end
+1798570158.566856 trace flip on
+1798570159.562854 trace app-got 620.366 moved window 87
+1798570159.7270288 trace app-got 620.530 down window 87
+1798570159.728329 trace down 620.530
+1798570159.7287111 trace begin
+1798570159.754208 trace app-got 620.533 up window 87
+1798570159.754603 trace up 620.533
+1798570159.7548509 trace end
+1798570159.755275 trace flip off
+1798570159.859822 trace app-got 620.663 down window 87
+1798570159.86415 trace down 620.663
+1798570159.8646998 trace begin
+1798570159.896461 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570159.925991 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570159.956182 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570159.962545 trace app-got 620.765 up window 87
+1798570159.963025 trace up 620.765
+1798570159.9636478 trace end
+1798570159.964283 trace flip on
+1798570160.915684 trace app-got 621.718 moved window 87
+1798570161.094882 trace app-got 621.896 down window 87
+1798570161.0960221 trace down 621.896
+1798570161.096411 trace begin
+1798570161.096869 trace app-got 621.896 up window 87
+1798570161.097209 trace up 621.896
+1798570161.0974789 trace end
+1798570161.097909 trace flip off
+1798570161.1971002 trace app-got 621.999 down window 87
+1798570161.1988192 trace down 621.999
+1798570161.199377 trace begin
+1798570161.229826 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570161.241809 trace app-got 622.044 up window 87
+1798570161.24226 trace up 622.044
+1798570161.242457 trace end
+1798570161.243094 trace flip on
+1798570162.173481 trace app-got 622.975 moved window 87
+1798570162.312907 trace app-got 623.115 down window 87
+1798570162.314021 trace down 623.115
+1798570162.314427 trace begin
+1798570162.345203 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570162.3749409 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570162.405338 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570162.411653 trace app-got 623.213 up window 87
+1798570162.412349 trace up 623.213
+1798570162.412741 trace end
+1798570162.4131799 trace flip off
+1798570162.466357 trace app-got 623.267 down window 87
+1798570162.4677 trace down 623.267
+1798570162.468231 trace begin
+1798570162.498677 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570162.5299358 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570162.535667 trace app-got 623.337 up window 87
+1798570162.536087 trace up 623.337
+1798570162.536399 trace end
+1798570162.536972 trace flip on
+1798570163.464589 trace app-got 624.266 moved window 87
+1798570163.5726771 trace app-got 624.374 down window 87
+1798570163.573803 trace down 624.374
+1798570163.574132 trace begin
+1798570163.604579 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570163.632875 trace app-got 624.433 up window 87
+1798570163.6336188 trace up 624.433
+1798570163.634084 trace end
+1798570163.6345649 trace flip off
+1798570163.78546 trace app-got 624.586 down window 87
+1798570163.7866092 trace down 624.586
+1798570163.787096 trace begin
+1798570163.802964 trace app-got 624.604 up window 87
+1798570163.803467 trace up 624.604
+1798570163.803766 trace end
+1798570163.804286 trace flip on
+1798570164.7206578 trace app-got 625.521 moved window 87
+1798570164.8259602 trace app-got 625.626 down window 87
+1798570164.82698 trace down 625.626
+1798570164.827255 trace begin
+1798570164.85799 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570164.888345 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570164.918227 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570164.932194 trace app-got 625.730 up window 87
+1798570164.9328241 trace up 625.730
+1798570164.9332762 trace end
+1798570164.933819 trace flip off
+1798570164.98877 trace app-got 625.789 down window 87
+1798570164.989624 trace down 625.789
+1798570164.989927 trace begin
+1798570165.02064 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570165.051035 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570165.0626678 trace app-got 625.863 up window 87
+1798570165.063074 trace up 625.863
+1798570165.063256 trace end
+1798570165.063706 trace flip on
+1798570166.063823 trace app-got 626.864 moved window 87
+1798570166.192861 trace app-got 626.992 down window 87
+1798570166.193925 trace down 626.992
+1798570166.194196 trace begin
+1798570166.224594 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570166.255187 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570166.2847528 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570166.290539 trace app-got 627.090 up window 87
+1798570166.290985 trace up 627.090
+1798570166.291265 trace end
+1798570166.291729 trace flip off
+1798570166.332584 trace app-got 627.132 down window 87
+1798570166.333848 trace down 627.132
+1798570166.334412 trace begin
+1798570166.364934 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570166.3948221 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570166.407094 trace app-got 627.207 up window 87
+1798570166.407569 trace up 627.207
+1798570166.407827 trace end
+1798570166.408245 trace flip on
+1798570167.324038 trace app-got 628.122 moved window 87
+1798570167.455009 trace app-got 628.254 down window 87
+1798570167.4559941 trace down 628.254
+1798570167.4562821 trace begin
+1798570167.487246 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570167.516718 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570167.547058 trace app-got 628.346 up window 87
+1798570167.547443 trace up 628.346
+1798570167.547643 trace end
+1798570167.548027 trace flip off
+1798570167.6111898 trace app-got 628.410 down window 87
+1798570167.612371 trace down 628.410
+1798570167.6127992 trace begin
+1798570167.643958 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570167.65606 trace app-got 628.455 up window 87
+1798570167.6565042 trace up 628.455
+1798570167.656754 trace end
+1798570167.6571279 trace flip on
+1798570168.65804 trace app-got 629.457 moved window 87
+1798570168.7891002 trace app-got 629.588 down window 87
+1798570168.790132 trace down 629.588
+1798570168.7904139 trace begin
+1798570168.820843 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570168.8224912 trace app-got 629.621 up window 87
+1798570168.8228521 trace up 629.621
+1798570168.8230572 trace end
+1798570168.823516 trace flip off
+1798570168.931318 trace app-got 629.730 down window 87
+1798570168.9346108 trace down 629.730
+1798570168.935114 trace begin
+1798570168.965956 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570168.996279 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570169.0263438 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570169.045319 trace app-got 629.844 up window 87
+1798570169.045644 trace up 629.844
+1798570169.045807 trace end
+1798570169.046274 trace flip on
+1798570169.992947 trace app-got 630.791 moved window 87
+1798570170.155091 trace app-got 630.953 down window 87
+1798570170.156107 trace down 630.953
+1798570170.156496 trace begin
+1798570170.1679978 trace app-got 630.963 up window 87
+1798570170.168643 trace up 630.963
+1798570170.168922 trace end
+1798570170.1696172 trace flip off
+1798570170.2597198 trace app-got 631.058 down window 87
+1798570170.260782 trace down 631.058
+1798570170.261354 trace begin
+1798570170.292599 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570170.320504 trace app-got 631.118 up window 87
+1798570170.320914 trace up 631.118
+1798570170.321262 trace end
+1798570170.321776 trace flip on
+1798570171.2784262 trace app-got 632.076 moved window 87
+1798570171.3846998 trace app-got 632.182 down window 87
+1798570171.385868 trace down 632.182
+1798570171.386294 trace begin
+1798570171.417305 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570171.446852 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570171.4478421 trace app-got 632.245 up window 87
+1798570171.448189 trace up 632.245
+1798570171.448399 trace end
+1798570171.448909 trace flip off
+1798570171.5506392 trace app-got 632.348 down window 87
+1798570171.551589 trace down 632.348
+1798570171.551918 trace begin
+1798570171.582563 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570171.605396 trace app-got 632.402 up window 87
+1798570171.606001 trace up 632.402
+1798570171.6063871 trace end
+1798570171.606848 trace flip on
+1798570172.653141 trace app-got 633.450 moved window 87
+1798570172.766695 trace app-got 633.563 down window 87
+1798570172.767847 trace down 633.563
+1798570172.768211 trace begin
+1798570172.799617 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570172.828856 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570172.8376498 trace app-got 633.634 up window 87
+1798570172.8384218 trace up 633.634
+1798570172.838821 trace end
+1798570172.839262 trace flip off
+1798570172.96903 trace app-got 633.765 down window 87
+1798570172.970487 trace down 633.765
+1798570172.9711618 trace begin
+1798570172.9998279 trace app-got 633.778 up window 87
+1798570173.000202 trace up 633.778
+1798570173.000448 trace end
+1798570173.00087 trace flip on
+1798570173.936279 trace app-got 634.732 moved window 87
+1798570174.067138 trace app-got 634.863 down window 87
+1798570174.068249 trace down 634.863
+1798570174.0685802 trace begin
+1798570174.099817 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570174.129294 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570174.1593919 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570174.1718469 trace app-got 634.967 up window 87
+1798570174.1725922 trace up 634.967
+1798570174.1729631 trace end
+1798570174.173605 trace flip off
+1798570174.204506 trace app-got 634.997 down window 87
+1798570174.206032 trace down 634.997
+1798570174.206715 trace begin
+1798570174.237916 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570174.2686648 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570174.2974381 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570174.305603 trace app-got 635.097 up window 87
+1798570174.314898 trace up 635.097
+1798570174.3191838 trace end
+1798570174.320719 trace flip on
+1798570175.238296 trace app-got 636.034 moved window 87
+1798570175.4052482 trace app-got 636.200 down window 87
+1798570175.406441 trace down 636.200
+1798570175.406808 trace begin
+1798570175.4072042 trace app-got 636.201 up window 87
+1798570175.407507 trace up 636.201
+1798570175.407954 trace end
+1798570175.4084 trace flip off
+1798570175.504459 trace app-got 636.299 down window 87
+1798570175.505899 trace down 636.299
+1798570175.506542 trace begin
+1798570175.537468 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570175.567816 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570175.597444 trace look buttons 1 session true hid false mode NSEventTrackingRunLoopMode
+1798570175.598184 trace app-got 636.393 up window 87
+1798570175.5984712 trace up 636.393
+1798570175.598639 trace end
+1798570175.599051 trace flip on
+1798570176.589349 trace app-got 637.384 moved window 87
+1798570176.756933 trace app-got 637.551 down window 87
+1798570176.758282 trace down 637.551
+1798570176.758596 trace begin
+1798570176.7590408 trace app-got 637.551 up window 87
+1798570176.759272 trace up 637.551
+1798570176.759476 trace end
+1798570176.7598 trace flip off
+1798570176.853743 trace app-got 637.648 down window 87
+1798570176.854641 trace down 637.648
+1798570176.855051 trace begin
+1798570176.885783 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570176.915529 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570176.945735 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570176.951247 trace app-got 637.746 up window 87
+1798570176.9517388 trace up 637.746
+1798570176.951994 trace end
+1798570176.9523768 trace flip on
+1798570177.9185948 trace app-got 638.713 moved window 87
+1798570178.058886 trace app-got 638.853 down window 87
+1798570178.059894 trace down 638.853
+1798570178.0601811 trace begin
+1798570178.090806 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570178.091817 trace app-got 638.886 up window 87
+1798570178.092152 trace up 638.886
+1798570178.0923529 trace end
+1798570178.092742 trace flip off
+1798570178.185612 trace app-got 638.980 down window 87
+1798570178.1866531 trace down 638.980
+1798570178.187021 trace begin
+1798570178.217788 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570178.247505 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570178.269335 trace app-got 639.063 up window 87
+1798570178.269799 trace up 639.063
+1798570178.270056 trace end
+1798570178.270495 trace flip on
+1798570179.228207 trace app-got 640.022 moved window 87
+1798570179.3467631 trace app-got 640.140 down window 87
+1798570179.347754 trace down 640.140
+1798570179.348028 trace begin
+1798570179.378716 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570179.4089332 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570179.438706 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570179.457285 trace app-got 640.251 up window 87
+1798570179.457726 trace up 640.251
+1798570179.457993 trace end
+1798570179.4583569 trace flip off
+1798570179.544238 trace app-got 640.338 down window 87
+1798570179.545151 trace down 640.338
+1798570179.545466 trace begin
+1798570179.570437 trace app-got 640.363 up window 87
+1798570179.570829 trace up 640.363
+1798570179.571093 trace end
+1798570179.571488 trace flip on
+1798570180.580748 trace app-got 641.374 moved window 87
+1798570180.7404199 trace app-got 641.533 down window 87
+1798570180.741368 trace down 641.533
+1798570180.7416348 trace begin
+1798570180.7703462 trace app-got 641.544 up window 87
+1798570180.7707438 trace up 641.544
+1798570180.770945 trace end
+1798570180.771593 trace flip off
+1798570180.8543282 trace app-got 641.647 down window 87
+1798570180.8552709 trace down 641.647
+1798570180.8555698 trace begin
+1798570180.886716 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570180.9165092 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570180.920265 trace app-got 641.713 up window 87
+1798570180.920951 trace up 641.713
+1798570180.9213061 trace end
+1798570180.9217749 trace flip on
+1798570181.860015 trace app-got 642.652 moved window 87
+1798570181.981831 trace app-got 642.774 down window 87
+1798570181.983175 trace down 642.774
+1798570181.9835649 trace begin
+1798570182.014316 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570182.044431 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570182.074071 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570182.090652 trace app-got 642.882 up window 87
+1798570182.091051 trace up 642.882
+1798570182.091329 trace end
+1798570182.091707 trace flip off
+1798570182.1344671 trace app-got 642.926 down window 87
+1798570182.135594 trace down 642.926
+1798570182.1359549 trace begin
+1798570182.166356 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570182.1969519 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570182.22684 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570182.24408 trace app-got 643.035 up window 87
+1798570182.2450051 trace up 643.035
+1798570182.245483 trace end
+1798570182.246047 trace flip on
+1798570183.177258 trace app-got 643.969 moved window 87
+1798570183.312382 trace app-got 644.104 down window 87
+1798570183.31363 trace down 644.104
+1798570183.3139381 trace begin
+1798570183.344479 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570183.374404 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570183.393991 trace app-got 644.185 up window 87
+1798570183.394474 trace up 644.185
+1798570183.394768 trace end
+1798570183.395319 trace flip off
+1798570183.471904 trace app-got 644.263 down window 87
+1798570183.475321 trace down 644.263
+1798570183.4758039 trace begin
+1798570183.5068588 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570183.5372071 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570183.5666862 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570183.5743032 trace app-got 644.365 up window 87
+1798570183.575207 trace up 644.365
+1798570183.575858 trace end
+1798570183.5764952 trace flip on
+1798570184.509496 trace app-got 645.300 moved window 87
+1798570184.630404 trace app-got 645.421 down window 87
+1798570184.6314669 trace down 645.421
+1798570184.631837 trace begin
+1798570184.6634011 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570184.693128 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570184.7233338 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570184.731132 trace app-got 645.522 up window 87
+1798570184.7315779 trace up 645.522
+1798570184.7318602 trace end
+1798570184.7322268 trace flip off
+1798570184.810236 trace app-got 645.600 down window 87
+1798570184.812282 trace down 645.600
+1798570184.812951 trace begin
+1798570184.855309 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570184.858253 trace app-got 645.646 up window 87
+1798570184.858892 trace up 645.646
+1798570184.8591452 trace end
+1798570184.859834 trace flip on
+1798570185.906291 trace app-got 646.696 moved window 87
+1798570186.060583 trace app-got 646.851 down window 87
+1798570186.06152 trace down 646.851
+1798570186.061775 trace begin
+1798570186.0764089 trace app-got 646.865 up window 87
+1798570186.077357 trace up 646.865
+1798570186.07775 trace end
+1798570186.078368 trace flip off
+1798570186.175952 trace app-got 646.965 down window 87
+1798570186.1776161 trace down 646.965
+1798570186.178117 trace begin
+1798570186.2092881 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570186.238697 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570186.242729 trace app-got 647.029 up window 87
+1798570186.243509 trace up 647.029
+1798570186.244025 trace end
+1798570186.244715 trace flip on
+1798570187.174745 trace app-got 647.964 moved window 87
+1798570187.298348 trace app-got 648.088 down window 87
+1798570187.299368 trace down 648.088
+1798570187.2998471 trace begin
+1798570187.330347 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570187.36074 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570187.390843 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570187.401129 trace app-got 648.190 up window 87
+1798570187.4014668 trace up 648.190
+1798570187.401628 trace end
+1798570187.402308 trace flip off
+1798570187.510525 trace app-got 648.299 down window 87
+1798570187.512222 trace down 648.299
+1798570187.5126538 trace begin
+1798570187.5132189 trace app-got 648.299 up window 87
+1798570187.5135732 trace up 648.299
+1798570187.513751 trace end
+1798570187.51434 trace flip on
+1798570188.489538 trace app-got 649.278 moved window 87
+1798570188.6099238 trace app-got 649.397 down window 87
+1798570188.610982 trace down 649.397
+1798570188.611436 trace begin
+1798570188.6419868 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570188.65644 trace app-got 649.445 up window 87
+1798570188.656959 trace up 649.445
+1798570188.657387 trace end
+1798570188.657981 trace flip off
+1798570188.757925 trace app-got 649.547 down window 87
+1798570188.758909 trace down 649.547
+1798570188.759412 trace begin
+1798570188.7899132 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570188.820016 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570188.82123 trace app-got 649.610 up window 87
+1798570188.8215442 trace up 649.610
+1798570188.821945 trace end
+1798570188.822579 trace flip on
+1798570189.761156 trace app-got 650.549 moved window 87
+1798570189.86908 trace app-got 650.657 down window 87
+1798570189.8701181 trace down 650.657
+1798570189.870631 trace begin
+1798570189.9010139 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570189.93114 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570189.9611459 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570189.9622521 trace app-got 650.750 up window 87
+1798570189.962799 trace up 650.750
+1798570189.963005 trace end
+1798570189.963398 trace flip off
+1798570190.041415 trace app-got 650.829 down window 87
+1798570190.045057 trace down 650.829
+1798570190.0457702 trace begin
+1798570190.076453 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570190.0887032 trace app-got 650.876 up window 87
+1798570190.089122 trace up 650.876
+1798570190.089524 trace end
+1798570190.089952 trace flip on
+1798570191.0965881 trace app-got 651.884 moved window 87
+1798570191.208558 trace app-got 651.994 down window 87
+1798570191.209859 trace down 651.994
+1798570191.210143 trace begin
+1798570191.2405438 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570191.2708101 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570191.279321 trace app-got 652.065 up window 87
+1798570191.280137 trace up 652.065
+1798570191.28054 trace end
+1798570191.2809892 trace flip off
+1798570191.426023 trace app-got 652.213 down window 87
+1798570191.4273028 trace down 652.213
+1798570191.4278731 trace begin
+1798570191.4283571 trace app-got 652.213 up window 87
+1798570191.428802 trace up 652.213
+1798570191.429039 trace end
+1798570191.429771 trace flip on
+1798570192.428018 trace app-got 653.215 moved window 87
+1798570192.535147 trace app-got 653.322 down window 87
+1798570192.536213 trace down 653.322
+1798570192.536566 trace begin
+1798570192.567325 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570192.597235 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570192.620461 trace app-got 653.407 up window 87
+1798570192.6209521 trace up 653.407
+1798570192.621208 trace end
+1798570192.621717 trace flip off
+1798570192.7390308 trace app-got 653.526 down window 87
+1798570192.7400842 trace down 653.526
+1798570192.7404299 trace begin
+1798570192.77098 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570192.801585 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570192.8130279 trace app-got 653.599 up window 87
+1798570192.81404 trace up 653.599
+1798570192.814465 trace end
+1798570192.8152199 trace flip on
+1798570193.871104 trace app-got 654.657 moved window 87
+1798570193.9824882 trace app-got 654.768 down window 87
+1798570193.9840379 trace down 654.768
+1798570193.984443 trace begin
+1798570194.015664 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570194.0451021 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570194.058109 trace app-got 654.844 up window 87
+1798570194.0584621 trace up 654.844
+1798570194.0592089 trace end
+1798570194.059967 trace flip off
+1798570194.147011 trace app-got 654.930 down window 87
+1798570194.149362 trace down 654.930
+1798570194.150083 trace begin
+1798570194.180678 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570194.202455 trace app-got 654.988 up window 87
+1798570194.203011 trace up 654.988
+1798570194.203556 trace end
+1798570194.2046962 trace flip on
+1798570195.247266 trace app-got 656.030 moved window 87
+1798570195.4110188 trace app-got 656.196 down window 87
+1798570195.4124122 trace down 656.196
+1798570195.413034 trace begin
+1798570195.4434981 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570195.447413 trace app-got 656.229 up window 87
+1798570195.4480991 trace up 656.229
+1798570195.44839 trace end
+1798570195.449359 trace flip off
+1798570195.5507731 trace app-got 656.336 down window 87
+1798570195.552071 trace down 656.336
+1798570195.552489 trace begin
+1798570195.58398 trace app-got 656.369 up window 87
+1798570195.584495 trace up 656.369
+1798570195.584738 trace end
+1798570195.585256 trace flip on
+1798570196.574125 trace app-got 657.359 moved window 87
+1798570196.681786 trace app-got 657.466 down window 87
+1798570196.6829572 trace down 657.466
+1798570196.683361 trace begin
+1798570196.713931 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570196.744668 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570196.746079 trace app-got 657.529 up window 87
+1798570196.7464418 trace up 657.529
+1798570196.7468848 trace end
+1798570196.747374 trace flip off
+1798570196.849697 trace app-got 657.634 down window 87
+1798570196.850809 trace down 657.634
+1798570196.851192 trace begin
+1798570196.882292 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570196.91214 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570196.9285321 trace app-got 657.713 up window 87
+1798570196.9293041 trace up 657.713
+1798570196.929576 trace end
+1798570196.930169 trace flip on
+1798570197.9019918 trace app-got 658.686 moved window 87
+1798570198.0693002 trace app-got 658.853 down window 87
+1798570198.0705662 trace down 658.853
+1798570198.070909 trace begin
+1798570198.0714002 trace app-got 658.853 up window 87
+1798570198.071923 trace up 658.853
+1798570198.0723891 trace end
+1798570198.0727692 trace flip off
+1798570198.220838 trace app-got 659.005 down window 87
+1798570198.221956 trace down 659.005
+1798570198.2224278 trace begin
+1798570198.2532 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570198.2539902 trace app-got 659.037 up window 87
+1798570198.2544088 trace up 659.037
+1798570198.254758 trace end
+1798570198.255449 trace flip on
+1798570199.248133 trace app-got 660.031 moved window 87
+1798570199.363764 trace app-got 660.147 down window 87
+1798570199.364771 trace down 660.147
+1798570199.365027 trace begin
+1798570199.396148 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570199.426237 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570199.429441 trace app-got 660.212 up window 87
+1798570199.4298239 trace up 660.212
+1798570199.430325 trace end
+1798570199.4308481 trace flip off
+1798570199.563175 trace app-got 660.346 down window 87
+1798570199.5640469 trace down 660.346
+1798570199.564344 trace begin
+1798570199.5948439 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570199.617888 trace app-got 660.400 up window 87
+1798570199.618782 trace up 660.400
+1798570199.619231 trace end
+1798570199.6198 trace flip on
+1798570200.584559 trace app-got 661.367 moved window 87
+1798570200.75576 trace app-got 661.538 down window 87
+1798570200.756699 trace down 661.538
+1798570200.757028 trace begin
+1798570200.7575622 trace app-got 661.538 up window 87
+1798570200.7578769 trace up 661.538
+1798570200.7581701 trace end
+1798570200.758502 trace flip off
+1798570200.8505092 trace app-got 661.633 down window 87
+1798570200.851719 trace down 661.633
+1798570200.852275 trace begin
+1798570200.882685 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570200.9127011 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570200.913811 trace app-got 661.696 up window 87
+1798570200.914201 trace up 661.696
+1798570200.914428 trace end
+1798570200.914792 trace flip on
+1798570201.8670201 trace app-got 662.649 moved window 87
+1798570201.986377 trace app-got 662.768 down window 87
+1798570201.987479 trace down 662.768
+1798570201.9879498 trace begin
+1798570202.018518 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570202.0481138 trace app-got 662.830 up window 87
+1798570202.0485659 trace up 662.830
+1798570202.048843 trace end
+1798570202.049223 trace flip off
+1798570202.131692 trace app-got 662.914 down window 87
+1798570202.1327062 trace down 662.914
+1798570202.133 trace begin
+1798570202.164297 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570202.19403 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570202.224072 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570202.25401 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570202.2663388 trace app-got 663.048 up window 87
+1798570202.266823 trace up 663.048
+1798570202.267023 trace end
+1798570202.267455 trace flip on
+1798570203.22785 trace app-got 664.009 moved window 87
+1798570203.388465 trace app-got 664.170 down window 87
+1798570203.38946 trace down 664.170
+1798570203.3897228 trace begin
+1798570203.4174619 trace app-got 664.174 up window 87
+1798570203.418145 trace up 664.174
+1798570203.418534 trace end
+1798570203.4190679 trace flip off
+1798570203.518876 trace app-got 664.300 down window 87
+1798570203.520383 trace down 664.300
+1798570203.520877 trace begin
+1798570203.5514321 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570203.56489 trace app-got 664.346 up window 87
+1798570203.565309 trace up 664.346
+1798570203.565532 trace end
+1798570203.565881 trace flip on
+1798570204.503489 trace app-got 665.284 moved window 87
+1798570204.625318 trace app-got 665.406 down window 87
+1798570204.626336 trace down 665.406
+1798570204.62662 trace begin
+1798570204.658191 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570204.670099 trace app-got 665.451 up window 87
+1798570204.670464 trace up 665.451
+1798570204.6706529 trace end
+1798570204.671051 trace flip off
+1798570204.77532 trace app-got 665.556 down window 87
+1798570204.7762542 trace down 665.556
+1798570204.776639 trace begin
+1798570204.8072438 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570204.837671 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570204.852953 trace app-got 665.633 up window 87
+1798570204.853739 trace up 665.633
+1798570204.8541179 trace end
+1798570204.854703 trace flip on
+1798570205.784641 trace app-got 666.565 moved window 87
+1798570205.891319 trace app-got 666.671 down window 87
+1798570205.8923879 trace down 666.671
+1798570205.892685 trace begin
+1798570205.924004 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570205.953179 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570205.953776 trace app-got 666.732 up window 87
+1798570205.954411 trace up 666.732
+1798570205.9548059 trace end
+1798570205.95525 trace flip off
+1798570206.0858212 trace app-got 666.865 down window 87
+1798570206.087654 trace down 666.865
+1798570206.0882711 trace begin
+1798570206.11924 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570206.1493711 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570206.150661 trace app-got 666.930 up window 87
+1798570206.150975 trace up 666.930
+1798570206.151187 trace end
+1798570206.151682 trace flip on
+1798570207.109614 trace app-got 667.889 moved window 87
+1798570207.2211928 trace app-got 668.001 down window 87
+1798570207.222343 trace down 668.001
+1798570207.2227468 trace begin
+1798570207.253985 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570207.283494 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570207.2876701 trace app-got 668.066 up window 87
+1798570207.288216 trace up 668.066
+1798570207.288497 trace end
+1798570207.289102 trace flip off
+1798570207.433234 trace app-got 668.212 down window 87
+1798570207.4344 trace down 668.212
+1798570207.43505 trace begin
+1798570207.450016 trace app-got 668.216 up window 87
+1798570207.450628 trace up 668.216
+1798570207.451021 trace end
+1798570207.45157 trace flip on
+1798570208.384397 trace app-got 669.163 moved window 87
+1798570208.496379 trace app-got 669.275 down window 87
+1798570208.497628 trace down 669.275
+1798570208.497925 trace begin
+1798570208.528736 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570208.5565581 trace app-got 669.334 up window 87
+1798570208.557303 trace up 669.334
+1798570208.557725 trace end
+1798570208.55825 trace flip off
+1798570208.654315 trace app-got 669.432 down window 87
+1798570208.655634 trace down 669.432
+1798570208.656259 trace begin
+1798570208.686942 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570208.710105 trace app-got 669.489 up window 87
+1798570208.7105021 trace up 669.489
+1798570208.7107139 trace end
+1798570208.7111359 trace flip on
+1798570209.689714 trace app-got 670.468 moved window 87
+1798570209.809725 trace app-got 670.588 down window 87
+1798570209.810822 trace down 670.588
+1798570209.811225 trace begin
+1798570209.84204 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570209.868233 trace app-got 670.646 up window 87
+1798570209.868587 trace up 670.646
+1798570209.868794 trace end
+1798570209.869155 trace flip off
+1798570209.955797 trace app-got 670.734 down window 87
+1798570209.956979 trace down 670.734
+1798570209.9573622 trace begin
+1798570209.987901 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570210.017867 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570210.04837 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570210.078687 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570210.088265 trace app-got 670.863 up window 87
+1798570210.088876 trace up 670.863
+1798570210.089083 trace end
+1798570210.08995 trace flip on
+1798570211.057786 trace app-got 671.835 moved window 87
+1798570211.174767 trace app-got 671.952 down window 87
+1798570211.175785 trace down 671.952
+1798570211.1762118 trace begin
+1798570211.207483 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570211.2372642 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570211.249216 trace app-got 672.027 up window 87
+1798570211.249568 trace up 672.027
+1798570211.249745 trace end
+1798570211.2501159 trace flip off
+1798570211.333905 trace app-got 672.111 down window 87
+1798570211.3348122 trace down 672.111
+1798570211.335113 trace begin
+1798570211.365644 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570211.389618 trace app-got 672.166 up window 87
+1798570211.390291 trace up 672.166
+1798570211.390613 trace end
+1798570211.39113 trace flip on
+1798570212.429801 trace app-got 673.206 moved window 87
+1798570212.5541081 trace app-got 673.331 down window 87
+1798570212.55517 trace down 673.331
+1798570212.555542 trace begin
+1798570212.586549 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570212.598744 trace app-got 673.375 up window 87
+1798570212.599124 trace up 673.375
+1798570212.599304 trace end
+1798570212.5996552 trace flip off
+1798570212.711874 trace app-got 673.489 down window 87
+1798570212.712791 trace down 673.489
+1798570212.7130861 trace begin
+1798570212.7436352 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570212.7585058 trace app-got 673.535 up window 87
+1798570212.7588801 trace up 673.535
+1798570212.759033 trace end
+1798570212.759441 trace flip on
+1798570213.767659 trace app-got 674.544 moved window 87
+1798570213.876614 trace app-got 674.653 down window 87
+1798570213.877717 trace down 674.653
+1798570213.878056 trace begin
+1798570213.909029 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570213.938631 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570213.968951 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570213.999048 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570213.999906 trace app-got 674.776 up window 87
+1798570214.000212 trace up 674.776
+1798570214.000382 trace end
+1798570214.000771 trace flip off
+1798570214.067842 trace app-got 674.844 down window 87
+1798570214.06868 trace down 674.844
+1798570214.068958 trace begin
+1798570214.099574 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570214.111371 trace app-got 674.887 up window 87
+1798570214.111713 trace up 674.887
+1798570214.1118631 trace end
+1798570214.112251 trace flip on
+1798570215.045263 trace app-got 675.821 moved window 87
+1798570215.1550999 trace app-got 675.930 down window 87
+1798570215.156169 trace down 675.930
+1798570215.156441 trace begin
+1798570215.187592 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570215.217361 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570215.2198281 trace app-got 675.994 up window 87
+1798570215.220203 trace up 675.994
+1798570215.220398 trace end
+1798570215.2208061 trace flip off
+1798570215.312745 trace app-got 676.088 down window 87
+1798570215.3136358 trace down 676.088
+1798570215.313953 trace begin
+1798570215.3444839 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570215.371103 trace app-got 676.146 up window 87
+1798570215.371515 trace up 676.146
+1798570215.371736 trace end
+1798570215.372076 trace flip on
+1798570216.32288 trace app-got 677.096 moved window 87
+1798570216.437963 trace app-got 677.213 down window 87
+1798570216.439213 trace down 677.213
+1798570216.4395828 trace begin
+1798570216.4702091 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570216.5006928 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570216.530303 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570216.559288 trace app-got 677.331 up window 87
+1798570216.5600328 trace up 677.331
+1798570216.560564 trace end
+1798570216.5611181 trace flip off
+1798570216.6313949 trace app-got 677.406 down window 87
+1798570216.632278 trace down 677.406
+1798570216.632605 trace begin
+1798570216.661181 trace app-got 677.435 up window 87
+1798570216.6618562 trace up 677.435
+1798570216.6621752 trace end
+1798570216.6626449 trace flip on
+1798570217.7734652 trace app-got 678.547 moved window 87
+1798570217.906616 trace app-got 678.681 down window 87
+1798570217.9081578 trace down 678.681
+1798570217.9085689 trace begin
+1798570217.939801 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570217.946634 trace app-got 678.721 up window 87
+1798570217.947125 trace up 678.721
+1798570217.947451 trace end
+1798570217.947942 trace flip off
+1798570218.04499 trace app-got 678.819 down window 87
+1798570218.046103 trace down 678.819
+1798570218.046527 trace begin
+1798570218.077023 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570218.105901 trace app-got 678.880 up window 87
+1798570218.1063871 trace up 678.880
+1798570218.106635 trace end
+1798570218.107302 trace flip on
+1798570219.126513 trace app-got 679.900 moved window 87
+1798570219.307981 trace app-got 680.081 down window 87
+1798570219.3093681 trace down 680.081
+1798570219.309723 trace begin
+1798570219.310338 trace app-got 680.081 up window 87
+1798570219.310715 trace up 680.081
+1798570219.3110008 trace end
+1798570219.311679 trace flip off
+1798570219.454945 trace app-got 680.227 down window 87
+1798570219.456544 trace down 680.227
+1798570219.457207 trace begin
+1798570219.457828 trace app-got 680.228 up window 87
+1798570219.45853 trace up 680.228
+1798570219.458827 trace end
+1798570219.4596 trace flip on
+1798570220.4926162 trace app-got 681.264 moved window 87
+1798570220.598936 trace app-got 681.372 down window 87
+1798570220.600589 trace down 681.372
+1798570220.60112 trace begin
+1798570220.6324282 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570220.662475 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570220.69152 trace app-got 681.463 up window 87
+1798570220.6922379 trace up 681.463
+1798570220.6926498 trace end
+1798570220.693173 trace flip off
+1798570220.774558 trace app-got 681.547 down window 87
+1798570220.776015 trace down 681.547
+1798570220.776624 trace begin
+1798570220.807485 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570220.819611 trace app-got 681.592 up window 87
+1798570220.820106 trace up 681.592
+1798570220.8203511 trace end
+1798570220.821144 trace flip on
+1798570221.813208 trace app-got 682.585 moved window 87
+1798570221.925411 trace app-got 682.697 down window 87
+1798570221.926903 trace down 682.697
+1798570221.927433 trace begin
+1798570221.958462 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570221.986475 trace app-got 682.758 up window 87
+1798570221.986975 trace up 682.758
+1798570221.987255 trace end
+1798570221.987879 trace flip off
+1798570222.095145 trace app-got 682.866 down window 87
+1798570222.0969272 trace down 682.866
+1798570222.0975919 trace begin
+1798570222.12823 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570222.158068 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570222.1883612 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570222.189591 trace app-got 682.961 up window 87
+1798570222.1900492 trace up 682.961
+1798570222.190305 trace end
+1798570222.190995 trace flip on
+1798570223.324512 trace app-got 684.095 moved window 87
+1798570223.463834 trace app-got 684.235 down window 87
+1798570223.4650888 trace down 684.235
+1798570223.4654799 trace begin
+1798570223.4962249 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570223.5267038 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570223.556648 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570223.5682979 trace app-got 684.338 up window 87
+1798570223.569356 trace up 684.338
+1798570223.5700068 trace end
+1798570223.570702 trace flip off
+1798570223.666689 trace app-got 684.434 down window 87
+1798570223.668472 trace down 684.434
+1798570223.6690521 trace begin
+1798570223.66967 trace app-got 684.436 up window 87
+1798570223.670003 trace up 684.436
+1798570223.6704059 trace end
+1798570223.671047 trace flip on
+1798570224.698808 trace app-got 685.469 moved window 87
+1798570224.8172488 trace app-got 685.588 down window 87
+1798570224.818769 trace down 685.588
+1798570224.819268 trace begin
+1798570224.850142 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570224.881211 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570224.8984962 trace app-got 685.668 up window 87
+1798570224.899366 trace up 685.668
+1798570224.899893 trace end
+1798570224.900533 trace flip off
+1798570225.030223 trace app-got 685.800 down window 87
+1798570225.0323648 trace down 685.800
+1798570225.033067 trace begin
+1798570225.0341148 trace app-got 685.800 up window 87
+1798570225.0346751 trace up 685.800
+1798570225.034854 trace end
+1798570225.035742 trace flip on
+1798570226.256778 trace app-got 687.026 moved window 87
+1798570226.3688211 trace app-got 687.138 down window 87
+1798570226.370055 trace down 687.138
+1798570226.3704472 trace begin
+1798570226.402087 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570226.431231 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570226.461771 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570226.474062 trace app-got 687.243 up window 87
+1798570226.474802 trace up 687.243
+1798570226.475483 trace end
+1798570226.476109 trace flip off
+1798570226.56881 trace app-got 687.338 down window 87
+1798570226.570677 trace down 687.338
+1798570226.571193 trace begin
+1798570226.602075 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570226.631966 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570226.6443 trace app-got 687.414 up window 87
+1798570226.64495 trace up 687.414
+1798570226.6453161 trace end
+1798570226.645852 trace flip on
+1798570227.672172 trace app-got 688.441 moved window 87
+1798570227.8410459 trace app-got 688.609 down window 87
+1798570227.842576 trace down 688.609
+1798570227.8431292 trace begin
+1798570227.843738 trace app-got 688.610 up window 87
+1798570227.8441072 trace up 688.610
+1798570227.844382 trace end
+1798570227.844954 trace flip off
+1798570227.961182 trace app-got 688.730 down window 87
+1798570227.964823 trace down 688.730
+1798570227.9654841 trace begin
+1798570227.996501 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570228.027107 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570228.027729 trace app-got 688.796 up window 87
+1798570228.0280871 trace up 688.796
+1798570228.02843 trace end
+1798570228.028938 trace flip on
+1798570229.040128 trace app-got 689.808 moved window 87
+1798570229.1613832 trace app-got 689.930 down window 87
+1798570229.162761 trace down 689.930
+1798570229.16314 trace begin
+1798570229.194104 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570229.206482 trace app-got 689.975 up window 87
+1798570229.206914 trace up 689.975
+1798570229.207261 trace end
+1798570229.207716 trace flip off
+1798570229.3196502 trace app-got 690.088 down window 87
+1798570229.3207011 trace down 690.088
+1798570229.32111 trace begin
+1798570229.3522692 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570229.369765 trace app-got 690.136 up window 87
+1798570229.370548 trace up 690.136
+1798570229.370822 trace end
+1798570229.371419 trace flip on
+1798570230.37605 trace app-got 691.144 moved window 87
+1798570230.485585 trace app-got 691.253 down window 87
+1798570230.487148 trace down 691.253
+1798570230.487596 trace begin
+1798570230.51925 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570230.548545 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570230.578675 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570230.600079 trace app-got 691.366 up window 87
+1798570230.6014628 trace up 691.366
+1798570230.602083 trace end
+1798570230.602802 trace flip off
+1798570230.651873 trace app-got 691.419 down window 87
+1798570230.653291 trace down 691.419
+1798570230.653918 trace begin
+1798570230.6851501 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570230.70524 trace app-got 691.472 up window 87
+1798570230.70583 trace up 691.472
+1798570230.706277 trace end
+1798570230.7069468 trace flip on
+1798570231.7715468 trace app-got 692.538 moved window 87
+1798570231.88376 trace app-got 692.651 down window 87
+1798570231.885511 trace down 692.651
+1798570231.885987 trace begin
+1798570231.916987 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570231.9474459 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570231.948444 trace app-got 692.710 up window 87
+1798570231.948821 trace up 692.710
+1798570231.949132 trace end
+1798570231.949637 trace flip off
+1798570232.1219292 trace app-got 692.879 down window 87
+1798570232.137467 trace down 692.879
+1798570232.140404 trace begin
+1798570232.144652 trace app-got 692.883 up window 87
+1798570232.147373 trace up 692.883
+1798570232.15058 trace end
+1798570232.159153 trace flip on
+1798570233.127873 trace app-got 693.894 moved window 87
+1798570233.265487 trace app-got 694.031 down window 87
+1798570233.267097 trace down 694.031
+1798570233.267631 trace begin
+1798570233.299518 trace app-got 694.061 up window 87
+1798570233.300029 trace up 694.061
+1798570233.3004088 trace end
+1798570233.301066 trace flip off
+1798570233.447573 trace app-got 694.214 down window 87
+1798570233.448786 trace down 694.214
+1798570233.449193 trace begin
+1798570233.463153 trace app-got 694.220 up window 87
+1798570233.463821 trace up 694.220
+1798570233.464222 trace end
+1798570233.464769 trace flip on
+1798570234.5095081 trace app-got 695.275 moved window 87
+1798570234.618507 trace app-got 695.384 down window 87
+1798570234.619822 trace down 695.384
+1798570234.6200929 trace begin
+1798570234.651634 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570234.6810899 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570234.711379 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570234.7127051 trace app-got 695.478 up window 87
+1798570234.7131782 trace up 695.478
+1798570234.713505 trace end
+1798570234.713746 trace opens
+1798570234.978272 menu closed
+1798570235.001988 trace app-got 695.747 moved window 87
+1798570235.002358 trace app-sends 695.747 moved
+1798570236.620158 trace app-got 696.959 entered window 89
+1798570236.621344 trace app-sends 696.959 entered
+1798570236.622628 trace app-got 697.388 entered window 89
+1798570236.622981 trace app-sends 697.388 entered
+1798570236.968651 editor done, back to the list
+1798570237.2226338 list shown | Next: Alarm 1 at 7:47 PM
+1798570237.2291288 list order | Alarm 1, Alarm 2, Alarm 3
+1798570237.310439 trace app-got 698.066 entered window 94
+1798570237.311263 trace app-got 698.075 entered window 94
+1798570237.311624 trace app-sends 698.075 entered
+1798570237.3122082 highlight on Alarm 1
+1798570238.4037519 trace app-got 699.166 moved window 15
+1798570238.405431 trace app-got 699.168 exited window 94
+1798570238.405779 trace app-sends 699.168 exited
+1798570238.406485 highlight off Alarm 1
+1798570238.4068952 trace app-got 699.168 entered window 94
+1798570238.4074101 trace app-sends 699.168 entered
+1798570238.58151 trace app-got 699.341 down window 94
+1798570238.596003 trace plus-down 699.341
+1798570238.596317 trace begin
+1798570238.603485 trace app-got 699.342 up window 94
+1798570238.606545 trace plus-up 699.342
+1798570238.608314 trace end
+1798570238.609617 trace opens
+1798570238.8635921 menu closed
+1798570238.872159 trace app-got 699.628 moved window 94
+1798570238.8725538 trace app-sends 699.628 moved
+1798570239.503951 trace app-got 700.165 entered window 95
+1798570239.504674 trace app-sends 700.165 entered
+1798570239.505997 trace app-got 700.270 entered window 95
+1798570239.506651 trace app-sends 700.270 entered
+1798570239.848751 editor done, back to the list
+1798570240.0998092 list shown | Next: Alarm 1 at 7:47 PM
+1798570240.106512 list order | Alarm 1, Alarm 2, Alarm 3
+1798570240.1761699 trace app-got 700.938 entered window 98
+1798570240.176577 trace app-got 700.940 entered window 98
+1798570240.177053 trace app-sends 700.940 entered
+1798570241.3840408 trace app-got 702.144 moved window 15
+1798570241.43723 trace app-got 702.198 moved window 15
+1798570241.43899 trace app-got 702.200 exited window 98
+1798570241.439414 trace app-sends 702.200 exited
+1798570241.4750562 trace app-got 702.230 moved window 15
+1798570241.5010319 trace app-got 702.256 moved window 15
+1798570241.502516 trace app-got 702.264 entered window 98
+1798570241.5029259 trace app-sends 702.264 entered
+1798570241.503518 highlight on Alarm 1
+1798570241.540621 trace app-got 702.302 moved window 15
+1798570241.567986 trace app-got 702.315 moved window 15
+1798570241.601138 trace app-got 702.338 moved window 15
+1798570241.634773 trace app-got 702.386 moved window 15
+1798570241.6678982 trace app-got 702.397 moved window 15
+1798570241.700653 trace app-got 702.431 moved window 15
+1798570241.7337708 trace app-got 702.463 moved window 15
+1798570241.799937 trace app-got 702.560 down window 98
+1798570241.801136 trace down 702.560
+1798570241.801368 trace begin
+1798570241.838203 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570241.862938 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570241.868664 trace app-got 702.626 up window 98
+1798570241.8751888 trace up 702.626
+1798570241.876401 trace end
+1798570241.890099 trace opens
+1798570242.146939 menu closed
+1798570242.648981 trace app-got 702.909 moved window 98
+1798570242.64951 trace app-sends 702.909 moved
+1798570242.756415 trace app-got 703.504 entered window 99
+1798570242.756803 trace app-sends 703.504 entered
+1798570242.7605119 trace app-got 703.521 entered window 99
+1798570242.761248 trace app-sends 703.521 entered
+1798570243.266773 editor done, back to the list
+1798570243.525361 list shown | Next: Alarm 1 at 7:47 PM
+1798570243.532045 list order | Alarm 1, Alarm 2, Alarm 3
+1798570243.6047459 trace app-got 704.344 entered window 102
+1798570243.6052861 trace app-got 704.367 entered window 102
+1798570243.605591 trace app-sends 704.367 entered
+1798570243.606307 highlight on Alarm 1
+1798570244.808614 trace app-got 705.569 moved window 15
+1798570244.837683 trace app-got 705.598 moved window 15
+1798570244.860147 trace app-got 705.620 moved window 15
+1798570244.884025 trace app-got 705.644 moved window 15
+1798570244.937395 trace app-got 705.698 moved window 15
+1798570244.956476 trace app-got 705.717 moved window 15
+1798570245.012735 trace app-got 705.772 moved window 15
+1798570245.046334 trace app-got 705.796 moved window 15
+1798570245.047511 trace app-got 705.807 exited window 102
+1798570245.047852 trace app-sends 705.807 exited
+1798570245.0484428 highlight off Alarm 1
+1798570245.079922 trace app-got 705.818 moved window 15
+1798570245.1032782 trace app-got 705.863 moved window 15
+1798570245.1371531 trace app-got 705.877 moved window 15
+1798570245.1377869 trace app-got 705.898 entered window 102
+1798570245.138053 trace app-sends 705.898 entered
+1798570245.237091 trace app-got 705.997 down window 102
+1798570245.238356 trace plus-down 705.997
+1798570245.2386088 trace begin
+1798570245.269558 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570245.299634 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570245.329674 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570245.336865 trace app-got 706.097 up window 102
+1798570245.337414 trace plus-up 706.097
+1798570245.3376799 trace end
+1798570245.338098 trace opens
+1798570245.5874372 menu closed
+1798570245.9716191 trace app-got 706.348 moved window 102
+1798570245.972039 trace app-sends 706.348 moved
+1798570246.071069 trace app-got 706.796 entered window 103
+1798570246.071988 trace app-sends 706.796 entered
+1798570246.073592 trace app-got 706.834 entered window 103
+1798570246.074518 trace app-sends 706.834 entered
+1798570246.5237808 editor done, back to the list
+1798570246.784848 list shown | Next: Alarm 1 at 7:47 PM
+1798570246.792685 list order | Alarm 1, Alarm 2, Alarm 3
+1798570246.868346 trace app-got 707.609 entered window 106
+1798570246.86883 trace app-got 707.629 entered window 106
+1798570246.869131 trace app-sends 707.629 entered
+1798570248.0833879 trace app-got 708.841 moved window 15
+1798570248.08426 trace app-got 708.843 exited window 106
+1798570248.08459 trace app-sends 708.843 exited
+1798570248.0851312 trace app-got 708.843 entered window 106
+1798570248.085398 trace app-sends 708.843 entered
+1798570248.0858588 highlight on Alarm 1
+1798570248.204101 trace app-got 708.963 down window 106
+1798570248.2055922 trace down 708.963
+1798570248.205951 trace begin
+1798570248.236582 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570248.267323 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570248.271435 trace app-got 709.030 up window 106
+1798570248.271974 trace up 709.030
+1798570248.272334 trace end
+1798570248.272649 trace opens
+1798570248.532661 menu closed
+1798570248.5401711 trace app-got 709.292 moved window 106
+1798570248.540719 trace app-sends 709.292 moved
+1798570249.1146312 trace app-got 709.858 entered window 107
+1798570249.115216 trace app-sends 709.858 entered
+1798570249.119036 trace app-got 709.875 entered window 107
+1798570249.12023 trace app-sends 709.875 entered
+1798570249.506761 editor done, back to the list
+1798570249.780799 list shown | Next: Alarm 1 at 7:47 PM
+1798570249.86591 list order | Alarm 1, Alarm 2, Alarm 3
+1798570249.942391 trace app-got 710.687 entered window 110
+1798570249.945281 trace app-got 710.701 entered window 110
+1798570249.9461498 trace app-sends 710.701 entered
+1798570249.946615 highlight on Alarm 1
+1798570251.253461 trace app-got 712.010 moved window 15
+1798570251.253968 trace app-got 712.012 exited window 110
+1798570251.2542372 trace app-sends 712.012 exited
+1798570251.2548451 highlight off Alarm 1
+1798570251.255255 trace app-got 712.011 entered window 110
+1798570251.2555718 trace app-sends 712.011 entered
+1798570251.369491 trace app-got 712.127 down window 110
+1798570251.437654 trace app-got 712.195 up window 110
+1798570253.463229 trace app-got 714.212 moved window 110
+1798570253.487784 trace app-got 714.235 moved window 110
+1798570253.488234 trace app-got 714.245 exited window 110
+1798570253.488433 trace app-sends 714.245 exited
+1798570253.5722508 trace app-got 714.324 moved window 110
+1798570253.5750098 trace app-got 714.327 moved window 110
+1798570253.5782552 trace app-got 714.331 entered window 110
+1798570253.57965 trace app-sends 714.331 entered
+1798570253.5850039 highlight on Alarm 1
+1798570253.60625 trace app-got 714.338 moved window 110
+1798570253.634601 trace app-got 714.385 moved window 110
+1798570253.649235 trace app-got 714.404 moved window 110
+1798570253.674799 trace app-got 714.414 moved window 110
+1798570253.7066112 trace app-got 714.434 moved window 110
+1798570253.740819 trace app-got 714.465 moved window 110
+1798570253.7732968 trace app-got 714.497 moved window 110
+1798570253.8162289 trace app-got 714.548 moved window 110
+1798570253.930887 trace app-got 714.682 down window 110
+1798570253.939707 trace down 714.682
+1798570253.941574 trace begin
+1798570253.944391 trace app-got 714.686 up window 110
+1798570253.944965 trace up 714.686
+1798570253.945276 trace end
+1798570253.945662 trace opens
+1798570254.206064 menu closed
+1798570254.2133222 trace app-got 714.963 moved window 110
+1798570254.213675 trace app-sends 714.963 moved
+1798570254.706636 trace app-got 715.439 entered window 113
+1798570254.7069411 trace app-sends 715.439 entered
+1798570254.725004 trace app-got 715.470 entered window 113
+1798570254.726613 trace app-sends 715.470 entered
+1798570255.995863 editor done, back to the list
+1798570256.261819 list shown | Next: Alarm 1 at 7:47 PM
+1798570256.338031 list order | Alarm 1, Alarm 2, Alarm 3
+1798570256.452983 trace app-got 717.198 entered window 116
+1798570256.453586 trace app-got 717.208 entered window 116
+1798570256.456445 trace app-sends 717.208 entered
+1798570256.4571471 highlight on Alarm 1
+1798570258.095608 trace app-got 718.832 moved window 15
+1798570258.290724 trace app-got 719.029 moved window 15
+1798570258.304274 trace app-got 719.055 moved window 15
+1798570258.330134 trace app-got 719.066 moved window 15
+1798570258.3614678 trace app-got 719.104 moved window 15
+1798570258.3948379 trace app-got 719.131 moved window 15
+1798570258.431 trace app-got 719.165 moved window 15
+1798570258.464886 trace app-got 719.210 moved window 15
+1798570258.494837 trace app-got 719.245 moved window 15
+1798570258.5071158 trace app-got 719.249 exited window 116
+1798570258.511208 trace app-sends 719.249 exited
+1798570258.512358 highlight off Alarm 1
+1798570258.5465388 trace app-got 719.266 moved window 15
+1798570258.561545 trace app-got 719.306 moved window 15
+1798570258.562326 trace app-got 719.316 entered window 116
+1798570258.562601 trace app-sends 719.316 entered
+1798570258.6889791 trace app-got 719.421 down window 116
+1798570258.702919 trace plus-down 719.421
+1798570258.703277 trace begin
+1798570258.7424068 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570258.755402 trace app-got 719.498 up window 116
+1798570258.75927 trace plus-up 719.498
+1798570258.7599568 trace end
+1798570258.770831 trace opens
+1798570259.044619 menu closed
+1798570259.059439 trace app-got 719.799 moved window 116
+1798570259.0600271 trace app-sends 719.799 moved
+1798570259.576608 trace app-got 720.319 entered window 117
+1798570259.577049 trace app-sends 720.319 entered
+1798570259.578476 trace app-got 720.332 entered window 117
+1798570259.579051 trace app-sends 720.332 entered
+1798570260.633442 editor done, back to the list
+1798570260.8925881 list shown | Next: Alarm 1 at 7:47 PM
+1798570260.8980088 list order | Alarm 1, Alarm 2, Alarm 3
+1798570260.976058 trace app-got 721.704 entered window 120
+1798570260.97647 trace app-got 721.729 entered window 120
+1798570260.978794 trace app-sends 721.729 entered
+1798570262.2102032 trace app-got 722.961 moved window 15
+1798570262.2107959 trace app-got 722.963 exited window 120
+1798570262.2109962 trace app-sends 722.963 exited
+1798570262.211537 trace app-got 722.963 entered window 120
+1798570262.2117991 trace app-sends 722.963 entered
+1798570262.212316 highlight on Alarm 1
+1798570262.335643 trace app-got 723.087 down window 120
+1798570262.3371 trace down 723.087
+1798570262.337403 trace begin
+1798570262.3685899 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570262.378364 trace app-got 723.130 up window 120
+1798570262.37927 trace up 723.130
+1798570262.379672 trace end
+1798570262.379898 trace opens
+1798570262.6341028 menu closed
+1798570262.6408591 trace app-got 723.386 moved window 120
+1798570262.6412911 trace app-sends 723.386 moved
+1798570263.767107 trace app-got 724.490 entered window 121
+1798570263.7677321 trace app-sends 724.490 entered
+1798570263.77109 trace app-got 724.522 entered window 121
+1798570263.805406 trace app-sends 724.522 entered
+1798570264.211018 editor done, back to the list
+1798570264.463557 list shown | Next: Alarm 1 at 7:47 PM
+1798570264.47156 list order | Alarm 1, Alarm 2, Alarm 3
+1798570264.522615 trace app-got 725.270 entered window 124
+1798570264.5231628 trace app-got 725.274 entered window 124
+1798570264.523491 trace app-sends 725.274 entered
+1798570264.523899 highlight on Alarm 1
+1798570265.76461 trace app-got 726.514 moved window 15
+1798570265.765477 trace app-got 726.515 exited window 124
+1798570265.765774 trace app-sends 726.515 exited
+1798570265.766323 highlight off Alarm 1
+1798570265.766767 trace app-got 726.515 entered window 124
+1798570265.767115 trace app-sends 726.515 entered
+1798570265.880095 trace app-got 726.630 down window 124
+1798570265.881556 trace plus-down 726.630
+1798570265.8818278 trace begin
+1798570265.912807 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570265.943078 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570265.9729872 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570265.9804912 trace app-got 726.730 up window 124
+1798570265.981206 trace plus-up 726.730
+1798570265.981605 trace end
+1798570265.981843 trace opens
+1798570266.227864 menu closed
+1798570266.5576801 trace app-got 726.978 moved window 124
+1798570266.55813 trace app-sends 726.978 moved
+1798570266.61495 trace app-got 727.363 entered window 125
+1798570266.6153688 trace app-sends 727.363 entered
+1798570266.617303 trace app-got 727.368 entered window 125
+1798570266.6177158 trace app-sends 727.368 entered
+1798570267.1979709 editor done, back to the list
+1798570267.456794 list shown | Next: Alarm 1 at 7:47 PM
+1798570267.4612808 list order | Alarm 1, Alarm 2, Alarm 3
+1798570267.525523 trace app-got 728.273 entered window 128
+1798570267.526026 trace app-got 728.275 entered window 128
+1798570267.526315 trace app-sends 728.275 entered
+1798570268.708541 trace app-got 729.456 moved window 15
+1798570268.741359 trace app-got 729.486 moved window 15
+1798570268.748653 trace app-got 729.490 exited window 128
+1798570268.749024 trace app-sends 729.490 exited
+1798570268.77227 trace app-got 729.520 moved window 15
+1798570268.780503 trace app-got 729.529 moved window 15
+1798570268.850307 trace app-got 729.597 moved window 15
+1798570268.852666 trace app-got 729.599 entered window 128
+1798570268.853379 trace app-sends 729.599 entered
+1798570268.8538852 highlight on Alarm 1
+1798570268.879116 trace app-got 729.625 moved window 15
+1798570268.965086 trace app-got 729.713 moved window 15
+1798570268.976527 trace app-got 729.714 moved window 15
+1798570269.008507 trace app-got 729.726 moved window 15
+1798570269.049119 trace app-got 729.797 moved window 15
+1798570269.130033 trace app-got 729.878 down window 128
+1798570269.131383 trace down 729.878
+1798570269.131635 trace begin
+1798570269.1624188 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570269.1930342 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570269.214751 trace app-got 729.963 up window 128
+1798570269.215304 trace up 729.963
+1798570269.215584 trace end
+1798570269.216033 trace opens
+1798570269.463887 menu closed
+1798570269.873143 trace app-got 730.213 moved window 128
+1798570269.873558 trace app-sends 730.213 moved
+1798570269.952277 trace app-got 730.692 entered window 129
+1798570269.952794 trace app-sends 730.692 entered
+1798570269.9548821 trace app-got 730.702 entered window 129
+1798570269.955364 trace app-sends 730.702 entered
+1798570270.475986 editor done, back to the list
+1798570270.727789 list shown | Next: Alarm 1 at 7:47 PM
+1798570270.732343 list order | Alarm 1, Alarm 2, Alarm 3
+1798570270.815984 trace app-got 731.544 entered window 132
+1798570270.816479 trace app-got 731.564 entered window 132
+1798570270.816911 trace app-sends 731.564 entered
+1798570270.817515 highlight on Alarm 1
+1798570272.077461 trace app-got 732.824 moved window 15
+1798570272.109908 trace app-got 732.856 moved window 15
+1798570272.136348 trace app-got 732.883 moved window 15
+1798570272.1500301 trace app-got 732.895 moved window 15
+1798570272.183455 trace app-got 732.920 moved window 15
+1798570272.216827 trace app-got 732.963 moved window 15
+1798570272.250266 trace app-got 732.973 moved window 15
+1798570272.2838311 trace app-got 732.999 moved window 15
+1798570272.316916 highlight off Alarm 1
+1798570272.317637 trace app-got 733.032 moved window 15
+1798570272.350416 trace app-got 733.064 moved window 15
+1798570272.351095 trace app-got 733.098 exited window 132
+1798570272.351557 trace app-sends 733.098 exited
+1798570272.38251 trace app-got 733.102 moved window 15
+1798570272.415447 trace app-got 733.132 moved window 15
+1798570272.4160318 trace app-got 733.163 entered window 132
+1798570272.4163 trace app-sends 733.163 entered
+1798570272.497717 trace app-got 733.244 down window 132
+1798570272.499154 trace plus-down 733.244
+1798570272.499485 trace begin
+1798570272.530519 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570272.56082 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570272.590231 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570272.593534 trace app-got 733.340 up window 132
+1798570272.5941792 trace plus-up 733.340
+1798570272.594547 trace end
+1798570272.594804 trace opens
+1798570272.842833 menu closed
+1798570272.8511949 trace app-got 733.590 moved window 132
+1798570272.851625 trace app-sends 733.590 moved
+1798570273.284204 trace app-got 734.028 entered window 133
+1798570273.2854872 trace app-sends 734.028 entered
+1798570273.2872791 trace app-got 734.034 entered window 133
+1798570273.287894 trace app-sends 734.034 entered
+1798570273.8058329 editor done, back to the list
+1798570274.058337 list shown | Next: Alarm 1 at 7:47 PM
+1798570274.06374 list order | Alarm 1, Alarm 2, Alarm 3
+1798570274.13292 trace app-got 734.877 entered window 136
+1798570274.133445 trace app-got 734.880 entered window 136
+1798570274.133788 trace app-sends 734.880 entered
+1798570275.287668 trace app-got 736.032 moved window 15
+1798570275.288542 trace app-got 736.034 exited window 136
+1798570275.288783 trace app-sends 736.034 exited
+1798570275.289352 trace app-got 736.034 entered window 136
+1798570275.289589 trace app-sends 736.034 entered
+1798570275.290029 highlight on Alarm 1
+1798570275.418263 trace app-got 736.163 down window 136
+1798570275.419615 trace down 736.163
+1798570275.4199018 trace begin
+1798570275.451946 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570275.4819388 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570275.4852939 trace app-got 736.230 up window 136
+1798570275.485798 trace up 736.230
+1798570275.4860659 trace end
+1798570275.486542 trace opens
+1798570275.7342582 menu closed
+1798570276.100245 trace app-got 736.480 moved window 136
+1798570276.1006842 trace app-sends 736.480 moved
+1798570276.180037 trace app-got 736.914 entered window 137
+1798570276.1804519 trace app-sends 736.914 entered
+1798570276.182651 trace app-got 736.927 entered window 137
+1798570276.183367 trace app-sends 736.927 entered
+1798570276.688297 editor done, back to the list
+1798570276.941294 list shown | Next: Alarm 1 at 7:47 PM
+1798570276.946742 list order | Alarm 1, Alarm 2, Alarm 3
+1798570277.023055 trace app-got 737.749 entered window 140
+1798570277.024136 trace app-got 737.768 entered window 140
+1798570277.024529 trace app-sends 737.768 entered
+1798570277.0249481 highlight on Alarm 1
+1798570278.179465 trace app-got 738.923 moved window 15
+1798570278.180183 trace app-got 738.924 exited window 140
+1798570278.180449 trace app-sends 738.924 exited
+1798570278.180903 highlight off Alarm 1
+1798570278.181281 trace app-got 738.924 entered window 140
+1798570278.181534 trace app-sends 738.924 entered
+1798570278.353426 trace app-got 739.097 down window 140
+1798570278.354686 trace plus-down 739.097
+1798570278.3549151 trace begin
+1798570278.355648 trace app-got 739.097 up window 140
+1798570278.356038 trace plus-up 739.097
+1798570278.3563251 trace end
+1798570278.3565512 trace opens
+1798570278.6032162 menu closed
+1798570279.029438 trace app-got 739.348 moved window 140
+1798570279.030148 trace app-sends 739.348 moved
+1798570279.1239982 trace app-got 739.861 entered window 141
+1798570279.125366 trace app-sends 739.861 entered
+1798570279.1264992 trace app-got 739.871 entered window 141
+1798570279.1269 trace app-sends 739.871 entered
+1798570279.533021 editor done, back to the list
+1798570279.784718 list shown | Next: Alarm 1 at 7:47 PM
+1798570279.795927 list order | Alarm 1, Alarm 2, Alarm 3
+1798570279.856204 trace app-got 740.597 entered window 144
+1798570279.856744 trace app-got 740.600 entered window 144
+1798570279.856999 trace app-sends 740.600 entered
+1798570281.133565 trace app-got 741.874 moved window 15
+1798570281.197896 trace app-got 741.940 moved window 15
+1798570281.198679 trace app-got 741.941 exited window 144
+1798570281.1989222 trace app-sends 741.941 exited
+1798570281.229429 trace app-got 741.943 moved window 15
+1798570281.254508 trace app-got 741.997 moved window 15
+1798570281.255449 trace app-got 741.998 entered window 144
+1798570281.255803 trace app-sends 741.998 entered
+1798570281.256177 highlight on Alarm 1
+1798570281.286296 trace app-got 742.009 moved window 15
+1798570281.298229 trace app-got 742.040 moved window 15
+1798570281.32085 trace app-got 742.042 moved window 15
+1798570281.370463 trace app-got 742.112 moved window 15
+1798570281.387912 trace app-got 742.124 moved window 15
+1798570281.4216409 trace app-got 742.142 moved window 15
+1798570281.454782 trace app-got 742.164 moved window 15
+1798570281.488305 trace app-got 742.213 moved window 15
+1798570281.605263 trace app-got 742.347 down window 144
+1798570281.6066818 trace down 742.347
+1798570281.6070151 trace begin
+1798570281.607933 trace app-got 742.347 up window 144
+1798570281.608502 trace up 742.347
+1798570281.6088219 trace end
+1798570281.609143 trace opens
+1798570281.8599238 menu closed
+1798570281.868823 trace app-got 742.603 moved window 144
+1798570281.869204 trace app-sends 742.603 moved
+1798570282.381246 trace app-got 743.044 entered window 145
+1798570282.381608 trace app-sends 743.044 entered
+1798570282.3834372 trace app-got 743.125 entered window 145
+1798570282.384135 trace app-sends 743.125 entered
+1798570282.823277 editor done, back to the list
+1798570283.077475 list shown | Next: Alarm 1 at 7:47 PM
+1798570283.082999 list order | Alarm 1, Alarm 2, Alarm 3
+1798570283.151859 trace app-got 743.890 entered window 148
+1798570283.152224 trace app-got 743.894 entered window 148
+1798570283.152602 trace app-sends 743.894 entered
+1798570283.153036 highlight on Alarm 1
+1798570284.363955 trace app-got 745.105 moved window 15
+1798570284.394932 trace app-got 745.135 moved window 15
+1798570284.424144 trace app-got 745.155 moved window 15
+1798570284.47336 trace app-got 745.214 moved window 15
+1798570284.5230079 trace app-got 745.264 moved window 15
+1798570284.554359 trace app-got 745.274 moved window 15
+1798570284.622129 trace app-got 745.362 moved window 15
+1798570284.623155 trace app-got 745.363 exited window 148
+1798570284.62343 trace app-sends 745.363 exited
+1798570284.623899 highlight off Alarm 1
+1798570284.652051 trace app-got 745.363 moved window 15
+1798570284.66276 trace app-got 745.402 moved window 15
+1798570284.723067 trace app-got 745.463 moved window 15
+1798570284.7236319 trace app-got 745.464 entered window 148
+1798570284.723895 trace app-sends 745.464 entered
+1798570284.774294 trace app-got 745.515 down window 148
+1798570284.775564 trace plus-down 745.515
+1798570284.775827 trace begin
+1798570284.806766 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570284.837257 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570284.85612 trace app-got 745.596 up window 148
+1798570284.856835 trace plus-up 745.596
+1798570284.857095 trace end
+1798570284.857517 trace opens
+1798570285.104871 menu closed
+1798570285.4739962 trace app-got 745.846 moved window 148
+1798570285.474467 trace app-sends 745.846 moved
+1798570285.5564342 trace app-got 746.283 entered window 149
+1798570285.556855 trace app-sends 746.283 entered
+1798570285.557812 trace app-got 746.299 entered window 149
+1798570285.55826 trace app-sends 746.299 entered
+1798570286.028018 editor done, back to the list
+1798570286.280774 list shown | Next: Alarm 1 at 7:47 PM
+1798570286.286728 list order | Alarm 1, Alarm 2, Alarm 3
+1798570286.3540812 trace app-got 747.093 entered window 152
+1798570286.354475 trace app-got 747.095 entered window 152
+1798570286.3550649 trace app-sends 747.095 entered
+1798570287.525569 trace app-got 748.263 moved window 15
+1798570287.526577 trace app-got 748.266 exited window 152
+1798570287.5268722 trace app-sends 748.266 exited
+1798570287.5275002 trace app-got 748.265 entered window 152
+1798570287.527807 trace app-sends 748.265 entered
+1798570287.528287 highlight on Alarm 1
+1798570287.695596 trace app-got 748.434 down window 152
+1798570287.6971269 trace down 748.434
+1798570287.697439 trace begin
+1798570287.698275 trace app-got 748.435 up window 152
+1798570287.69878 trace up 748.435
+1798570287.699084 trace end
+1798570287.699574 trace opens
+1798570287.944588 menu closed
+1798570288.3284888 trace app-got 748.684 moved window 152
+1798570288.3289142 trace app-sends 748.684 moved
+1798570288.430719 trace app-got 749.148 entered window 153
+1798570288.431704 trace app-sends 749.148 entered
+1798570288.4334831 trace app-got 749.172 entered window 153
+1798570288.433819 trace app-sends 749.172 entered
+1798570288.918268 editor done, back to the list
+1798570289.1698709 list shown | Next: Alarm 1 at 7:47 PM
+1798570289.1742768 list order | Alarm 1, Alarm 2, Alarm 3
+1798570289.233756 trace app-got 749.965 entered window 156
+1798570289.23458 trace app-got 749.973 entered window 156
+1798570289.235143 trace app-sends 749.973 entered
+1798570289.236171 highlight on Alarm 1
+1798570290.455574 trace app-got 751.193 moved window 15
+1798570290.456026 trace app-got 751.194 exited window 156
+1798570290.4563289 trace app-sends 751.194 exited
+1798570290.4568229 highlight off Alarm 1
+1798570290.457346 trace app-got 751.194 entered window 156
+1798570290.457686 trace app-sends 751.194 entered
+1798570290.563541 trace app-got 751.301 down window 156
+1798570290.670232 trace app-got 751.408 up window 156
+1798570292.269693 trace app-got 753.006 moved window 156
+1798570292.330607 trace app-got 753.067 moved window 156
+1798570292.33128 trace app-got 753.068 exited window 156
+1798570292.331595 trace app-sends 753.068 exited
+1798570292.3577209 trace app-got 753.079 moved window 156
+1798570292.3897948 trace app-got 753.095 moved window 156
+1798570292.4236841 trace app-got 753.133 moved window 156
+1798570292.424756 trace app-got 753.161 entered window 156
+1798570292.42514 trace app-sends 753.161 entered
+1798570292.4255729 highlight on Alarm 1
+1798570292.433106 trace app-got 753.168 moved window 156
+1798570292.460136 trace app-got 753.175 moved window 156
+1798570292.493269 trace app-got 753.203 moved window 156
+1798570292.525207 trace app-got 753.235 moved window 156
+1798570292.530239 trace app-got 753.266 moved window 156
+1798570292.561213 trace app-got 753.274 moved window 156
+1798570292.631804 trace app-got 753.368 moved window 156
+1798570292.743424 trace app-got 753.461 down window 156
+1798570292.7465029 trace down 753.461
+1798570292.7470388 trace begin
+1798570292.7606978 trace app-got 753.480 up window 156
+1798570292.761973 trace up 753.480
+1798570292.762613 trace end
+1798570292.763077 trace opens
+1798570293.0122929 menu closed
+1798570293.3628712 trace app-got 753.749 moved window 156
+1798570293.363281 trace app-sends 753.749 moved
+1798570293.4365249 trace app-got 754.164 entered window 159
+1798570293.4369478 trace app-sends 754.164 entered
+1798570293.439485 trace app-got 754.175 entered window 159
+1798570293.440139 trace app-sends 754.175 entered
+1798570294.2558498 editor done, back to the list
+1798570294.5073152 list shown | Next: Alarm 1 at 7:47 PM
+1798570294.5145779 list order | Alarm 1, Alarm 2, Alarm 3
+1798570294.594935 trace app-got 755.314 entered window 162
+1798570294.595598 trace app-got 755.331 entered window 162
+1798570294.595927 trace app-sends 755.331 entered
+1798570294.596437 highlight on Alarm 1
+1798570295.701293 trace app-got 756.433 moved window 15
+1798570295.732554 trace app-got 756.467 moved window 15
+1798570295.7958322 trace app-got 756.530 moved window 15
+1798570295.826799 trace app-got 756.542 moved window 15
+1798570295.896099 trace app-got 756.631 moved window 15
+1798570295.925786 trace app-got 756.649 moved window 15
+1798570295.958737 trace app-got 756.665 moved window 15
+1798570295.959739 trace app-got 756.694 exited window 162
+1798570295.959991 trace app-sends 756.694 exited
+1798570295.960431 highlight off Alarm 1
+1798570295.991647 trace app-got 756.722 moved window 15
+1798570296.007926 trace app-got 756.743 moved window 15
+1798570296.0086288 trace app-got 756.744 entered window 162
+1798570296.0090408 trace app-sends 756.744 entered
+1798570296.122613 trace app-got 756.857 down window 162
+1798570296.123955 trace plus-down 756.857
+1798570296.124176 trace begin
+1798570296.154933 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570296.1674972 trace app-got 756.902 up window 162
+1798570296.168247 trace plus-up 756.902
+1798570296.168704 trace end
+1798570296.169218 trace opens
+1798570296.415628 menu closed
+1798570296.831132 trace app-got 757.151 moved window 162
+1798570296.83154 trace app-sends 757.151 moved
+1798570296.960268 trace app-got 757.639 entered window 163
+1798570296.9608002 trace app-sends 757.639 entered
+1798570296.962531 trace app-got 757.697 entered window 163
+1798570296.963101 trace app-sends 757.697 entered
+1798570297.445514 editor done, back to the list
+1798570297.69642 list shown | Next: Alarm 1 at 7:47 PM
+1798570297.702601 list order | Alarm 1, Alarm 2, Alarm 3
+1798570297.760149 trace app-got 758.492 entered window 166
+1798570297.760651 trace app-got 758.495 entered window 166
+1798570297.760985 trace app-sends 758.495 entered
+1798570298.925727 trace app-got 759.658 moved window 15
+1798570298.926677 trace app-got 759.660 exited window 166
+1798570298.926997 trace app-sends 759.660 exited
+1798570298.927573 trace app-got 759.660 entered window 166
+1798570298.927854 trace app-sends 759.660 entered
+1798570298.928278 highlight on Alarm 1
+1798570299.032392 trace app-got 759.766 down window 166
+1798570299.033874 trace down 759.766
+1798570299.034198 trace begin
+1798570299.0654268 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570299.09559 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570299.110876 trace app-got 759.844 up window 166
+1798570299.111549 trace up 759.844
+1798570299.111961 trace end
+1798570299.1123152 trace opens
+1798570299.360117 menu closed
+1798570299.370288 trace app-got 760.094 moved window 166
+1798570299.370686 trace app-sends 760.094 moved
+1798570299.8847451 trace app-got 760.546 entered window 167
+1798570299.885363 trace app-sends 760.546 entered
+1798570299.888546 trace app-got 760.620 entered window 167
+1798570299.8891811 trace app-sends 760.620 entered
+1798570300.616216 editor done, back to the list
+1798570300.868494 list shown | Next: Alarm 1 at 7:47 PM
+1798570300.875053 list order | Alarm 1, Alarm 2, Alarm 3
+1798570300.965956 trace app-got 761.667 entered window 172
+1798570300.966528 trace app-got 761.699 entered window 172
+1798570300.966907 trace app-sends 761.699 entered
+1798570300.974646 highlight on Alarm 1
+1798570301.3374991 menu closed
+1798570301.346089 trace app-got 762.070 moved window 172
+1798570301.346482 trace app-sends 762.070 moved

@@ -1,0 +1,82 @@
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+version: new
+  1798569808.0307 listening
+  (the machine closed the list)
+  (the machine closed the list)
+DOUBLE CLICKS, the program quits at once: 0 of 150 lost something
+DOUBLE CLICKS, the program stays half a second: 0 of 150 lost something
+  +, the pointer jumps: didn't open
+        0.075  test   posted move
+        0.096  Ding   trace app-got 712.010 moved window 15
+        0.097  Ding   trace app-got 712.012 exited window 110
+        0.097  Ding   trace app-sends 712.012 exited
+        0.098  Ding   highlight off Alarm 1
+        0.098  Ding   trace app-got 712.011 entered window 110
+        0.098  Ding   trace app-sends 712.011 entered
+        0.211  test   posted down
+        0.212  macOS  button pressed
+        0.212  macOS  passes down from 11674
+        0.212  Ding   trace app-got 712.127 down window 110
+        0.279  test   posted up
+        0.280  macOS  button free
+        0.280  macOS  passes up from 11674
+        0.280  Ding   trace app-got 712.195 up window 110
+  +, the pointer jumps: didn't open
+        0.087  test   posted move
+        0.111  Ding   trace app-got 751.193 moved window 15
+        0.111  Ding   trace app-got 751.194 exited window 156
+        0.111  Ding   trace app-sends 751.194 exited
+        0.112  Ding   highlight off Alarm 1
+        0.112  Ding   trace app-got 751.194 entered window 156
+        0.113  Ding   trace app-sends 751.194 entered
+        0.217  test   posted down
+        0.218  macOS  passes down from 12484
+        0.219  Ding   trace app-got 751.301 down window 156
+        0.219  macOS  button pressed
+        0.324  test   posted up
+        0.324  macOS  button free
+        0.325  macOS  passes up from 12484
+        0.325  Ding   trace app-got 751.408 up window 156
+  +, the pointer jumps: didn't open
+        0.099  test   posted move
+        0.124  Ding   trace app-got 819.887 moved window 15
+        0.124  Ding   trace app-got 819.888 exited window 244
+        0.125  Ding   trace app-sends 819.888 exited
+        0.125  Ding   highlight off Alarm 1
+        0.126  Ding   trace app-got 819.888 entered window 244
+        0.126  Ding   trace app-sends 819.888 entered
+        0.233  test   posted down
+        0.234  macOS  passes down from 13898
+        0.234  Ding   trace app-got 819.998 down window 244
+        0.234  macOS  button pressed
+        0.296  test   posted up
+        0.299  macOS  passes up from 13898
+        0.300  Ding   trace app-got 820.061 up window 244
+        0.300  macOS  button free
+  +, the pointer jumps: didn't open
+        0.069  test   posted move
+        0.090  Ding   trace app-got 843.393 moved window 15
+        0.090  Ding   trace app-got 843.394 exited window 274
+        0.091  Ding   trace app-sends 843.394 exited
+        0.091  Ding   highlight off Alarm 1
+        0.092  Ding   trace app-got 843.394 entered window 274
+        0.092  Ding   trace app-sends 843.394 entered
+        0.243  test   posted down
+        0.243  macOS  passes down from 14492
+        0.244  Ding   trace app-got 843.547 down window 274
+        0.251  macOS  button pressed
+        0.263  test   posted up
+        0.263  macOS  passes up from 14492
+        0.264  Ding   trace app-got 843.567 up window 274
+        0.270  macOS  button free
+INTO THE EDITOR from a row, the pointer jumps: 0 of 12 missed
+INTO THE EDITOR from +, the pointer jumps: 4 of 12 missed
+INTO THE EDITOR from a row, the pointer glides: 0 of 12 missed
+INTO THE EDITOR from +, the pointer glides: 0 of 12 missed
+  back 1: ['at 1562,31 size 352x238']
+  back 2: ['at 1562,31 size 352x238']
+  back 3: ['at 1562,31 size 352x238']
+== Crash reports
+none

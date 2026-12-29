@@ -1,0 +1,851 @@
+1798570305.255352 list shown | Next: Alarm 1 at 7:52 PM
+1798570305.2756839 list order | Alarm 1, Alarm 2, Alarm 3
+1798570305.435173 trace app-got 766.140 entered window 177
+1798570305.435797 trace app-got 766.166 entered window 177
+1798570305.4362001 trace app-sends 766.166 entered
+1798570305.436884 highlight on Alarm 1
+1798570306.7559252 switch 1862 121 Alarm 1
+1798570306.7563338 switch 1862 175 Alarm 2
+1798570306.7568932 switch 1862 229 Alarm 3
+1798570309.0565128 trace app-got 769.785 moved window 15
+1798570309.0575938 trace app-got 769.786 exited window 177
+1798570309.0579329 trace app-sends 769.786 exited
+1798570309.058363 highlight off Alarm 1
+1798570309.058875 trace app-got 769.786 entered window 177
+1798570309.05928 trace app-sends 769.786 entered
+1798570309.1674619 trace app-got 769.896 down window 177
+1798570309.1691751 trace plus-down 769.896
+1798570309.169468 trace begin
+1798570309.2024488 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570309.230307 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570309.2316132 trace app-got 769.960 up window 177
+1798570309.232195 trace plus-up 769.960
+1798570309.23247 trace end
+1798570309.232934 trace opens
+1798570309.490427 menu closed
+1798570309.503923 trace app-got 770.222 moved window 177
+1798570309.504318 trace app-sends 770.222 moved
+1798570310.414456 trace app-got 771.126 entered window 178
+1798570310.433403 trace app-sends 771.126 entered
+1798570310.4350162 trace app-got 771.163 entered window 178
+1798570310.435379 trace app-sends 771.163 entered
+1798570310.904938 editor done, back to the list
+1798570311.156497 list shown | Next: Alarm 1 at 7:52 PM
+1798570311.161758 list order | Alarm 1, Alarm 2, Alarm 3
+1798570311.231417 trace app-got 771.952 entered window 184
+1798570311.2320251 trace app-got 771.959 entered window 184
+1798570311.232332 trace app-sends 771.959 entered
+1798570312.5635328 trace app-got 773.289 moved window 15
+1798570312.603763 trace app-got 773.330 moved window 15
+1798570312.604536 trace app-got 773.331 exited window 184
+1798570312.604994 trace app-sends 773.331 exited
+1798570312.6313272 trace app-got 773.338 moved window 15
+1798570312.701926 trace app-got 773.426 moved window 15
+1798570312.703212 trace app-got 773.429 entered window 184
+1798570312.703658 trace app-sends 773.429 entered
+1798570312.704046 highlight on Alarm 1
+1798570312.734832 trace app-got 773.457 moved window 15
+1798570312.751203 trace app-got 773.478 moved window 15
+1798570312.772726 trace app-got 773.499 moved window 15
+1798570312.802819 trace app-got 773.523 moved window 15
+1798570312.83618 trace app-got 773.541 moved window 15
+1798570312.879678 trace app-got 773.606 moved window 15
+1798570312.986464 trace app-got 773.713 down window 184
+1798570312.987999 trace down 773.713
+1798570312.988303 trace begin
+1798570313.020119 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570313.032745 trace app-got 773.759 up window 184
+1798570313.033196 trace up 773.759
+1798570313.0334082 trace end
+1798570313.033735 trace opens
+1798570313.283329 menu closed
+1798570313.694977 trace app-got 774.010 moved window 184
+1798570313.695344 trace app-sends 774.010 moved
+1798570313.784114 trace app-got 774.491 entered window 185
+1798570313.78473 trace app-sends 774.491 entered
+1798570313.787957 trace app-got 774.513 entered window 185
+1798570313.788873 trace app-sends 774.513 entered
+1798570314.2314491 editor done, back to the list
+1798570314.487383 list shown | Next: Alarm 1 at 7:52 PM
+1798570314.494038 list order | Alarm 1, Alarm 2, Alarm 3
+1798570314.572527 trace app-got 775.288 entered window 188
+1798570314.573063 trace app-got 775.299 entered window 188
+1798570314.573421 trace app-sends 775.299 entered
+1798570314.574068 highlight on Alarm 1
+1798570315.693173 trace app-got 776.418 moved window 15
+1798570315.723178 trace app-got 776.448 moved window 15
+1798570315.7722511 trace app-got 776.497 moved window 15
+1798570315.80143 trace app-got 776.526 moved window 15
+1798570315.882772 trace app-got 776.607 moved window 15
+1798570315.90798 trace app-got 776.630 moved window 15
+1798570315.941098 trace app-got 776.645 moved window 15
+1798570315.942315 trace app-got 776.667 exited window 188
+1798570315.94259 trace app-sends 776.667 exited
+1798570315.943071 highlight off Alarm 1
+1798570315.973427 trace app-got 776.667 moved window 15
+1798570316.0037599 trace app-got 776.711 moved window 15
+1798570316.036666 trace app-got 776.730 moved window 15
+1798570316.037139 trace app-got 776.762 entered window 188
+1798570316.037329 trace app-sends 776.762 entered
+1798570316.112607 trace app-got 776.837 down window 188
+1798570316.1140199 trace plus-down 776.837
+1798570316.114332 trace begin
+1798570316.1455069 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570316.1760411 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570316.177305 trace app-got 776.902 up window 188
+1798570316.177795 trace plus-up 776.902
+1798570316.178052 trace end
+1798570316.178396 trace opens
+1798570316.4242392 menu closed
+1798570316.745191 trace app-got 777.150 moved window 188
+1798570316.745615 trace app-sends 777.150 moved
+1798570316.837409 trace app-got 777.543 entered window 189
+1798570316.8378282 trace app-sends 777.543 entered
+1798570316.839062 trace app-got 777.564 entered window 189
+1798570316.8393931 trace app-sends 777.564 entered
+1798570317.384835 editor done, back to the list
+1798570317.64566 list shown | Next: Alarm 1 at 7:52 PM
+1798570317.649852 list order | Alarm 1, Alarm 2, Alarm 3
+1798570317.706871 trace app-got 778.424 entered window 192
+1798570317.70754 trace app-got 778.432 entered window 192
+1798570317.707881 trace app-sends 778.432 entered
+1798570318.8700318 trace app-got 779.593 moved window 15
+1798570318.870924 trace app-got 779.594 exited window 192
+1798570318.871265 trace app-sends 779.594 exited
+1798570318.87181 trace app-got 779.594 entered window 192
+1798570318.87212 trace app-sends 779.594 entered
+1798570318.872489 highlight on Alarm 1
+1798570318.978588 trace app-got 779.702 down window 192
+1798570318.979753 trace down 779.702
+1798570318.9800382 trace begin
+1798570319.011656 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570319.041223 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570319.042341 trace app-got 779.766 up window 192
+1798570319.042845 trace up 779.766
+1798570319.0431252 trace end
+1798570319.04337 trace opens
+1798570319.2918792 menu closed
+1798570319.631324 trace app-got 780.016 moved window 192
+1798570319.631985 trace app-sends 780.016 moved
+1798570319.70967 trace app-got 780.420 entered window 193
+1798570319.710041 trace app-sends 780.420 entered
+1798570319.712051 trace app-got 780.435 entered window 193
+1798570319.712398 trace app-sends 780.435 entered
+1798570320.476668 editor done, back to the list
+1798570320.7285728 list shown | Next: Alarm 1 at 7:52 PM
+1798570320.733736 list order | Alarm 1, Alarm 2, Alarm 3
+1798570320.807372 trace app-got 781.528 entered window 196
+1798570320.807979 trace app-got 781.531 entered window 196
+1798570320.8084621 trace app-sends 781.531 entered
+1798570320.809102 highlight on Alarm 1
+1798570322.061701 trace app-got 782.783 moved window 15
+1798570322.0624928 trace app-got 782.784 exited window 196
+1798570322.062789 trace app-sends 782.784 exited
+1798570322.0633821 highlight off Alarm 1
+1798570322.063834 trace app-got 782.784 entered window 196
+1798570322.0641599 trace app-sends 782.784 entered
+1798570322.210742 trace app-got 782.931 down window 196
+1798570322.2118669 trace plus-down 782.931
+1798570322.212055 trace begin
+1798570322.243795 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570322.255729 trace app-got 782.977 up window 196
+1798570322.25635 trace plus-up 782.977
+1798570322.256614 trace end
+1798570322.257097 trace opens
+1798570322.504806 menu closed
+1798570322.514248 trace app-got 783.227 moved window 196
+1798570322.514615 trace app-sends 783.227 moved
+1798570322.9413629 trace app-got 783.642 entered window 197
+1798570322.941936 trace app-sends 783.642 entered
+1798570322.9429069 trace app-got 783.665 entered window 197
+1798570322.943218 trace app-sends 783.665 entered
+1798570323.463894 editor done, back to the list
+1798570323.716358 list shown | Next: Alarm 1 at 7:52 PM
+1798570323.722882 list order | Alarm 1, Alarm 2, Alarm 3
+1798570323.812831 trace app-got 784.506 entered window 200
+1798570323.813524 trace app-got 784.535 entered window 200
+1798570323.814115 trace app-sends 784.535 entered
+1798570325.0072489 trace app-got 785.727 moved window 15
+1798570325.038034 trace app-got 785.758 moved window 15
+1798570325.038571 trace app-got 785.759 exited window 200
+1798570325.038865 trace app-sends 785.759 exited
+1798570325.078813 trace app-got 785.799 moved window 15
+1798570325.130838 trace app-got 785.851 moved window 15
+1798570325.1320472 trace app-got 785.852 entered window 200
+1798570325.132299 trace app-sends 785.852 entered
+1798570325.132845 highlight on Alarm 1
+1798570325.1393762 trace app-got 785.859 moved window 15
+1798570325.161003 trace app-got 785.881 moved window 15
+1798570325.1763759 trace app-got 785.896 moved window 15
+1798570325.2444072 trace app-got 785.964 moved window 15
+1798570325.275301 trace app-got 785.977 moved window 15
+1798570325.308442 trace app-got 785.996 moved window 15
+1798570325.341449 trace app-got 786.062 moved window 15
+1798570325.483527 trace app-got 786.203 down window 200
+1798570325.485045 trace down 786.203
+1798570325.485426 trace begin
+1798570325.486247 trace app-got 786.204 up window 200
+1798570325.4866738 trace up 786.204
+1798570325.486918 trace end
+1798570325.48734 trace opens
+1798570325.734158 menu closed
+1798570326.077271 trace app-got 786.455 moved window 200
+1798570326.077646 trace app-sends 786.455 moved
+1798570326.1617599 trace app-got 786.869 entered window 201
+1798570326.162194 trace app-sends 786.869 entered
+1798570326.1650882 trace app-got 786.884 entered window 201
+1798570326.165534 trace app-sends 786.884 entered
+1798570326.679956 editor done, back to the list
+1798570326.931673 list shown | Next: Alarm 1 at 7:52 PM
+1798570326.937903 list order | Alarm 1, Alarm 2, Alarm 3
+1798570327.011765 trace app-got 787.705 entered window 204
+1798570327.012311 trace app-got 787.732 entered window 204
+1798570327.012852 trace app-sends 787.732 entered
+1798570327.0132852 highlight on Alarm 1
+1798570328.216239 trace app-got 788.935 moved window 15
+1798570328.290392 trace app-got 789.004 moved window 15
+1798570328.309233 trace app-got 789.019 moved window 15
+1798570328.342583 trace app-got 789.030 moved window 15
+1798570328.375699 trace app-got 789.087 moved window 15
+1798570328.4088821 trace app-got 789.126 moved window 15
+1798570328.475327 trace app-got 789.194 moved window 15
+1798570328.476396 trace app-got 789.195 exited window 204
+1798570328.4766731 trace app-sends 789.195 exited
+1798570328.4770808 highlight off Alarm 1
+1798570328.511602 trace app-got 789.230 moved window 15
+1798570328.5434132 trace app-got 789.245 moved window 15
+1798570328.544019 trace app-got 789.263 entered window 204
+1798570328.544261 trace app-sends 789.263 entered
+1798570328.679987 trace app-got 789.398 down window 204
+1798570328.681185 trace plus-down 789.398
+1798570328.681488 trace begin
+1798570328.713297 trace look buttons 0 session false hid false mode NSEventTrackingRunLoopMode
+1798570328.714068 trace app-got 789.404 up window 204
+1798570328.714522 trace plus-up 789.404
+1798570328.7148418 trace end
+1798570328.7151818 trace opens
+1798570328.9780378 menu closed
+1798570328.9952722 trace app-got 789.697 moved window 204
+1798570328.9956598 trace app-sends 789.697 moved
+1798570329.444612 trace app-got 790.148 entered window 205
+1798570329.444971 trace app-sends 790.148 entered
+1798570329.4459162 trace app-got 790.165 entered window 205
+1798570329.446259 trace app-sends 790.165 entered
+1798570330.0082622 editor done, back to the list
+1798570330.261178 list shown | Next: Alarm 1 at 7:52 PM
+1798570330.26685 list order | Alarm 1, Alarm 2, Alarm 3
+1798570330.343672 trace app-got 791.039 entered window 208
+1798570330.3441482 trace app-got 791.062 entered window 208
+1798570330.344698 trace app-sends 791.062 entered
+1798570331.582778 trace app-got 792.299 moved window 15
+1798570331.583694 trace app-got 792.301 exited window 208
+1798570331.584042 trace app-sends 792.301 exited
+1798570331.5848188 trace app-got 792.301 entered window 208
+1798570331.585247 trace app-sends 792.301 entered
+1798570331.585674 highlight on Alarm 1
+1798570331.7143888 trace app-got 792.431 down window 208
+1798570331.715979 trace down 792.431
+1798570331.71627 trace begin
+1798570331.7481751 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570331.7769442 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570331.779474 trace app-got 792.496 up window 208
+1798570331.779945 trace up 792.496
+1798570331.780222 trace end
+1798570331.780562 trace opens
+1798570332.027703 menu closed
+1798570332.386355 trace app-got 792.745 moved window 208
+1798570332.3867311 trace app-sends 792.745 moved
+1798570332.465774 trace app-got 793.168 entered window 209
+1798570332.4662352 trace app-sends 793.168 entered
+1798570332.469036 trace app-got 793.185 entered window 209
+1798570332.469469 trace app-sends 793.185 entered
+1798570332.991929 editor done, back to the list
+1798570333.2486172 list shown | Next: Alarm 1 at 7:52 PM
+1798570333.253643 list order | Alarm 1, Alarm 2, Alarm 3
+1798570333.326105 trace app-got 794.041 entered window 212
+1798570333.326767 trace app-got 794.043 entered window 212
+1798570333.327179 trace app-sends 794.043 entered
+1798570333.327574 highlight on Alarm 1
+1798570334.555396 trace app-got 795.271 moved window 15
+1798570334.5562491 trace app-got 795.272 exited window 212
+1798570334.556515 trace app-sends 795.272 exited
+1798570334.55764 highlight off Alarm 1
+1798570334.558347 trace app-got 795.272 entered window 212
+1798570334.559638 trace app-sends 795.272 entered
+1798570334.669714 trace app-got 795.385 down window 212
+1798570334.670917 trace plus-down 795.385
+1798570334.6711411 trace begin
+1798570334.702575 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570334.731866 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570334.747426 trace app-got 795.463 up window 212
+1798570334.7479959 trace plus-up 795.463
+1798570334.748256 trace end
+1798570334.748656 trace opens
+1798570334.995535 menu closed
+1798570335.383949 trace app-got 795.712 moved window 212
+1798570335.38428 trace app-sends 795.712 moved
+1798570335.481838 trace app-got 796.163 entered window 213
+1798570335.4826899 trace app-sends 796.163 entered
+1798570335.484829 trace app-got 796.200 entered window 213
+1798570335.4854898 trace app-sends 796.200 entered
+1798570335.996622 editor done, back to the list
+1798570336.247581 list shown | Next: Alarm 1 at 7:52 PM
+1798570336.253665 list order | Alarm 1, Alarm 2, Alarm 3
+1798570336.3184729 trace app-got 797.020 entered window 216
+1798570336.319031 trace app-got 797.034 entered window 216
+1798570336.319473 trace app-sends 797.034 entered
+1798570337.577903 trace app-got 798.291 moved window 15
+1798570337.650004 trace app-got 798.364 moved window 15
+1798570337.650677 trace app-got 798.365 exited window 216
+1798570337.65103 trace app-sends 798.365 exited
+1798570337.681404 trace app-got 798.389 moved window 15
+1798570337.715014 trace app-got 798.401 moved window 15
+1798570337.7164202 trace app-got 798.430 entered window 216
+1798570337.7168589 trace app-sends 798.430 entered
+1798570337.717561 highlight on Alarm 1
+1798570337.747859 trace app-got 798.441 moved window 15
+1798570337.749182 trace app-got 798.463 moved window 15
+1798570337.782862 trace app-got 798.490 moved window 15
+1798570337.816705 trace app-got 798.509 moved window 15
+1798570337.850621 trace app-got 798.542 moved window 15
+1798570337.884269 trace app-got 798.588 moved window 15
+1798570337.917974 trace app-got 798.602 moved window 15
+1798570337.998919 trace app-got 798.713 down window 216
+1798570338.0003119 trace down 798.713
+1798570338.000576 trace begin
+1798570338.032572 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570338.049757 trace app-got 798.763 up window 216
+1798570338.0503721 trace up 798.763
+1798570338.050737 trace end
+1798570338.051029 trace opens
+1798570338.297017 menu closed
+1798570338.665503 trace app-got 799.012 moved window 216
+1798570338.666112 trace app-sends 799.012 moved
+1798570338.750149 trace app-got 799.446 entered window 217
+1798570338.750716 trace app-sends 799.446 entered
+1798570338.752617 trace app-got 799.466 entered window 217
+1798570338.753149 trace app-sends 799.466 entered
+1798570339.259129 editor done, back to the list
+1798570339.5121288 list shown | Next: Alarm 1 at 7:52 PM
+1798570339.5177531 list order | Alarm 1, Alarm 2, Alarm 3
+1798570339.5748901 trace app-got 800.280 entered window 220
+1798570339.575475 trace app-got 800.289 entered window 220
+1798570339.5758262 trace app-sends 800.289 entered
+1798570339.576233 highlight on Alarm 1
+1798570340.804225 trace app-got 801.516 moved window 15
+1798570340.9025831 trace app-got 801.614 moved window 15
+1798570340.91242 trace app-got 801.623 moved window 15
+1798570340.951422 trace app-got 801.664 moved window 15
+1798570340.978858 trace app-got 801.686 moved window 15
+1798570341.0175161 trace app-got 801.730 moved window 15
+1798570341.045315 trace app-got 801.742 moved window 15
+1798570341.046198 trace app-got 801.759 exited window 220
+1798570341.046432 trace app-sends 801.759 exited
+1798570341.046812 highlight off Alarm 1
+1798570341.084872 trace app-got 801.797 moved window 15
+1798570341.1179981 trace app-got 801.810 moved window 15
+1798570341.151558 trace app-got 801.864 moved window 15
+1798570341.152196 trace app-got 801.865 entered window 220
+1798570341.152489 trace app-sends 801.865 entered
+1798570341.2172241 trace app-got 801.928 down window 220
+1798570341.218596 trace plus-down 801.928
+1798570341.218845 trace begin
+1798570341.250225 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570341.276207 trace app-got 801.988 up window 220
+1798570341.276886 trace plus-up 801.988
+1798570341.277295 trace end
+1798570341.277646 trace opens
+1798570341.531787 menu closed
+1798570341.542012 trace app-got 802.245 moved window 220
+1798570341.542429 trace app-sends 802.245 moved
+1798570341.9188008 trace app-got 802.627 entered window 221
+1798570341.91929 trace app-sends 802.627 entered
+1798570341.920171 trace app-got 802.633 entered window 221
+1798570341.920475 trace app-sends 802.633 entered
+1798570342.5014 editor done, back to the list
+1798570342.756649 list shown | Next: Alarm 1 at 7:52 PM
+1798570342.7616029 list order | Alarm 1, Alarm 2, Alarm 3
+1798570342.805301 trace app-got 803.515 entered window 224
+1798570342.8061562 trace app-got 803.518 entered window 224
+1798570342.806432 trace app-sends 803.518 entered
+1798570343.982757 trace app-got 804.692 moved window 15
+1798570343.983619 trace app-got 804.694 exited window 224
+1798570343.983918 trace app-sends 804.694 exited
+1798570343.984448 trace app-got 804.694 entered window 224
+1798570343.984727 trace app-sends 804.694 entered
+1798570343.985156 highlight on Alarm 1
+1798570344.133356 trace app-got 804.844 down window 224
+1798570344.134709 trace down 804.844
+1798570344.135004 trace begin
+1798570344.1659951 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570344.178904 trace app-got 804.890 up window 224
+1798570344.1793342 trace up 804.890
+1798570344.179616 trace end
+1798570344.1799412 trace opens
+1798570344.4269419 menu closed
+1798570344.433238 trace app-got 805.138 moved window 224
+1798570344.433568 trace app-sends 805.138 moved
+1798570344.8773189 trace app-got 805.570 entered window 225
+1798570344.8778791 trace app-sends 805.570 entered
+1798570344.8797112 trace app-got 805.590 entered window 225
+1798570344.880136 trace app-sends 805.590 entered
+1798570345.401243 editor done, back to the list
+1798570345.659698 list shown | Next: Alarm 1 at 7:52 PM
+1798570345.664136 list order | Alarm 1, Alarm 2, Alarm 3
+1798570345.721984 trace app-got 806.422 entered window 228
+1798570345.722384 trace app-got 806.433 entered window 228
+1798570345.7227268 trace app-sends 806.433 entered
+1798570345.723435 highlight on Alarm 1
+1798570346.88238 trace app-got 807.592 moved window 15
+1798570346.883363 trace app-got 807.593 exited window 228
+1798570346.883703 trace app-sends 807.593 exited
+1798570346.884211 highlight off Alarm 1
+1798570346.8848019 trace app-got 807.593 entered window 228
+1798570346.885066 trace app-sends 807.593 entered
+1798570346.9912372 trace app-got 807.701 down window 228
+1798570346.992502 trace plus-down 807.701
+1798570346.992698 trace begin
+1798570347.023639 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570347.053454 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570347.0552921 trace app-got 807.765 up window 228
+1798570347.055901 trace plus-up 807.765
+1798570347.0562391 trace end
+1798570347.056617 trace opens
+1798570347.302274 menu closed
+1798570347.656488 trace app-got 808.012 moved window 228
+1798570347.656827 trace app-sends 808.012 moved
+1798570347.754446 trace app-got 808.444 entered window 229
+1798570347.7548509 trace app-sends 808.444 entered
+1798570347.756105 trace app-got 808.466 entered window 229
+1798570347.756532 trace app-sends 808.466 entered
+1798570348.249045 editor done, back to the list
+1798570348.500623 list shown | Next: Alarm 1 at 7:52 PM
+1798570348.507125 list order | Alarm 1, Alarm 2, Alarm 3
+1798570348.587084 trace app-got 809.263 entered window 232
+1798570348.587706 trace app-got 809.296 entered window 232
+1798570348.5881019 trace app-sends 809.296 entered
+1798570349.797971 trace app-got 810.505 moved window 15
+1798570349.884295 trace app-got 810.592 moved window 15
+1798570349.884897 trace app-got 810.593 exited window 232
+1798570349.885192 trace app-sends 810.593 exited
+1798570349.91029 trace app-got 810.612 moved window 15
+1798570349.911594 trace app-got 810.619 entered window 232
+1798570349.912024 trace app-sends 810.619 entered
+1798570349.9124699 highlight on Alarm 1
+1798570349.93272 trace app-got 810.638 moved window 15
+1798570349.955823 trace app-got 810.663 moved window 15
+1798570349.988371 trace app-got 810.676 moved window 15
+1798570350.0217628 trace app-got 810.714 moved window 15
+1798570350.0548558 trace app-got 810.754 moved window 15
+1798570350.08818 trace app-got 810.796 moved window 15
+1798570350.1215339 trace app-got 810.815 moved window 15
+1798570350.275742 trace app-got 810.983 down window 232
+1798570350.277154 trace down 810.983
+1798570350.2774801 trace begin
+1798570350.278314 trace app-got 810.983 up window 232
+1798570350.278813 trace up 810.983
+1798570350.279275 trace end
+1798570350.279677 trace opens
+1798570350.528259 menu closed
+1798570350.535626 trace app-got 811.237 moved window 232
+1798570350.535952 trace app-sends 811.237 moved
+1798570350.964435 trace app-got 811.657 entered window 233
+1798570350.9648662 trace app-sends 811.657 entered
+1798570350.967894 trace app-got 811.674 entered window 233
+1798570350.968657 trace app-sends 811.674 entered
+1798570351.460826 editor done, back to the list
+1798570351.71837 list shown | Next: Alarm 1 at 7:52 PM
+1798570351.72382 list order | Alarm 1, Alarm 2, Alarm 3
+1798570351.795784 trace app-got 812.496 entered window 236
+1798570351.796437 trace app-got 812.504 entered window 236
+1798570351.796824 trace app-sends 812.504 entered
+1798570351.7975101 highlight on Alarm 1
+1798570353.023151 trace app-got 813.728 moved window 15
+1798570353.0891109 trace app-got 813.794 moved window 15
+1798570353.1224709 trace app-got 813.801 moved window 15
+1798570353.156004 trace app-got 813.856 moved window 15
+1798570353.189384 trace app-got 813.881 moved window 15
+1798570353.22256 trace app-got 813.896 moved window 15
+1798570353.25569 trace app-got 813.958 moved window 15
+1798570353.256613 trace app-got 813.963 exited window 236
+1798570353.256938 trace app-sends 813.963 exited
+1798570353.257308 highlight off Alarm 1
+1798570353.288962 trace app-got 813.979 moved window 15
+1798570353.295887 trace app-got 814.000 moved window 15
+1798570353.3244128 trace app-got 814.020 moved window 15
+1798570353.358464 trace app-got 814.036 moved window 15
+1798570353.359102 trace app-got 814.065 entered window 236
+1798570353.359307 trace app-sends 814.065 entered
+1798570353.496468 trace app-got 814.202 down window 236
+1798570353.4980001 trace plus-down 814.202
+1798570353.498307 trace begin
+1798570353.499002 trace app-got 814.203 up window 236
+1798570353.499377 trace plus-up 814.203
+1798570353.499648 trace end
+1798570353.500051 trace opens
+1798570353.7484632 menu closed
+1798570353.7601252 trace app-got 814.455 moved window 236
+1798570353.7606611 trace app-sends 814.455 moved
+1798570354.190336 trace app-got 814.874 entered window 237
+1798570354.190785 trace app-sends 814.874 entered
+1798570354.1916451 trace app-got 814.898 entered window 237
+1798570354.1918988 trace app-sends 814.898 entered
+1798570354.665406 editor done, back to the list
+1798570354.917525 list shown | Next: Alarm 1 at 7:52 PM
+1798570354.9221048 list order | Alarm 1, Alarm 2, Alarm 3
+1798570354.999074 trace app-got 815.698 entered window 240
+1798570354.999961 trace app-got 815.705 entered window 240
+1798570355.0005069 trace app-sends 815.705 entered
+1798570356.155336 trace app-got 816.859 moved window 15
+1798570356.156394 trace app-got 816.861 exited window 240
+1798570356.1566892 trace app-sends 816.861 exited
+1798570356.157198 trace app-got 816.861 entered window 240
+1798570356.157508 trace app-sends 816.861 entered
+1798570356.157968 highlight on Alarm 1
+1798570356.2654529 trace app-got 816.970 down window 240
+1798570356.266851 trace down 816.970
+1798570356.267107 trace begin
+1798570356.298409 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570356.32797 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570356.358752 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570356.3880649 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570356.3921509 trace app-got 817.096 up window 240
+1798570356.3925738 trace up 817.096
+1798570356.392832 trace end
+1798570356.393134 trace opens
+1798570356.6469579 menu closed
+1798570356.977831 trace app-got 817.352 moved window 240
+1798570356.978211 trace app-sends 817.352 moved
+1798570357.111876 trace app-got 817.750 entered window 241
+1798570357.112463 trace app-sends 817.750 entered
+1798570357.115253 trace app-got 817.818 entered window 241
+1798570357.1158051 trace app-sends 817.818 entered
+1798570357.5648708 editor done, back to the list
+1798570357.82376 list shown | Next: Alarm 1 at 7:52 PM
+1798570357.82992 list order | Alarm 1, Alarm 2, Alarm 3
+1798570357.903812 trace app-got 818.607 entered window 244
+1798570357.904423 trace app-got 818.609 entered window 244
+1798570357.904846 trace app-sends 818.609 entered
+1798570357.905357 highlight on Alarm 1
+1798570359.184087 trace app-got 819.887 moved window 15
+1798570359.184483 trace app-got 819.888 exited window 244
+1798570359.1848779 trace app-sends 819.888 exited
+1798570359.1853619 highlight off Alarm 1
+1798570359.1857262 trace app-got 819.888 entered window 244
+1798570359.1861691 trace app-sends 819.888 entered
+1798570359.294462 trace app-got 819.998 down window 244
+1798570359.359943 trace app-got 820.061 up window 244
+1798570361.043859 trace app-got 821.746 moved window 244
+1798570361.14296 trace app-got 821.845 moved window 244
+1798570361.1435618 trace app-got 821.846 exited window 244
+1798570361.143855 trace app-sends 821.846 exited
+1798570361.159215 trace app-got 821.845 moved window 244
+1798570361.19453 trace app-got 821.896 moved window 244
+1798570361.196028 trace app-got 821.898 entered window 244
+1798570361.19648 trace app-sends 821.898 entered
+1798570361.19717 highlight on Alarm 1
+1798570361.205193 trace app-got 821.902 moved window 244
+1798570361.265372 trace app-got 821.967 moved window 244
+1798570361.2939858 trace app-got 821.967 moved window 244
+1798570361.3273602 trace app-got 822.001 moved window 244
+1798570361.386993 trace app-got 822.089 moved window 244
+1798570361.532517 trace app-got 822.233 down window 244
+1798570361.534483 trace down 822.233
+1798570361.534974 trace begin
+1798570361.536004 trace app-got 822.234 up window 244
+1798570361.5365329 trace up 822.234
+1798570361.5368462 trace end
+1798570361.53722 trace opens
+1798570361.784487 menu closed
+1798570362.1235108 trace app-got 822.488 moved window 244
+1798570362.123904 trace app-sends 822.488 moved
+1798570362.252174 trace app-got 822.902 entered window 247
+1798570362.253241 trace app-sends 822.902 entered
+1798570362.257705 trace app-got 822.958 entered window 247
+1798570362.258501 trace app-sends 822.958 entered
+1798570362.813715 editor done, back to the list
+1798570363.0670838 list shown | Next: Alarm 1 at 7:52 PM
+1798570363.073792 list order | Alarm 1, Alarm 2, Alarm 3
+1798570363.127274 trace app-got 823.828 entered window 250
+1798570363.127902 trace app-got 823.830 entered window 250
+1798570363.128344 trace app-sends 823.830 entered
+1798570363.128911 highlight on Alarm 1
+1798570364.438324 trace app-got 825.140 moved window 15
+1798570364.465972 trace app-got 825.168 moved window 15
+1798570364.5312839 trace app-got 825.233 moved window 15
+1798570364.5951018 trace app-got 825.297 moved window 15
+1798570364.626906 trace app-got 825.329 moved window 15
+1798570364.6950788 trace app-got 825.397 moved window 15
+1798570364.696086 trace app-got 825.398 exited window 250
+1798570364.696398 trace app-sends 825.398 exited
+1798570364.696893 highlight off Alarm 1
+1798570364.7280788 trace app-got 825.430 moved window 15
+1798570364.800496 trace app-got 825.503 moved window 15
+1798570364.801117 trace app-got 825.504 entered window 250
+1798570364.801406 trace app-sends 825.504 entered
+1798570364.89938 trace app-got 825.602 down window 250
+1798570364.9007769 trace plus-down 825.602
+1798570364.901083 trace begin
+1798570364.9260101 trace app-got 825.607 up window 250
+1798570364.926584 trace plus-up 825.607
+1798570364.9269571 trace end
+1798570364.927187 trace opens
+1798570365.176187 menu closed
+1798570365.489486 trace app-got 825.879 moved window 250
+1798570365.489883 trace app-sends 825.879 moved
+1798570365.594562 trace app-got 826.271 entered window 251
+1798570365.594971 trace app-sends 826.271 entered
+1798570365.595732 trace app-got 826.299 entered window 251
+1798570365.59605 trace app-sends 826.299 entered
+1798570366.082346 editor done, back to the list
+1798570366.333461 list shown | Next: Alarm 1 at 7:52 PM
+1798570366.339675 list order | Alarm 1, Alarm 2, Alarm 3
+1798570366.392322 trace app-got 827.089 entered window 254
+1798570366.392725 trace app-got 827.095 entered window 254
+1798570366.393084 trace app-sends 827.095 entered
+1798570367.6341438 trace app-got 828.334 moved window 15
+1798570367.635248 trace app-got 828.337 exited window 254
+1798570367.635546 trace app-sends 828.337 exited
+1798570367.636132 trace app-got 828.337 entered window 254
+1798570367.636461 trace app-sends 828.337 entered
+1798570367.6369119 highlight on Alarm 1
+1798570367.760947 trace app-got 828.463 down window 254
+1798570367.762078 trace down 828.463
+1798570367.76228 trace begin
+1798570367.7938619 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570367.801435 trace app-got 828.504 up window 254
+1798570367.801849 trace up 828.504
+1798570367.802062 trace end
+1798570367.802372 trace opens
+1798570368.04873 menu closed
+1798570368.408349 trace app-got 828.752 moved window 254
+1798570368.408819 trace app-sends 828.752 moved
+1798570368.484407 trace app-got 829.179 entered window 255
+1798570368.4848928 trace app-sends 829.179 entered
+1798570368.4864612 trace app-got 829.189 entered window 255
+1798570368.486762 trace app-sends 829.189 entered
+1798570369.042264 editor done, back to the list
+1798570369.2932801 list shown | Next: Alarm 1 at 7:52 PM
+1798570369.299782 list order | Alarm 1, Alarm 2, Alarm 3
+1798570369.368175 trace app-got 830.061 entered window 258
+1798570369.3687449 trace app-got 830.071 entered window 258
+1798570369.369447 trace app-sends 830.071 entered
+1798570369.3698602 highlight on Alarm 1
+1798570370.535458 trace app-got 831.237 moved window 15
+1798570370.536216 trace app-got 831.239 exited window 258
+1798570370.5365028 trace app-sends 831.239 exited
+1798570370.537418 highlight off Alarm 1
+1798570370.537805 trace app-got 831.239 entered window 258
+1798570370.538083 trace app-sends 831.239 entered
+1798570370.642801 trace app-got 831.345 down window 258
+1798570370.643941 trace plus-down 831.345
+1798570370.644157 trace begin
+1798570370.6754122 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570370.70512 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570370.706758 trace app-got 831.409 up window 258
+1798570370.707226 trace plus-up 831.409
+1798570370.707437 trace end
+1798570370.707769 trace opens
+1798570370.95542 menu closed
+1798570370.965269 trace app-got 831.658 moved window 258
+1798570370.965777 trace app-sends 831.658 moved
+1798570371.359871 trace app-got 832.044 entered window 259
+1798570371.360302 trace app-sends 832.044 entered
+1798570371.3612518 trace app-got 832.064 entered window 259
+1798570371.3616261 trace app-sends 832.064 entered
+1798570371.9277868 editor done, back to the list
+1798570372.1798658 list shown | Next: Alarm 1 at 7:52 PM
+1798570372.185286 list order | Alarm 1, Alarm 2, Alarm 3
+1798570372.26019 trace app-got 832.939 entered window 262
+1798570372.2605162 trace app-got 832.963 entered window 262
+1798570372.260802 trace app-sends 832.963 entered
+1798570373.4299479 trace app-got 834.131 moved window 15
+1798570373.458772 trace app-got 834.161 moved window 15
+1798570373.459395 trace app-got 834.162 exited window 262
+1798570373.459676 trace app-sends 834.162 exited
+1798570373.511076 trace app-got 834.213 moved window 15
+1798570373.526764 trace app-got 834.215 moved window 15
+1798570373.559597 trace app-got 834.261 moved window 15
+1798570373.560786 trace app-got 834.263 entered window 262
+1798570373.561037 trace app-sends 834.263 entered
+1798570373.561537 highlight on Alarm 1
+1798570373.595089 trace app-got 834.297 moved window 15
+1798570373.601089 trace app-got 834.302 moved window 15
+1798570373.635621 trace app-got 834.338 moved window 15
+1798570373.6613579 trace app-got 834.361 moved window 15
+1798570373.6946812 trace app-got 834.387 moved window 15
+1798570373.728065 trace app-got 834.420 moved window 15
+1798570373.761558 trace app-got 834.441 moved window 15
+1798570373.837553 trace app-got 834.540 down window 262
+1798570373.838913 trace down 834.540
+1798570373.839126 trace begin
+1798570373.8700209 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570373.900793 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570373.902147 trace app-got 834.604 up window 262
+1798570373.9026089 trace up 834.604
+1798570373.902899 trace end
+1798570373.903254 trace opens
+1798570374.151325 menu closed
+1798570374.5407372 trace app-got 834.854 moved window 262
+1798570374.541072 trace app-sends 834.854 moved
+1798570374.631048 trace app-got 835.316 entered window 263
+1798570374.631363 trace app-sends 835.316 entered
+1798570374.633542 trace app-got 835.335 entered window 263
+1798570374.6337929 trace app-sends 835.335 entered
+1798570375.114872 editor done, back to the list
+1798570375.367769 list shown | Next: Alarm 1 at 7:52 PM
+1798570375.371608 list order | Alarm 1, Alarm 2, Alarm 3
+1798570375.434761 trace app-got 836.136 entered window 266
+1798570375.4351292 trace app-got 836.138 entered window 266
+1798570375.435391 trace app-sends 836.138 entered
+1798570375.435782 highlight on Alarm 1
+1798570376.616898 trace app-got 837.318 moved window 15
+1798570376.67397 trace app-got 837.376 moved window 15
+1798570376.694907 trace app-got 837.397 moved window 15
+1798570376.713686 trace app-got 837.406 moved window 15
+1798570376.74557 trace app-got 837.428 moved window 15
+1798570376.777817 trace app-got 837.449 moved window 15
+1798570376.80967 trace app-got 837.491 moved window 15
+1798570376.841928 trace app-got 837.530 moved window 15
+1798570376.874042 trace app-got 837.545 moved window 15
+1798570376.87467 trace app-got 837.577 exited window 266
+1798570376.874876 trace app-sends 837.577 exited
+1798570376.8753939 highlight off Alarm 1
+1798570376.928622 trace app-got 837.631 moved window 15
+1798570376.9613872 trace app-got 837.631 moved window 15
+1798570376.962119 trace app-got 837.664 entered window 266
+1798570376.9623241 trace app-sends 837.664 entered
+1798570377.028116 trace app-got 837.730 down window 266
+1798570377.029169 trace plus-down 837.730
+1798570377.029347 trace begin
+1798570377.060617 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570377.090393 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570377.12049 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570377.1291971 trace app-got 837.831 up window 266
+1798570377.1297588 trace plus-up 837.831
+1798570377.130101 trace end
+1798570377.1304011 trace opens
+1798570377.3767009 menu closed
+1798570377.632246 trace app-got 838.080 moved window 266
+1798570377.632688 trace app-sends 838.080 moved
+1798570377.69294 trace app-got 838.387 entered window 267
+1798570377.693677 trace app-sends 838.387 entered
+1798570377.694576 trace app-got 838.398 entered window 267
+1798570377.694899 trace app-sends 838.398 entered
+1798570378.345967 editor done, back to the list
+1798570378.598116 list shown | Next: Alarm 1 at 7:52 PM
+1798570378.602106 list order | Alarm 1, Alarm 2, Alarm 3
+1798570378.668692 trace app-got 839.370 entered window 270
+1798570378.66923 trace app-got 839.372 entered window 270
+1798570378.6695871 trace app-sends 839.372 entered
+1798570379.813555 trace app-got 840.513 moved window 15
+1798570379.8142571 trace app-got 840.517 exited window 270
+1798570379.8144999 trace app-sends 840.517 exited
+1798570379.815073 trace app-got 840.517 entered window 270
+1798570379.815388 trace app-sends 840.517 entered
+1798570379.815721 highlight on Alarm 1
+1798570379.927762 trace app-got 840.630 down window 270
+1798570379.929075 trace down 840.630
+1798570379.929335 trace begin
+1798570379.960503 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570379.9910889 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570380.004036 trace app-got 840.706 up window 270
+1798570380.004671 trace up 840.706
+1798570380.005124 trace end
+1798570380.0053558 trace opens
+1798570380.253701 menu closed
+1798570380.2622828 trace app-got 840.957 moved window 270
+1798570380.2627869 trace app-sends 840.957 moved
+1798570380.78449 trace app-got 841.472 entered window 271
+1798570380.784939 trace app-sends 841.472 entered
+1798570380.7865129 trace app-got 841.489 entered window 271
+1798570380.786874 trace app-sends 841.489 entered
+1798570381.1726131 editor done, back to the list
+1798570381.429352 list shown | Next: Alarm 1 at 7:52 PM
+1798570381.433527 list order | Alarm 1, Alarm 2, Alarm 3
+1798570381.4926538 trace app-got 842.176 entered window 274
+1798570381.49317 trace app-got 842.196 entered window 274
+1798570381.493456 trace app-sends 842.196 entered
+1798570381.493968 highlight on Alarm 1
+1798570382.6908178 trace app-got 843.393 moved window 15
+1798570382.6913009 trace app-got 843.394 exited window 274
+1798570382.691859 trace app-sends 843.394 exited
+1798570382.6923141 highlight off Alarm 1
+1798570382.692754 trace app-got 843.394 entered window 274
+1798570382.693108 trace app-sends 843.394 entered
+1798570382.8449001 trace app-got 843.547 down window 274
+1798570382.864904 trace app-got 843.567 up window 274
+1798570384.4444818 trace app-got 845.147 moved window 274
+1798570384.489898 trace app-got 845.192 moved window 274
+1798570384.490583 trace app-got 845.193 exited window 274
+1798570384.49094 trace app-sends 845.193 exited
+1798570384.502778 trace app-got 845.204 moved window 274
+1798570384.566459 trace app-got 845.268 moved window 274
+1798570384.595211 trace app-got 845.274 moved window 274
+1798570384.596284 trace app-got 845.298 entered window 274
+1798570384.596602 trace app-sends 845.298 entered
+1798570384.597075 highlight on Alarm 1
+1798570384.627218 trace app-got 845.316 moved window 274
+1798570384.660445 trace app-got 845.337 moved window 274
+1798570384.693375 trace app-got 845.367 moved window 274
+1798570384.727662 trace app-got 845.416 moved window 274
+1798570384.7606 trace app-got 845.436 moved window 274
+1798570384.795141 trace app-got 845.467 moved window 274
+1798570384.8662071 trace app-got 845.568 down window 274
+1798570384.8676581 trace down 845.568
+1798570384.867877 trace begin
+1798570384.8990932 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570384.929398 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570384.934294 trace app-got 845.636 up window 274
+1798570384.934989 trace up 845.636
+1798570384.93526 trace end
+1798570384.93569 trace opens
+1798570385.184184 menu closed
+1798570385.591759 trace app-got 845.887 moved window 274
+1798570385.592183 trace app-sends 845.887 moved
+1798570385.683999 trace app-got 846.361 entered window 277
+1798570385.684465 trace app-sends 846.361 entered
+1798570385.6871061 trace app-got 846.389 entered window 277
+1798570385.687573 trace app-sends 846.389 entered
+1798570386.349582 editor done, back to the list
+1798570386.6079412 list shown | Next: Alarm 1 at 7:52 PM
+1798570386.6144361 list order | Alarm 1, Alarm 2, Alarm 3
+1798570386.693928 trace app-got 847.373 entered window 280
+1798570386.69467 trace app-got 847.397 entered window 280
+1798570386.6949692 trace app-sends 847.397 entered
+1798570386.695446 highlight on Alarm 1
+1798570387.809766 trace app-got 848.512 moved window 15
+1798570387.8647351 trace app-got 848.564 moved window 15
+1798570387.932682 trace app-got 848.631 moved window 15
+1798570387.9614902 trace app-got 848.634 moved window 15
+1798570387.993554 trace app-got 848.679 moved window 15
+1798570388.026379 trace app-got 848.708 moved window 15
+1798570388.059208 trace app-got 848.747 moved window 15
+1798570388.060382 trace app-got 848.762 exited window 280
+1798570388.0607572 trace app-sends 848.762 exited
+1798570388.061244 highlight off Alarm 1
+1798570388.092073 trace app-got 848.763 moved window 15
+1798570388.136691 trace app-got 848.839 moved window 15
+1798570388.137309 trace app-got 848.840 entered window 280
+1798570388.137803 trace app-sends 848.840 entered
+1798570388.2289848 trace app-got 848.930 down window 280
+1798570388.231504 trace plus-down 848.930
+1798570388.2320971 trace begin
+1798570388.263723 trace look buttons 1 session true hid true mode NSEventTrackingRunLoopMode
+1798570388.276828 trace app-got 848.979 up window 280
+1798570388.277467 trace plus-up 848.979
+1798570388.277786 trace end
+1798570388.27813 trace opens
+1798570388.526617 menu closed
+1798570388.5361161 trace app-got 849.230 moved window 280
+1798570388.5364451 trace app-sends 849.230 moved
+1798570388.92624 trace app-got 849.607 entered window 281
+1798570388.9266849 trace app-sends 849.607 entered
+1798570388.9275699 trace app-got 849.631 entered window 281
+1798570388.927926 trace app-sends 849.631 entered
+1798570389.498033 editor done, back to the list
+1798570389.7512841 list shown | Next: Alarm 1 at 7:52 PM
+1798570389.758809 list order | Alarm 1, Alarm 2, Alarm 3
+1798570389.860235 trace app-got 850.553 entered window 284
+1798570389.860793 trace app-got 850.563 entered window 284
+1798570389.861226 trace app-sends 850.563 entered
