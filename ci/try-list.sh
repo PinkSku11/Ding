@@ -25,7 +25,10 @@ test)
     defaults write com.shriya.Ding launchedBefore -bool true
     defaults write -g NSMenuEnableActionImages -bool NO
     if python3 ci/list-test.py "$APP" out; then echo success > out/status.txt; else echo failure > out/status.txt; fi
-    screencapture -x out/desktop-after.png
+    if git fetch -q --depth 1 origin build && git show FETCH_HEAD:Ding.zip > work/before.zip; then
+        mkdir -p work/before && ditto -x -k work/before.zip work/before
+        python3 ci/tall-test.py out before work/before/Ding.app now "$APP"
+    fi
     cp /tmp/ding-list.log out/ 2>/dev/null
     grep -q success out/status.txt ;;
 publish)

@@ -199,6 +199,20 @@ if len(shown) > seen and shown[seen][0] < times[-1]:
     problems.append(f"the rows moved {times[-1] - shown[seen][0]:.2f} s before the press ended")
 shot("list-two-off")
 
+# A click on the rest of a row opens the alarm, and Escape comes back to the list.
+places = start()
+play(*click((places[1][0] - 230, places[1][1])))
+time.sleep(1.5)
+shot("list-opened-alarm")
+subprocess.run([sys.executable, os.path.join(here, "click.py"), "key", "escape"], stdout=subprocess.DEVNULL)
+time.sleep(1.5)
+steps = [line.split(" ", 1)[1].split(" | ")[0] for line in log_lines()]
+steps = [step for step in steps if step in ("list shown", "editor done, back to the list")]
+good = steps == ["list shown", "editor done, back to the list", "list shown"]
+print(f"  {'OK' if good else 'FAIL'}: a click on a row opens the alarm, Escape comes back: {' / '.join(steps)}")
+if not good:
+    problems.append(f"clicking a row and pressing Escape: {steps}")
+
 subprocess.run(["pkill", "-x", "Ding"])
 time.sleep(1)
 os.remove(alarms_file)
