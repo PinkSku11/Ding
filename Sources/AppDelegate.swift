@@ -286,12 +286,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     /// The open list follows every change at once: its Next line, each alarm's switch and details, and the order.
     private func refreshList() {
         guard let alarmList else { return }
-        guard NSEvent.pressedMouseButtons & 1 == 0 else {
-            // Nothing moves away under a click: wait until the button is up.
-            let later = Timer(timeInterval: 0.1, repeats: false) { [weak self] _ in self?.refreshList() }
-            RunLoop.main.add(later, forMode: .common)
-            return
-        }
         nextHeader?.setText(nextText())
         alarmList.show(sortedAlarms())
     }

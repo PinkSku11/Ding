@@ -53,7 +53,6 @@ def start():
     os.makedirs(support, exist_ok=True)
     json.dump(full, open(alarms_file, "w"))
     if os.path.exists(log_file):
-        print(open(log_file).read())
         os.remove(log_file)
     subprocess.run(["open", "-n", app, "--args", "-DingShow", "menu", "-DingDark", "YES", "-DingRingLog", log_file])
     for _ in range(40):
@@ -84,12 +83,23 @@ def play(*steps):
     words = [f"{at}:{what}:{place[0]}:{place[1]}" for at, what, place in steps]
     done = subprocess.run([sys.executable, os.path.join(here, "click.py"), "timed", *words],
                           capture_output=True, text=True).stdout
-    print("    played:", " ".join(done.split("\n")))
     return [float(line.split()[0]) for line in done.splitlines()]
 
 
 def click(place, at=0.0):
     return (at, "move", place), (at + 0.1, "down", place), (at + 0.16, "up", place)
+
+
+def check_lit(what, want):
+    """Which rows are lit up as under the pointer, going by the log."""
+    lit = []
+    for line in log_lines():
+        words = line.split(" ", 3)
+        if len(words) == 4 and words[1] == "highlight":
+            lit = [n for n in lit if n != words[3]] + ([words[3]] if words[2] == "on" else [])
+    print(f"  {'OK' if lit == want else 'FAIL'}: {what}: {', '.join(lit) or 'none'} lit up")
+    if lit != want:
+        problems.append(f"{what}: {lit} lit up, expected {want}")
 
 
 def shot(name):
@@ -119,6 +129,10 @@ def check(what, off, before):
     return shown
 
 
+# The build machines ask for less motion, and then rows jump to their places. Show the slide, as most Macs do.
+motion = subprocess.run(["defaults", "read", "com.apple.universalaccess", "reduceMotion"], capture_output=True, text=True)
+subprocess.run(["defaults", "write", "com.apple.universalaccess", "reduceMotion", "-bool", "false"])
+
 # Off: down to the bottom, there and then. On: back up.
 places = start()
 print("  The switches are at", places)
@@ -129,11 +143,16 @@ time.sleep(1.5)
 play(*click(places[1]))
 time.sleep(1.2)
 check("Trade 30 off", ["Trade 30"], seen)
+check_lit("the row now under the pointer", ["Sleep"])
 shot("list-off")
 filming.wait()
-play((0, "move", (places[1][0] - 420, places[1][1])))   # away from the list: nothing stays highlighted
+play((0, "move", (places[1][0] - 420, places[1][1])))   # away from the list
 time.sleep(0.5)
+check_lit("the pointer away from the list", [])
 shot("list-off-pointer-away")
+play((0, "move", places[2]))
+time.sleep(0.5)
+check_lit("the pointer on the third row", ["Wind down"])
 seen = len(orders())
 filming = film("list-on")
 time.sleep(1.5)
@@ -149,6 +168,12 @@ play(*click(places[1]), (0.28, "down", places[1]), (0.34, "up", places[1]))
 time.sleep(1.5)
 if len(check("Trade 30 off and on with a quick double click", [], seen)) != seen:
     problems.append("a quick double click moved the rows")
+
+# Pressing one switch and letting go on another switches neither.
+seen = len(orders())
+play((0, "move", places[0]), (0.1, "down", places[0]), (0.2, "drag", places[1]), (0.3, "up", places[1]))
+time.sleep(1.2)
+check("pressed on one switch, let go on the next", [], seen)
 
 # A second click while the rows slide doesn't switch the alarm that's arriving there.
 seen = len(orders())
@@ -170,6 +195,8 @@ shot("list-two-off")
 subprocess.run(["pkill", "-x", "Ding"])
 time.sleep(1)
 os.remove(alarms_file)
+if motion.stdout.strip() == "1":
+    subprocess.run(["defaults", "write", "com.apple.universalaccess", "reduceMotion", "-bool", "true"])
 for problem in problems:
     print("  -", problem)
 sys.exit(1 if problems else 0)
