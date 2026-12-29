@@ -1,0 +1,19 @@
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+Xcode 27.3
+Build version 27C47
+work/Ding.app: replacing existing signature
+142 of 142 checks passed
+  now: click: 0 of 40 went wrong 
+  now: tap: 0 of 40 went wrong 
+  now: double click: 0 of 40 went wrong 
+  before: click: 0 of 40 went wrong 
+  before: tap: 0 of 40 went wrong 
+  before: double click: 4 of 40 went wrong [7, 11, 17, 27]
+  now: click: 0 of 40 went wrong 
+  now: tap: 1 of 40 went wrong [21]
+  now: double click: 0 of 40 went wrong 
+  before: click: 0 of 40 went wrong 
+  before: tap: 0 of 40 went wrong 
+  before: double click: 0 of 40 went wrong 
