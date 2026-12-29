@@ -192,8 +192,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     }
 
     /// For the list's clicks that open the editor: the list to come back to afterwards.
-    private func listPlace(fromBell: Bool, anchor: NSRect?) -> ListPlace? {
-        anchor.map { ListPlace(topLeft: NSPoint(x: $0.minX, y: $0.maxY), fromBell: fromBell) }
+    /// A menu shown at a point puts its first item there; its own margin goes above that.
+    private func listPlace(of menu: NSMenu?, fromBell: Bool) -> ListPlace? {
+        guard let first = menu?.items.first?.view, let window = first.window else { return nil }
+        let top = window.convertToScreen(first.convert(first.bounds, to: nil)).maxY
+        return ListPlace(topLeft: NSPoint(x: window.frame.minX, y: top), fromBell: fromBell)
     }
 
     private func openMenu(_ menu: NSMenu?) {
@@ -237,8 +240,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             let item = NSMenuItem()
             item.view = EmptyStateView { [weak self, weak menu] in
                 let anchor = menu?.items.first?.view?.window?.frame
+                let back = self?.listPlace(of: menu, fromBell: fromBell)
                 menu?.cancelTracking()
-                let back = self?.listPlace(fromBell: fromBell, anchor: anchor)
                 DispatchQueue.main.async { self?.openEditor(nil, anchor: anchor, backTo: back) }
             }
             menu.addItem(item)
@@ -250,8 +253,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             let alarmsHeader = NSMenuItem()
             let addAction = { [weak self, weak menu] in
                 let anchor = menu?.items.first?.view?.window?.frame   // where the list is on screen
+                let back = self?.listPlace(of: menu, fromBell: fromBell)
                 menu?.cancelTracking()
-                let back = self?.listPlace(fromBell: fromBell, anchor: anchor)
                 DispatchQueue.main.async { self?.openEditor(nil, anchor: anchor, backTo: back) }
             }
             lastAddAction = addAction
@@ -268,8 +271,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                     },
                     onOpen: { [weak self, weak menu] in
                         let anchor = menu?.items.first?.view?.window?.frame
+                        let back = self?.listPlace(of: menu, fromBell: fromBell)
                         menu?.cancelTracking()
-                        let back = self?.listPlace(fromBell: fromBell, anchor: anchor)
                         DispatchQueue.main.async { self?.openEditor(id, anchor: anchor, backTo: back) }
                     })
             })
