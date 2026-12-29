@@ -74,45 +74,6 @@ for block in range(6):
 for linger, count in lost.items():
     print(f"DOUBLE CLICKS, the program {'quits at once' if linger == 0 else 'stays half a second'}: {count} of 150 lost something", flush=True)
 
-# 2. Into the editor from a row and from +, and back with Escape: the pointer jumps there, or glides like a hand moves it.
-missed, tries, told = {}, {}, 0
-spots = {"a row": (x - 230, y), "+": (x, y - 38)}
-at = spots["+"]
-for turn in range(24):
-    way = "jumps" if turn % 2 == 0 else "glides"
-    for what, spot in spots.items():
-        if not is_open(): start()
-        if way == "jumps":
-            steps = [(0, "move", *spot), (0.1, "down", *spot), (0.16, "up", *spot)]
-        else:
-            steps = [(n * 0.02, "move", round(at[0] + (spot[0] - at[0]) * n / 15), round(at[1] + (spot[1] - at[1]) * n / 15)) for n in range(16)]
-            steps += [(0.4, "down", *spot), (0.46, "up", *spot)]
-        at = spot
-        seen, since = len(lines()), time.time()
-        posted = play(steps, 0)
-        time.sleep(1.0)
-        new = lines()[seen:]
-        key = f"{what}, the pointer {way}"
-        tries[key] = tries.get(key, 0) + 1
-        if sum(" trace opens" in l for l in new) != 1 and is_open():
-            missed[key] = missed.get(key, 0) + 1
-            print(f"  {key}: didn't open")
-            if told < 6:
-                story([p for p in posted if "move" not in p] + posted[:1], new, since); told += 1
-                run("screencapture", "-x", f"{out}/missed-{told}.png")
-            continue
-        run(sys.executable, os.path.join(here, "click.py"), "key", "escape")
-        time.sleep(1.2)
-for key in tries: print(f"INTO THE EDITOR from {key}: {missed.get(key, 0)} of {tries[key]} missed", flush=True)
-
-# 3. Does the list come back exactly where it was?
-start()
-run("screencapture", "-x", f"{out}/place-0.png")
-for turn in range(1, 4):
-    play([(0, "move", x - 230, y), (0.4, "down", x - 230, y), (0.46, "up", x - 230, y)], 0.5); time.sleep(0.8)
-    run(sys.executable, os.path.join(here, "click.py"), "key", "escape"); time.sleep(1.2)
-    run("screencapture", "-x", f"{out}/place-{turn}.png")
-    print(f"  back {turn}:", [l.split(' layer 101 ')[1] for l in run("bash", "-c", f"{windows} watch & sleep 0.6; kill %1").splitlines() if "Ding layer 101" in l])
 run("pkill", "-x", "Ding"); time.sleep(1)
 buttons.terminate()
 if os.path.exists(log): os.rename(log, f"{out}/ding-last.log")

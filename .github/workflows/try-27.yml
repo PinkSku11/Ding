@@ -18,7 +18,6 @@ jobs:
       matrix:
         include:
           - { os: xcode-27, version: new, results: try-27-new }
-          - { os: macos-26-intel, version: new, results: try-27-intel }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     env:

@@ -92,4 +92,4 @@ elif sys.argv[1] == "timed":
         print(f"{posted:.3f} {what} {x} {y}")
     sys.stdout.flush()
     import os
-    time.sleep(float(os.environ.get("LINGER", "0")))
+    time.sleep(float(os.environ.get("LINGER", "0.2")))
