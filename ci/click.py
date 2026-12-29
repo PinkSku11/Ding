@@ -6,6 +6,7 @@
     python3 click.py tripleclick X Y   triple-click, which selects all the text in a field
     python3 click.py key return    press Return (also: down, up, escape, delete, tab)
     python3 click.py drag X1 Y1 X2 Y2   press at one point, drag to the other, let go
+    python3 click.py timed 0:move:X:Y 0.1:down:X:Y 0.15:up:X:Y   steps at exact times, in seconds from the start
 """
 import ctypes
 import sys
@@ -77,3 +78,15 @@ elif sys.argv[1] == "drag":
     time.sleep(0.1)
     cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, 2, end, 0))     # let go
     print("dragged from", x1, y1, "to", x2, y2)
+elif sys.argv[1] == "timed":
+    start = None
+    for step in sys.argv[2:]:
+        at, what, x, y = step.split(":")
+        if start is not None:
+            time.sleep(max(0, start + float(at) - time.time()))
+        kind = {"move": 5, "down": 1, "up": 2, "drag": 6}[what]
+        posted = time.time()
+        cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, kind, CGPoint(float(x), float(y)), 0))
+        if start is None:
+            start = time.time() - float(at)   # the very first event can take a while to get going
+        print(f"{posted:.3f} {what} {x} {y}")

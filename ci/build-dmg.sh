@@ -145,19 +145,8 @@ case "$REOPEN" in
 esac
 
 echo
-echo "== Switch test: film the menu while an alarm is switched off"
-pkill -x Ding 2>/dev/null
-sleep 1
-open -n "$APP" --args -DingShow menu
-sleep 5
-screencapture -v -V 2 -x -R 930,100,72,42 "$OUT/switch.mov" >/dev/null 2>&1 &
-sleep 0.6
-python3 ci/click.py click 965 120       # the first alarm's switch
-sleep 2.6
-ls -la "$OUT/switch.mov" 2>/dev/null || echo "(no switch video)"
-screencapture -x "$OUT/switch-after.png"   # the "Next:" line and the details update while the menu stays open
-pkill -x Ding
-sleep 1
+echo "== Switching alarms off and on in the open list: they go to the bottom and back up, there and then"
+python3 ci/list-test.py "$APP" "$OUT" || TEST_OK=0
 cp ci/sample-alarms.json "$SUPPORT/alarms.json"
 
 echo
@@ -719,17 +708,27 @@ fi
 rm -f "$SUPPORT/alarms.json"
 
 echo
-echo "== A ring comes on time while the alarm list is open"
+echo "== A ring comes on time while the alarm list is open, and the list follows it"
 EPOCH=$(date +%s)
 WAIT=$(( 60 - 10#$(date -r "$EPOCH" +%S) ))      # seconds until the next minute
 [ "$WAIT" -lt 15 ] && WAIT=$(( WAIT + 60 ))      # time for Ding to start and open the list first
 DUE=$(( EPOCH + WAIT ))
+DUE_MIN=$(( 10#$(date -r "$DUE" +%H) * 60 + 10#$(date -r "$DUE" +%M) ))
 LISTED=6F1C1D2E-0000-4000-8000-0000000000E1
+# One that rings every minute, a one-time alarm due at the same minute, and one half an hour later.
 cat > "$SUPPORT/alarms.json" <<JSON
 [{"id": "$LISTED", "name": "Water break", "isOn": true, "kind": "repeating",
   "fromMinute": 0, "untilMinute": 0, "every": 1, "everyUnit": "minutes", "timeMinute": 0,
   "days": [1, 2, 3, 4, 5, 6, 7], "sound": "Glass", "plays": 1, "playUnit": "times", "volume": 0.3,
-  "ringWhenMuted": true, "keepAwake": false}]
+  "ringWhenMuted": true, "keepAwake": false},
+ {"id": "6F1C1D2E-0000-4000-8000-0000000000E2", "name": "Just once", "isOn": true, "kind": "once",
+  "fromMinute": 0, "untilMinute": 0, "every": 15, "everyUnit": "minutes", "timeMinute": $DUE_MIN,
+  "days": [], "oneOffDay": $(python3 -c "import sys; print(float(sys.argv[1]) - 978307200)" "$DUE"),
+  "sound": "", "plays": 1, "playUnit": "times", "volume": 0.3, "ringWhenMuted": false, "keepAwake": false},
+ {"id": "6F1C1D2E-0000-4000-8000-0000000000E3", "name": "Later", "isOn": true, "kind": "once",
+  "fromMinute": 0, "untilMinute": 0, "every": 15, "everyUnit": "minutes", "timeMinute": $(( (DUE_MIN + 30) % 1440 )),
+  "days": [1, 2, 3, 4, 5, 6, 7], "sound": "", "plays": 1, "playUnit": "times", "volume": 0.3,
+  "ringWhenMuted": false, "keepAwake": false}]
 JSON
 rm -f /tmp/ding-open-list.log
 pkill -x Ding 2>/dev/null; sleep 1
@@ -754,6 +753,12 @@ if grep -q " list shown " /tmp/ding-open-list.log && [ -n "$LATE" ] \
     echo "OK: with the list open, the alarm rang $LATE s after it was due"
 else
     echo "FAIL: with the list open, the alarm didn't ring on time (${LATE:-no ring})"; TEST_OK=0
+fi
+ORDERS=$(grep " list order | " /tmp/ding-open-list.log | sed 's/.* | //' | tr '\n' ';')
+if [ "$ORDERS" = "Water break, Just once, Later;Water break, Later, Just once;" ]; then
+    echo "OK: the one-time alarm switched itself off and went to the bottom of the open list"
+else
+    echo "FAIL: the open list didn't follow the ring: $ORDERS"; TEST_OK=0
 fi
 rm -f "$SUPPORT/alarms.json"
 [ "$TEST_OK" = 1 ] || fail "test run"

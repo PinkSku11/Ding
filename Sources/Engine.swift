@@ -267,8 +267,8 @@ final class Engine: NSObject {
         }
     }
 
-    /// "Keep Mac awake for this alarm": no idle sleep while that alarm's time range is running,
-    /// or in the few minutes before it rings once, or while it's snoozed.
+    /// "Keep Mac awake for this alarm": no idle sleep from half an hour before that alarm's first ring of the day
+    /// until its last one, or while it's snoozed.
     private func updateKeepAwake(_ now: Date) {
         let snoozedAwake = snoozes.keys.contains { AlarmStore.shared.alarm($0)?.keepAwake == true }
         let wanted = snoozedAwake

@@ -213,40 +213,197 @@ final class PlusButton: NSView {
     }
 }
 
+// MARK: - The alarms, one under the other
+
+/// All the alarms in one view, so they can slide to new places while the list is open: an alarm that's switched
+/// off goes to the bottom, and one that's switched on goes back up among the others.
+///
+/// Because rows move, the list takes the mouse for all of them. A menu hands a click's end to whatever is under the
+/// pointer by then, which could be another alarm; here a click belongs to the row it started on.
+final class AlarmListView: NSView {
+    private static let slideTime: TimeInterval = 0.3
+    private var rows: [AlarmRowView]        // from the top down
+    private var pressed: AlarmRowView?      // the mouse button went down on this one
+    private var waiting: [Alarm]?           // to show once the button is up
+    private var settled: TimeInterval = 0   // when the rows are in their new places, on the clock events use
+
+    init(rows: [AlarmRowView]) {
+        self.rows = rows
+        super.init(frame: NSRect(x: 0, y: 0, width: MenuMetrics.width,
+                                 height: AlarmRowView.height * CGFloat(rows.count)))
+        autoresizingMask = [.width]
+        wantsLayer = true
+        for (place, row) in rows.enumerated() {
+            row.setFrameOrigin(NSPoint(x: 0, y: bottom(of: place)))
+            addSubview(row)
+        }
+        logOrder()
+    }
+
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) is not supported")
+    }
+
+    /// The bottom edge of a place in the list; place 0 is at the top.
+    private func bottom(of place: Int) -> CGFloat {
+        bounds.height - AlarmRowView.height * CGFloat(place + 1)
+    }
+
+    /// Shows the alarms as they are now, in this order.
+    func show(_ alarms: [Alarm]) {
+        guard pressed == nil else {
+            waiting = alarms   // nothing moves away under a click
+            return
+        }
+        var order: [AlarmRowView] = []
+        for alarm in alarms {
+            guard let row = rows.first(where: { $0.id == alarm.id }) else { continue }
+            row.show(alarm)
+            order.append(row)
+        }
+        guard order.count == rows.count, order != rows else { return }
+        rows = order
+        logOrder()
+
+        settled = ProcessInfo.processInfo.systemUptime + AlarmListView.slideTime
+        let distances = rows.enumerated().map { place, row in abs(row.frame.minY - bottom(of: place)) }
+        let furthest = distances.max() ?? 0
+        for (place, row) in rows.enumerated() where distances[place] > 0 {
+            slide(row, to: bottom(of: place), inFront: distances[place] == furthest)
+        }
+        highlight()   // another row may be under the pointer now
+    }
+
+    /// The row that goes furthest passes in front of the others.
+    private func slide(_ row: AlarmRowView, to y: CGFloat, inFront: Bool) {
+        // Start from where it is on screen, which may be halfway through an earlier slide.
+        let from = row.frame.minY + (row.layer?.presentation()?.transform.m42 ?? 0)
+        row.setFrameOrigin(NSPoint(x: row.frame.minX, y: y))
+        guard !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion, let layer = row.layer else { return }
+        let slide = CABasicAnimation(keyPath: "transform.translation.y")
+        slide.fromValue = from - y
+        slide.toValue = 0
+        slide.duration = AlarmListView.slideTime
+        slide.timingFunction = CAMediaTimingFunction(name: .easeInEaseOut)
+        layer.add(slide, forKey: "slide")
+        layer.zPosition = inFront ? 1 : 0
+        if inFront { row.turnSolid(for: AlarmListView.slideTime) }
+    }
+
+    // The mouse, for every row.
+
+    override func hitTest(_ point: NSPoint) -> NSView? {
+        super.hitTest(point) == nil ? nil : self
+    }
+
+    override func updateTrackingAreas() {
+        super.updateTrackingAreas()
+        trackingAreas.forEach(removeTrackingArea)
+        addTrackingArea(NSTrackingArea(rect: bounds,
+                                       options: [.mouseEnteredAndExited, .mouseMoved, .activeAlways, .inVisibleRect],
+                                       owner: self,
+                                       userInfo: nil))
+    }
+
+    override func mouseEntered(with event: NSEvent) { highlight() }
+    override func mouseMoved(with event: NSEvent) { highlight() }
+    override func mouseExited(with event: NSEvent) { highlight() }
+
+    /// Lights up the row under the pointer.
+    private func highlight() {
+        guard let window else { return }
+        let pointer = convert(window.mouseLocationOutsideOfEventStream, from: nil)
+        for row in rows { row.hovering = row.frame.contains(pointer) }
+        if pressed != nil, NSEvent.pressedMouseButtons & 1 == 0 {
+            letGo(at: nil)   // the button came up somewhere outside the list
+        }
+    }
+
+    override func mouseDown(with event: NSEvent) {
+        // While the rows move, a click is meant for the alarm that was there a moment ago: it doesn't count,
+        // so a quick second click can't switch another alarm.
+        guard event.timestamp >= settled else { return }
+        let point = convert(event.locationInWindow, from: nil)
+        pressed = rows.first { $0.frame.contains(point) }
+        if let pressed { pressed.press(at: convert(point, to: pressed)) }
+    }
+
+    override func mouseUp(with event: NSEvent) {
+        letGo(at: convert(event.locationInWindow, from: nil))
+    }
+
+    private func letGo(at point: NSPoint?) {
+        let row = pressed
+        pressed = nil
+        row?.letGo(at: point.map { convert($0, to: row) })
+        if let alarms = waiting {
+            waiting = nil
+            show(alarms)
+        }
+    }
+
+    private func logOrder() {
+        RingLog.write("list order | " + rows.map(\.name).joined(separator: ", "))
+    }
+
+    /// The build machine's clicks: where each alarm's switch is on screen, from the top down.
+    func logSwitches() {
+        guard let window else { return }
+        let top = NSScreen.screens.first?.frame.maxY ?? 0
+        for row in rows {
+            let rect = window.convertToScreen(row.convert(row.switchFrame, to: nil))
+            RingLog.write(String(format: "switch %.0f %.0f %@", rect.midX, top - rect.midY, row.name))
+        }
+    }
+}
+
 // MARK: - One alarm in the menu: its own bubble, with a switch on the right
 
 final class AlarmRowView: NSView {
+    static let height: CGFloat = 54
     private static let width = MenuMetrics.width
-    private static let height: CGFloat = 54
     private static let cardInset = MenuMetrics.cardInset
     private static let textInset = MenuMetrics.textInset
 
+    let id: UUID
+    var name: String { nameLabel.stringValue }
+    var switchFrame: NSRect { toggle.frame }
+
+    private let backing = NSView()   // under the bubble, only while the row passes in front of others
     private let bubble = NSView()
     private let nameLabel = NSTextField(labelWithString: "")
     private let detailLabel = NSTextField(labelWithString: "")
     private let toggle: MenuSwitch
-    private var trackingArea: NSTrackingArea?
-    private var hovering = false {
-        didSet { updateBubble() }
+    var hovering = false {
+        didSet {
+            guard hovering != oldValue else { return }
+            updateBubble()
+            RingLog.write("highlight \(hovering ? "on" : "off") \(name)")
+        }
     }
-    private let onToggle: (Bool) -> String?   // saves the switch; returns the alarm's details as they are now
+    private let onToggle: (Bool) -> Void
     private let onOpen: () -> Void
+    private var saving: Timer?   // the switch was just flipped, and is about to be saved
 
-    init(alarm: Alarm, detail: String, onToggle: @escaping (Bool) -> String?, onOpen: @escaping () -> Void) {
+    init(alarm: Alarm, onToggle: @escaping (Bool) -> Void, onOpen: @escaping () -> Void) {
+        id = alarm.id
         self.onToggle = onToggle
         self.onOpen = onOpen
         toggle = MenuSwitch(isOn: alarm.isOn)
         super.init(frame: NSRect(x: 0, y: 0, width: AlarmRowView.width, height: AlarmRowView.height))
         autoresizingMask = [.width]
 
-        bubble.wantsLayer = true
-        bubble.layer?.cornerRadius = 12
-        bubble.frame = NSRect(x: AlarmRowView.cardInset,
-                              y: 3,
-                              width: AlarmRowView.width - AlarmRowView.cardInset * 2,
-                              height: AlarmRowView.height - 6)
-        bubble.autoresizingMask = [.width]
-        addSubview(bubble)
+        for card in [backing, bubble] {
+            card.wantsLayer = true
+            card.layer?.cornerRadius = 12
+            card.frame = NSRect(x: AlarmRowView.cardInset,
+                                y: 3,
+                                width: AlarmRowView.width - AlarmRowView.cardInset * 2,
+                                height: AlarmRowView.height - 6)
+            card.autoresizingMask = [.width]
+            addSubview(card)
+        }
+        backing.alphaValue = 0
 
         toggle.setAccessibilityLabel(alarm.displayName)
         toggle.onChange = { [weak self] on in self?.switched(on) }
@@ -266,7 +423,7 @@ final class AlarmRowView: NSView {
         nameLabel.autoresizingMask = [.width]
         addSubview(nameLabel)
 
-        detailLabel.stringValue = detail
+        detailLabel.stringValue = Format.subtitle(alarm)
         detailLabel.font = .systemFont(ofSize: 11)
         detailLabel.textColor = .secondaryLabelColor
         detailLabel.lineBreakMode = .byTruncatingTail
@@ -300,35 +457,60 @@ final class AlarmRowView: NSView {
         updateBubble()
     }
 
+    /// The bubbles are see-through, so while this one passes in front of others it gets a backing in about the
+    /// menu's own colour. Otherwise the words of two alarms would mix.
+    func turnSolid(for duration: TimeInterval) {
+        let dark = effectiveAppearance.bestMatch(from: [.aqua, .darkAqua]) == .darkAqua
+        backing.layer?.backgroundColor = NSColor(white: dark ? 0.2 : 0.95, alpha: 1).cgColor
+        let fade = CAKeyframeAnimation(keyPath: "opacity")
+        fade.values = [0, 1, 1, 0]
+        fade.keyTimes = [0, 0.15, 0.85, 1]
+        fade.duration = duration
+        backing.layer?.add(fade, forKey: "solid")
+    }
+
     private func switched(_ on: Bool) {
         updateName(on: on)
-        // Save once the knob has settled, so nothing on the main thread interrupts the animation.
-        // A one-time alarm's details change too ("One time" becomes "Today only").
-        let save = onToggle
+        // Save once the knob has settled, so nothing on the main thread interrupts the animation, and so a quick
+        // second click still finds the switch in its place. Saving brings the open list up to date.
+        saving?.invalidate()
+        let save = onToggle   // saved even if the list closes first
         let timer = Timer(timeInterval: 0.35, repeats: false) { [weak self] _ in
-            if let detail = save(on) { self?.detailLabel.stringValue = detail }
+            self?.saving = nil
+            save(on)
         }
         RunLoop.main.add(timer, forMode: .common)
+        saving = timer
     }
 
-    override func updateTrackingAreas() {
-        super.updateTrackingAreas()
-        if let old = trackingArea { removeTrackingArea(old) }
-        let area = NSTrackingArea(rect: bounds,
-                                  options: [.mouseEnteredAndExited, .activeAlways, .inVisibleRect],
-                                  owner: self,
-                                  userInfo: nil)
-        addTrackingArea(area)
-        trackingArea = area
+    /// Shows the alarm as it is now: a one-time alarm switches itself off once it has rung, and its details
+    /// change when it's switched on ("One time" becomes "Today only").
+    func show(_ alarm: Alarm) {
+        guard saving == nil else { return }   // flipped but not saved yet: this comes again when it is
+        toggle.set(alarm.isOn)
+        updateName(on: alarm.isOn)
+        detailLabel.stringValue = Format.subtitle(alarm)
     }
 
-    override func mouseEntered(with event: NSEvent) { hovering = true }
-    override func mouseExited(with event: NSEvent) { hovering = false }
+    // The list passes clicks on to the row they started on.
 
-    override func mouseUp(with event: NSEvent) {
-        let point = convert(event.locationInWindow, from: nil)
-        if toggle.frame.insetBy(dx: -4, dy: -4).contains(point) { return }
-        onOpen()
+    private func isOnSwitch(_ point: NSPoint) -> Bool {
+        toggle.frame.insetBy(dx: -4, dy: -4).contains(point)
+    }
+
+    func press(at point: NSPoint) {
+        if isOnSwitch(point) { toggle.press() }
+    }
+
+    /// The button came up at `point`, or somewhere outside the list (nil). A click on the switch flips it, and a
+    /// click anywhere else on the row opens the alarm.
+    func letGo(at point: NSPoint?) {
+        let onSwitch = point.map { isOnSwitch($0) } ?? false
+        if toggle.pressed {
+            toggle.letGo(flip: onSwitch)
+        } else if let point, bounds.contains(point), !onSwitch {
+            onOpen()
+        }
     }
 }
 
@@ -399,7 +581,7 @@ final class MenuSwitch: NSView {
     var onChange: ((Bool) -> Void)?
     private let track = CALayer()
     private let knob = CALayer()
-    private var pressed = false
+    private(set) var pressed = false
     private var laidOutSize = NSSize.zero
 
     init(isOn: Bool) {
@@ -420,6 +602,13 @@ final class MenuSwitch: NSView {
 
     required init?(coder: NSCoder) {
         fatalError("init(coder:) is not supported")
+    }
+
+    /// Shows on or off without anyone clicking.
+    func set(_ on: Bool) {
+        guard on != isOn else { return }
+        isOn = on
+        apply(animated: true)
     }
 
     private func knobRect() -> CGRect {
@@ -497,24 +686,20 @@ final class MenuSwitch: NSView {
         apply(animated: false)
     }
 
-    override func mouseDown(with event: NSEvent) {
+    func press() {
         pressed = true
         apply(animated: true)
     }
 
-    override func mouseUp(with event: NSEvent) {
+    func letGo(flip: Bool) {
         pressed = false
-        let point = convert(event.locationInWindow, from: nil)
-        let toggled = bounds.insetBy(dx: -6, dy: -6).contains(point)
-        if toggled { isOn.toggle() }
+        if flip { isOn.toggle() }
         apply(animated: true)
-        if toggled { onChange?(isOn) }
+        if flip { onChange?(isOn) }
     }
 
     override func accessibilityPerformPress() -> Bool {
-        isOn.toggle()
-        apply(animated: true)
-        onChange?(isOn)
+        letGo(flip: true)
         return true
     }
 }
