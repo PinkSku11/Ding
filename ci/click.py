@@ -85,7 +85,8 @@ elif sys.argv[1] == "timed":
         if start is not None:
             time.sleep(max(0, start + float(at) - time.time()))
         kind = {"move": 5, "down": 1, "up": 2, "drag": 6}[what]
+        posted = time.time()
         cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, kind, CGPoint(float(x), float(y)), 0))
         if start is None:
             start = time.time() - float(at)   # the very first event can take a while to get going
-        print(f"{time.time():.3f} {what} {x} {y}")
+        print(f"{posted:.3f} {what} {x} {y}")

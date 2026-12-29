@@ -129,9 +129,16 @@ def check(what, off, before):
     return shown
 
 
-# The build machines ask for less motion, and then rows jump to their places. Show the slide, as most Macs do.
-motion = subprocess.run(["defaults", "read", "com.apple.universalaccess", "reduceMotion"], capture_output=True, text=True)
-subprocess.run(["defaults", "write", "com.apple.universalaccess", "reduceMotion", "-bool", "false"])
+def accessibility(setting, on=None):
+    """One of the Mac's accessibility settings; sets it if `on` is given. Returns what it was."""
+    was = subprocess.run(["defaults", "read", "com.apple.universalaccess", setting], capture_output=True, text=True)
+    if on is not None:
+        subprocess.run(["defaults", "write", "com.apple.universalaccess", setting, "-bool", str(on).lower()])
+    return was.stdout.strip() == "1"
+
+
+# The build machines ask for less motion and transparency, and then rows jump to their places. Most Macs don't.
+less_motion, less_transparency = accessibility("reduceMotion", False), accessibility("reduceTransparency", False)
 
 # Off: down to the bottom, there and then. On: back up.
 places = start()
@@ -195,8 +202,8 @@ shot("list-two-off")
 subprocess.run(["pkill", "-x", "Ding"])
 time.sleep(1)
 os.remove(alarms_file)
-if motion.stdout.strip() == "1":
-    subprocess.run(["defaults", "write", "com.apple.universalaccess", "reduceMotion", "-bool", "true"])
+accessibility("reduceMotion", less_motion)
+accessibility("reduceTransparency", less_transparency)
 for problem in problems:
     print("  -", problem)
 sys.exit(1 if problems else 0)

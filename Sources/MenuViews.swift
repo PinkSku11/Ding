@@ -266,12 +266,16 @@ final class AlarmListView: NSView {
         logOrder()
 
         settled = ProcessInfo.processInfo.systemUptime + AlarmListView.slideTime
-        for (place, row) in rows.enumerated() { move(row, to: bottom(of: place)) }
+        let distances = rows.enumerated().map { place, row in abs(row.frame.minY - bottom(of: place)) }
+        let furthest = distances.max() ?? 0
+        for (place, row) in rows.enumerated() where distances[place] > 0 {
+            slide(row, to: bottom(of: place), inFront: distances[place] == furthest)
+        }
         highlight()   // another row may be under the pointer now
     }
 
-    private func move(_ row: AlarmRowView, to y: CGFloat) {
-        guard row.frame.minY != y else { return }
+    /// The row that goes furthest passes in front of the others.
+    private func slide(_ row: AlarmRowView, to y: CGFloat, inFront: Bool) {
         // Start from where it is on screen, which may be halfway through an earlier slide.
         let from = row.frame.minY + (row.layer?.presentation()?.transform.m42 ?? 0)
         row.setFrameOrigin(NSPoint(x: row.frame.minX, y: y))
@@ -282,7 +286,8 @@ final class AlarmListView: NSView {
         slide.duration = AlarmListView.slideTime
         slide.timingFunction = CAMediaTimingFunction(name: .easeInEaseOut)
         layer.add(slide, forKey: "slide")
-        layer.zPosition = abs(from - y)   // the one going furthest passes in front of the others
+        layer.zPosition = inFront ? 1 : 0
+        if inFront { row.turnSolid(for: AlarmListView.slideTime) }
     }
 
     // The mouse, for every row.
@@ -364,6 +369,7 @@ final class AlarmRowView: NSView {
     var name: String { nameLabel.stringValue }
     var switchFrame: NSRect { toggle.frame }
 
+    private let backing = NSView()   // under the bubble, only while the row passes in front of others
     private let bubble = NSView()
     private let nameLabel = NSTextField(labelWithString: "")
     private let detailLabel = NSTextField(labelWithString: "")
@@ -387,14 +393,17 @@ final class AlarmRowView: NSView {
         super.init(frame: NSRect(x: 0, y: 0, width: AlarmRowView.width, height: AlarmRowView.height))
         autoresizingMask = [.width]
 
-        bubble.wantsLayer = true
-        bubble.layer?.cornerRadius = 12
-        bubble.frame = NSRect(x: AlarmRowView.cardInset,
-                              y: 3,
-                              width: AlarmRowView.width - AlarmRowView.cardInset * 2,
-                              height: AlarmRowView.height - 6)
-        bubble.autoresizingMask = [.width]
-        addSubview(bubble)
+        for card in [backing, bubble] {
+            card.wantsLayer = true
+            card.layer?.cornerRadius = 12
+            card.frame = NSRect(x: AlarmRowView.cardInset,
+                                y: 3,
+                                width: AlarmRowView.width - AlarmRowView.cardInset * 2,
+                                height: AlarmRowView.height - 6)
+            card.autoresizingMask = [.width]
+            addSubview(card)
+        }
+        backing.alphaValue = 0
 
         toggle.setAccessibilityLabel(alarm.displayName)
         toggle.onChange = { [weak self] on in self?.switched(on) }
@@ -446,6 +455,18 @@ final class AlarmRowView: NSView {
     override func viewDidChangeEffectiveAppearance() {
         super.viewDidChangeEffectiveAppearance()
         updateBubble()
+    }
+
+    /// The bubbles are see-through, so while this one passes in front of others it gets a backing in about the
+    /// menu's own colour. Otherwise the words of two alarms would mix.
+    func turnSolid(for duration: TimeInterval) {
+        let dark = effectiveAppearance.bestMatch(from: [.aqua, .darkAqua]) == .darkAqua
+        backing.layer?.backgroundColor = NSColor(white: dark ? 0.2 : 0.95, alpha: 1).cgColor
+        let fade = CAKeyframeAnimation(keyPath: "opacity")
+        fade.values = [0, 1, 1, 0]
+        fade.keyTimes = [0, 0.15, 0.85, 1]
+        fade.duration = duration
+        backing.layer?.add(fade, forKey: "solid")
     }
 
     private func switched(_ on: Bool) {
