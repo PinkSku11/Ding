@@ -320,6 +320,7 @@ final class AlarmListView: NSView {
     }
 
     override func mouseDown(with event: NSEvent) {
+        RingLog.write(String(format: "trace down %.3f clicks %d number %d", event.timestamp, event.clickCount, event.eventNumber))
         // While the rows move, a click is meant for the alarm that was there a moment ago: it doesn't count,
         // so a quick second click can't switch another alarm.
         guard event.timestamp >= settled else { return }
@@ -329,6 +330,7 @@ final class AlarmListView: NSView {
     }
 
     override func mouseUp(with event: NSEvent) {
+        RingLog.write(String(format: "trace up %.3f clicks %d number %d", event.timestamp, event.clickCount, event.eventNumber))
         letGo(at: convert(event.locationInWindow, from: nil))
     }
 
