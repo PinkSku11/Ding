@@ -158,11 +158,11 @@ sleep 9
 FRONT=$(osascript -e 'tell application "System Events" to name of first process whose frontmost is true' 2>/dev/null)
 echo "Front app while the editor is open: $FRONT"
 screencapture -x "$OUT/click-before.png"
-python3 ci/click.py tripleclick 960 101 # select the alarm's name
+python3 ci/click.py tripleclick -64 101 # select the alarm's name
 python3 ci/click.py type "Morning stretch"
 sleep 0.5
 screencapture -x "$OUT/click-typed.png"
-python3 ci/click.py click 958 144       # the "Once" button
+python3 ci/click.py click -66 144       # the "Once" button
 sleep 1.5
 screencapture -x "$OUT/click-after.png"
 python3 ci/click.py key return          # Return saves
@@ -295,11 +295,11 @@ rm -f /tmp/ding-back.log
 pkill -x Ding 2>/dev/null; sleep 1
 open -n "$APP" --args -DingShow menu -DingDark YES -DingRingLog /tmp/ding-back.log
 sleep 5
-python3 ci/click.py click 760 121; sleep 2     # the first alarm: its editor opens
+python3 ci/click.py click -264 121; sleep 2     # the first alarm: its editor opens
 python3 ci/click.py key escape; sleep 2        # Escape closes the editor, and the list comes back
 screencapture -x "$OUT/back-after-escape.png"
-python3 ci/click.py move 760 160; sleep 0.3    # a person moves onto the alarm before clicking it
-python3 ci/click.py click 760 121; sleep 2     # the first alarm again
+python3 ci/click.py move -264 160; sleep 0.3    # a person moves onto the alarm before clicking it
+python3 ci/click.py click -264 121; sleep 2     # the first alarm again
 screencapture -x "$OUT/back-editor-again.png"
 python3 ci/click.py key return; sleep 2        # Save, and the list comes back
 screencapture -x "$OUT/back-after-save.png"
@@ -404,7 +404,7 @@ pkill -x Ding 2>/dev/null; sleep 1
 open -n "$APP" --args -DingShow editor-duplicate -DingDark YES
 sleep 6
 screencapture -x "$OUT/blue-editor-duplicate.png"
-python3 ci/click.py click 560 55        # the window's title, to be sure it has the keyboard
+python3 ci/click.py click -464 55       # the window's title, to be sure it has the keyboard
 python3 ci/click.py key return
 sleep 1.5
 pgrep -x Ding >/dev/null || echo "Ding stopped running in the duplicate test"
@@ -442,7 +442,7 @@ osascript -e 'set volume output volume 30'   # the Mac's own volume, which Ding 
 VOLUME_BEFORE=$(osascript -e 'output volume of (get volume settings)' 2>&1)
 open -n "$APP" --args -DingShow editor -DingDark YES -DingRingLog /tmp/ding-preview.log
 sleep 4
-POPUP_X=973; POPUP_Y=358            # the Sound box in the editor for the first sample alarm
+POPUP_X=-51; POPUP_Y=358            # the Sound box in the editor for the first sample alarm
 echo "-- the same sound again (Glass, already picked)"
 python3 ci/click.py click $POPUP_X $POPUP_Y; sleep 0.8
 screencapture -x "$OUT/preview-popup-open.png"
@@ -454,10 +454,10 @@ for GAP in 2.5 0.4 1.2 0.6 0.3 2.0; do
     python3 ci/click.py key return; sleep $GAP
 done
 echo "-- the volume slider: drags, and a click on the bar"
-python3 ci/click.py drag 910 441 800 441; sleep 2
-python3 ci/click.py drag 800 441 880 441; sleep 2
-python3 ci/click.py click 850 441; sleep 2
-python3 ci/click.py drag 850 441 760 441; sleep 2
+python3 ci/click.py drag -114 441 -224 441; sleep 2
+python3 ci/click.py drag -224 441 -144 441; sleep 2
+python3 ci/click.py click -174 441; sleep 2
+python3 ci/click.py drag -174 441 -264 441; sleep 2
 screencapture -x "$OUT/preview-after.png"
 pkill -x Ding; sleep 1
 echo "-- what Ding did:"

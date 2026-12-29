@@ -7,6 +7,8 @@
     python3 click.py key return    press Return (also: down, up, escape, delete, tab)
     python3 click.py drag X1 Y1 X2 Y2   press at one point, drag to the other, let go
     python3 click.py timed 0:move:X:Y 0.1:down:X:Y 0.15:up:X:Y   steps at exact times, in seconds from the start
+
+A negative X counts from the right edge of the screen, where Ding's list and editor are.
 """
 import ctypes
 import sys
@@ -27,14 +29,21 @@ cg.CGEventKeyboardSetUnicodeString.argtypes = [ctypes.c_void_p, ctypes.c_ulong, 
 cg.CGEventSetIntegerValueField.argtypes = [ctypes.c_void_p, ctypes.c_uint32, ctypes.c_int64]
 cg.CGEventPost.argtypes = [ctypes.c_uint32, ctypes.c_void_p]
 
+
+def at(x, y):
+    x = float(x)
+    return CGPoint(x if x >= 0 else x + cg.CGDisplayPixelsWide(cg.CGMainDisplayID()), float(y))
+
+
+
 if sys.argv[1] == "click":
-    point = CGPoint(float(sys.argv[2]), float(sys.argv[3]))
+    point = at(sys.argv[2], sys.argv[3])
     for kind in (5, 1, 2):  # mouse moved, left button down, left button up
         cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, kind, point, 0))
         time.sleep(0.1)
     print("clicked at", point.x, point.y)
 elif sys.argv[1] == "move":
-    point = CGPoint(float(sys.argv[2]), float(sys.argv[3]))
+    point = at(sys.argv[2], sys.argv[3])
     cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, 5, point, 0))   # mouse moved
     print("moved to", point.x, point.y)
 elif sys.argv[1] == "type":
@@ -47,7 +56,7 @@ elif sys.argv[1] == "type":
             time.sleep(0.04)
     print("typed", repr(sys.argv[2]))
 elif sys.argv[1] == "tripleclick":
-    point = CGPoint(float(sys.argv[2]), float(sys.argv[3]))
+    point = at(sys.argv[2], sys.argv[3])
     cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, 5, point, 0))
     time.sleep(0.1)
     for count in (1, 2, 3):
@@ -64,8 +73,8 @@ elif sys.argv[1] == "key":
         time.sleep(0.04)
     print("pressed", sys.argv[2])
 elif sys.argv[1] == "drag":
-    x1, y1, x2, y2 = (float(v) for v in sys.argv[2:6])
-    start, end = CGPoint(x1, y1), CGPoint(x2, y2)
+    start, end = at(*sys.argv[2:4]), at(*sys.argv[4:6])
+    x1, y1, x2, y2 = start.x, start.y, end.x, end.y
     cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, 5, start, 0))   # move there
     time.sleep(0.1)
     cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, 1, start, 0))   # press
@@ -81,13 +90,13 @@ elif sys.argv[1] == "drag":
 elif sys.argv[1] == "timed":
     start = None
     for step in sys.argv[2:]:
-        at, what, x, y = step.split(":")
+        when, what, x, y = step.split(":")
         if start is not None:
-            time.sleep(max(0, start + float(at) - time.time()))
+            time.sleep(max(0, start + float(when) - time.time()))
         kind = {"move": 5, "down": 1, "up": 2, "drag": 6}[what]
         posted = time.time()
-        cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, kind, CGPoint(float(x), float(y)), 0))
+        cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, kind, at(x, y), 0))
         if start is None:
-            start = time.time() - float(at)   # the very first event can take a while to get going
+            start = time.time() - float(when)   # the very first event can take a while to get going
         print(f"{posted:.3f} {what} {x} {y}")
     time.sleep(0.2)   # don't quit while macOS may still be busy with the last one

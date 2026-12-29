@@ -14,8 +14,9 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-latest
-    timeout-minutes: 40
+    # The same Xcode as on macos-latest, and usually free at once. The next job tries the app on Apple silicon.
+    runs-on: macos-26-intel
+    timeout-minutes: 75
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -51,7 +52,8 @@ jobs:
           git commit -q -m "Build of ${GITHUB_SHA}"
           git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" build
 
-  # The same Ding.app, tried on macOS 27: the open list and its switches. The results go to the build-27 branch.
+  # The same Ding.app, tried on macOS 27 and Apple silicon: the open list and its switches.
+  # The results go to the build-27 branch.
   macos27:
     needs: build
     runs-on: xcode-27
