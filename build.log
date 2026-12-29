@@ -1,0 +1,14 @@
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+version: old
+round 1: click: 0 of 30 went wrong; macOS kept the end of 0 to itself
+round 1: tap: 0 of 30 went wrong; macOS kept the end of 0 to itself
+  1798568392.6 double click 49: THE LIST CLOSED | []
+round 1: double click: 1 of 100 went wrong; macOS kept the end of 0 to itself
+round 2: click: 0 of 30 went wrong; macOS kept the end of 0 to itself
+round 2: tap: 0 of 30 went wrong; macOS kept the end of 0 to itself
+round 2: double click: 0 of 100 went wrong; macOS kept the end of 0 to itself
+PROBLEMS: 1 went wrong, Ding was started 2 times
+== Crash reports
+none
