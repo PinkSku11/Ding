@@ -1,14 +1,14 @@
-name: Count clicks
+name: Count clicks on macOS 27
 
 on:
   push:
-    branches: [try-clicks]
+    branches: [try-27]
 
 permissions:
   contents: write
 
 concurrency:
-  group: try-clicks
+  group: try-27
   cancel-in-progress: true
 
 jobs:
@@ -17,11 +17,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: macos-26-intel, version: new, results: try-clicks-new1 }
-          - { os: macos-26-intel, version: new, results: try-clicks-new2 }
-          - { os: macos-26-intel, version: old, results: try-clicks-old }
+          - { os: xcode-27, version: new, results: try-27-new }
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 25
+    timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
       RESULTS: ${{ matrix.results }}
