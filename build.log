@@ -1,0 +1,16 @@
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+version: new
+  1798568205.4 click 30: the switch ended up wrong, 1 presses and 0 flips, not 1, THE LIST CLOSED | ['trace down 181.453 clicks 1 number 0', 'trace closed | event 21 at (0.0, 1080.0) time 181.508711168 | pointer (1862.0, 959.0) buttons 1 active false']
+round 1: click: 1 of 30 went wrong; macOS kept the end of 1 to itself
+round 1: tap: 0 of 30 went wrong; macOS kept the end of 0 to itself
+  1798568284.9 double click 41: THE LIST CLOSED | ['trace up 260.827 clicks 0 number 0', 'trace flip off', 'trace down 260.997 clicks 1 number 0', 'trace up 260.997 clicks 0 number 0', 'trace flip on', 'trace closed | event 21 at (0.0, 1080.0) time 261.637545424 | pointer (1862.0, 959.0) buttons 0 active false']
+round 1: double click: 1 of 100 went wrong; macOS kept the end of 0 to itself
+round 2: click: 0 of 30 went wrong; macOS kept the end of 0 to itself
+round 2: tap: 0 of 30 went wrong; macOS kept the end of 0 to itself
+  1798568446.0 double click 30: THE LIST CLOSED | ['trace up 421.894 clicks 0 number 0', 'trace flip off', 'trace down 422.001 clicks 1 number 0', 'trace up 422.066 clicks 0 number 0', 'trace flip on', 'trace closed | event 21 at (0.0, 1080.0) time 422.209404839 | pointer (1862.0, 959.0) buttons 0 active false']
+round 2: double click: 1 of 100 went wrong; macOS kept the end of 0 to itself
+PROBLEMS: 3 went wrong, Ding was started 4 times
+== Crash reports
+none
