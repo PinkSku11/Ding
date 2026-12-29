@@ -18,6 +18,10 @@ log_file = "/tmp/ding-list.log"
 problems = []
 
 
+class Closed(Exception):
+    """Something other than this test closed the open list."""
+
+
 def later(minutes):
     """That many minutes from now, as minutes after midnight."""
     now = time.localtime()
@@ -68,6 +72,14 @@ def log_lines():
     return open(log_file).read().splitlines() if os.path.exists(log_file) else []
 
 
+def still_open():
+    """The build machines close every open menu a few times after they start; then this test has to start over."""
+    last = [step for step in (line.split(" ", 1)[1].split(" | ")[0] for line in log_lines())
+            if step in ("list shown", "menu closed")][-1]
+    if last == "menu closed":
+        raise Closed
+
+
 def orders():
     """Every order the list has shown: (when, names from the top down)."""
     found = []
@@ -92,6 +104,7 @@ def click(place, at=0.0):
 
 def check_lit(what, want):
     """Which rows are lit up as under the pointer, going by the log."""
+    still_open()
     lit = []
     for line in log_lines():
         words = line.split(" ", 3)
@@ -122,6 +135,7 @@ def film(name, seconds=4):
 
 def check(what, off, before):
     """The list's order and the saved switches, after `before` orders had been shown."""
+    still_open()
     shown = orders()
     want = expected(off)
     saved_off = {a["name"] for a in json.load(open(alarms_file)) if not a["isOn"]}
@@ -145,80 +159,96 @@ def accessibility(setting, on=None):
 # The build machines ask for less motion and transparency, and then rows jump to their places. Most Macs don't.
 less_motion, less_transparency = accessibility("reduceMotion", False), accessibility("reduceTransparency", False)
 
-# Off: down to the bottom, there and then. On: back up.
-places = start()
-print("  The switches are at", places)
-shot("list-start")
-seen = len(orders())
-filming = film("list-off")
-time.sleep(1.5)
-play(*click(places[1]))
-time.sleep(1.2)
-check("Trade 30 off", ["Trade 30"], seen)
-check_lit("the row now under the pointer", ["Sleep"])
-shot("list-off")
-filming.wait()
-play((0, "move", (places[1][0] - 420, places[1][1])))   # away from the list
-time.sleep(0.5)
-check_lit("the pointer away from the list", [])
-shot("list-off-pointer-away")
-play((0, "move", places[2]))
-time.sleep(0.5)
-check_lit("the pointer on the third row", ["Wind down"])
-seen = len(orders())
-filming = film("list-on")
-time.sleep(1.5)
-play(*tap(places[3]))
-time.sleep(1.2)
-check("Trade 30 on again, with a tap", [], seen)
-shot("list-on")
-filming.wait()
+def test():
+    global places
 
-# A quick double click switches it off and on again: nothing moves.
-seen = len(orders())
-play(*click(places[1]), (0.28, "down", places[1]), (0.34, "up", places[1]))
-time.sleep(1.5)
-if len(check("Trade 30 off and on with a quick double click", [], seen)) != seen:
-    problems.append("a quick double click moved the rows")
-
-# Pressing one switch and letting go on another switches neither.
-seen = len(orders())
-play((0, "move", places[0]), (0.1, "down", places[0]), (0.2, "drag", places[1]), (0.3, "up", places[1]))
-time.sleep(1.2)
-check("pressed on one switch, let go on the next", [], seen)
-
-# A second click while the rows slide doesn't switch the alarm that's arriving there.
-seen = len(orders())
-play(*click(places[0]), (0.66, "down", places[0]), (0.72, "up", places[0]))
-time.sleep(1.5)
-check("Trade 15 off, with a second click during the slide", ["Trade 15"], seen)
-shot("list-first-off")
-
-# Another switch pressed as the list is about to move: it waits, and that press counts too.
-places = start()
-seen = len(orders())
-times = play(*click(places[0]), (0.3, "move", places[2]), (0.4, "down", places[2]), (0.9, "up", places[2]))
-time.sleep(2)
-shown = check("Trade 15 off, then Sleep off with a slow press", ["Trade 15", "Sleep"], seen)
-if len(shown) > seen and shown[seen][0] < times[-1]:
-    problems.append(f"the rows moved {times[-1] - shown[seen][0]:.2f} s before the press ended")
-shot("list-two-off")
-
-# A click on the rest of a row opens the alarm, a click on + a new one, and Escape comes back to the list.
-places = start()
-for what, place in (("a row", (places[1][0] - 230, places[1][1])), ("+", (places[0][0], places[0][1] - 38))):
-    before = len(log_lines())
-    play(*click(place))
+    # Off: down to the bottom, there and then. On: back up.
+    places = start()
+    print("  The switches are at", places)
+    shot("list-start")
+    seen = len(orders())
+    filming = film("list-off")
     time.sleep(1.5)
-    shot("list-opened-new" if what == "+" else "list-opened-alarm")
-    subprocess.run([sys.executable, os.path.join(here, "click.py"), "key", "escape"], stdout=subprocess.DEVNULL)
+    play(*click(places[1]))
+    time.sleep(1.2)
+    check("Trade 30 off", ["Trade 30"], seen)
+    check_lit("the row now under the pointer", ["Sleep"])
+    shot("list-off")
+    filming.wait()
+    play((0, "move", (places[1][0] - 420, places[1][1])))   # away from the list
+    time.sleep(0.5)
+    check_lit("the pointer away from the list", [])
+    shot("list-off-pointer-away")
+    play((0, "move", places[2]))
+    time.sleep(0.5)
+    check_lit("the pointer on the third row", ["Wind down"])
+    seen = len(orders())
+    filming = film("list-on")
     time.sleep(1.5)
-    steps = [line.split(" ", 1)[1].split(" | ")[0] for line in log_lines()[before:]]
-    steps = [step for step in steps if step in ("list shown", "editor done, back to the list")]
-    good = steps == ["editor done, back to the list", "list shown"]
-    print(f"  {'OK' if good else 'FAIL'}: a click on {what} opens the editor, Escape comes back: {' / '.join(steps)}")
-    if not good:
-        problems.append(f"clicking {what} and pressing Escape: {steps}")
+    play(*tap(places[3]))
+    time.sleep(1.2)
+    check("Trade 30 on again, with a tap", [], seen)
+    shot("list-on")
+    filming.wait()
+
+    # A quick double click switches it off and on again: nothing moves.
+    seen = len(orders())
+    play(*click(places[1]), (0.28, "down", places[1]), (0.34, "up", places[1]))
+    time.sleep(1.5)
+    if len(check("Trade 30 off and on with a quick double click", [], seen)) != seen:
+        problems.append("a quick double click moved the rows")
+
+    # Pressing one switch and letting go on another switches neither.
+    seen = len(orders())
+    play((0, "move", places[0]), (0.1, "down", places[0]), (0.2, "drag", places[1]), (0.3, "up", places[1]))
+    time.sleep(1.2)
+    check("pressed on one switch, let go on the next", [], seen)
+
+    # A second click while the rows slide doesn't switch the alarm that's arriving there.
+    seen = len(orders())
+    play(*click(places[0]), (0.66, "down", places[0]), (0.72, "up", places[0]))
+    time.sleep(1.5)
+    check("Trade 15 off, with a second click during the slide", ["Trade 15"], seen)
+    shot("list-first-off")
+
+    # Another switch pressed as the list is about to move: it waits, and that press counts too.
+    places = start()
+    seen = len(orders())
+    times = play(*click(places[0]), (0.3, "move", places[2]), (0.4, "down", places[2]), (0.9, "up", places[2]))
+    time.sleep(2)
+    shown = check("Trade 15 off, then Sleep off with a slow press", ["Trade 15", "Sleep"], seen)
+    if len(shown) > seen and shown[seen][0] < times[-1]:
+        problems.append(f"the rows moved {times[-1] - shown[seen][0]:.2f} s before the press ended")
+    shot("list-two-off")
+
+    # A click on the rest of a row opens the alarm, a click on + a new one, and Escape comes back to the list.
+    places = start()
+    for what, place in (("a row", (places[1][0] - 230, places[1][1])), ("+", (places[0][0], places[0][1] - 38))):
+        still_open()
+        before = len(log_lines())
+        play(*click(place))
+        time.sleep(1.5)
+        shot("list-opened-new" if what == "+" else "list-opened-alarm")
+        subprocess.run([sys.executable, os.path.join(here, "click.py"), "key", "escape"], stdout=subprocess.DEVNULL)
+        time.sleep(1.5)
+        steps = [line.split(" ", 1)[1].split(" | ")[0] for line in log_lines()[before:]]
+        steps = [step for step in steps if step in ("list shown", "editor done, back to the list")]
+        good = steps == ["editor done, back to the list", "list shown"]
+        print(f"  {'OK' if good else 'FAIL'}: a click on {what} opens the editor, Escape comes back: {' / '.join(steps)}")
+        if not good:
+            problems.append(f"clicking {what} and pressing Escape: {steps}")
+
+
+for attempt in range(3):
+    problems.clear()
+    try:
+        test()
+        break
+    except Closed:
+        print("  Something on this machine closed the list; starting over")
+        time.sleep(5)   # for a film that's still being recorded
+else:
+    problems.append("the list closed by itself three times")
 
 subprocess.run(["pkill", "-x", "Ding"])
 time.sleep(1)

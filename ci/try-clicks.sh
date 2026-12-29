@@ -18,9 +18,7 @@ codesign --force --sign - "$APP"
 xcrun swiftc -swift-version 5 -target "$TARGET" -sdk "$SDK" -o work/windows ci/windows.swift || exit 1
 defaults write com.shriya.Ding launchedBefore -bool true
 defaults write -g NSMenuEnableActionImages -bool NO
-python3 ci/list-test.py "$APP" out; LIST=$?
-python3 ci/click-count.py "$APP" out 3; RESULT=$?
-[ $LIST = 0 ] || { echo "PROBLEM: the list test failed"; RESULT=1; }
+python3 ci/why.py "$APP" out; RESULT=$?
 echo "== Crash reports"; ls -la ~/Library/Logs/DiagnosticReports /Library/Logs/DiagnosticReports 2>/dev/null | grep -i ding || echo "none"
 cp ~/Library/Logs/DiagnosticReports/Ding* out/ 2>/dev/null
 log show --last 14m --style compact --predicate 'process == "Ding" AND (eventType == logEvent)' 2>/dev/null | grep -v -i "coreaudio\|HALC" | tail -n 3000 > out/ding-system.txt

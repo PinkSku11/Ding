@@ -59,12 +59,16 @@ final class MenuClick {
 
     /// The button went down on `view`. `onEnd` gets the point where it comes up, in the view's coordinates.
     func begin(in view: NSView, onEnd: @escaping (NSPoint) -> Void) {
+        RingLog.write("trace begin")
         watch?.invalidate()
         self.onEnd = onEnd
         var cameUpAt = NSPoint.zero
         var checks = 0
         let timer = Timer(timeInterval: 0.03, repeats: true) { [weak self, weak view] timer in
-            guard let self, let view, let window = view.window, window.isVisible else { return timer.invalidate() }
+            guard let self, let view, let window = view.window, window.isVisible else {
+                RingLog.write("trace watch-stops"); return timer.invalidate()
+            }
+            RingLog.write("trace look buttons \(NSEvent.pressedMouseButtons) session \(CGEventSource.buttonState(.combinedSessionState, button: .left)) hid \(CGEventSource.buttonState(.hidSystemState, button: .left)) mode \(RunLoop.current.currentMode?.rawValue ?? "none")")
             guard NSEvent.pressedMouseButtons & 1 == 0 else { return }
             if checks == 0 { cameUpAt = view.convert(window.mouseLocationOutsideOfEventStream, from: nil) }
             checks += 1
@@ -77,6 +81,7 @@ final class MenuClick {
     func end(at point: NSPoint) {
         watch?.invalidate()
         guard let onEnd else { return }
+        RingLog.write("trace end")
         self.onEnd = nil
         onEnd(point)
     }
@@ -237,13 +242,16 @@ final class PlusButton: NSView {
     override func mouseExited(with event: NSEvent) { hovering = false }
 
     override func mouseDown(with event: NSEvent) {
+        RingLog.write(String(format: "trace plus-down %.3f", event.timestamp))
         click.begin(in: self) { [weak self] point in
             guard let self, self.bounds.insetBy(dx: -4, dy: -4).contains(point) else { return }
+            RingLog.write("trace opens")
             self.action()
         }
     }
 
     override func mouseUp(with event: NSEvent) {
+        RingLog.write(String(format: "trace plus-up %.3f", event.timestamp))
         click.end(at: convert(event.locationInWindow, from: nil))
     }
 
@@ -357,7 +365,7 @@ final class AlarmListView: NSView {
     }
 
     override func mouseDown(with event: NSEvent) {
-        RingLog.write(String(format: "trace down %.3f clicks %d number %d", event.timestamp, event.clickCount, event.eventNumber))
+        RingLog.write(String(format: "trace down %.3f", event.timestamp))
         let point = convert(event.locationInWindow, from: nil)
         click.end(at: point)   // in case the end of the click before this one is still to come
         // While the rows move, a click is meant for the alarm that was there a moment ago: it doesn't count,
@@ -377,7 +385,7 @@ final class AlarmListView: NSView {
     }
 
     override func mouseUp(with event: NSEvent) {
-        RingLog.write(String(format: "trace up %.3f clicks %d number %d", event.timestamp, event.clickCount, event.eventNumber))
+        RingLog.write(String(format: "trace up %.3f", event.timestamp))
         click.end(at: convert(event.locationInWindow, from: nil))
     }
 
@@ -548,6 +556,7 @@ final class AlarmRowView: NSView {
         if toggle.pressed {
             toggle.letGo(flip: isOnSwitch(point))
         } else if bounds.contains(point) && !isOnSwitch(point) {
+            RingLog.write("trace opens")
             onOpen()
         }
     }

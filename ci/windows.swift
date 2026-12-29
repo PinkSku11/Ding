@@ -16,6 +16,24 @@ func windows() -> [String] {
 switch CommandLine.arguments.dropFirst().first {
 case "once":
     print(windows().contains { $0.hasPrefix("Ding layer 101 ") } ? "open" : "closed")
+case "buttons":   // the left button, as macOS itself sees it; and the clicks that pass through, if this may listen
+    func say(_ text: String) { print(String(format: "%.4f", Date().timeIntervalSince1970), text) }
+    let mask = CGEventMask(1 << CGEventType.leftMouseDown.rawValue | 1 << CGEventType.leftMouseUp.rawValue)
+    if let tap = CGEvent.tapCreate(tap: .cgSessionEventTap, place: .headInsertEventTap, options: .listenOnly, eventsOfInterest: mask,
+                                   callback: { _, type, event, _ in
+        print(String(format: "%.4f", Date().timeIntervalSince1970), "passes", type == .leftMouseDown ? "down" : type == .leftMouseUp ? "up" : "other \(type.rawValue)",
+              "from", event.getIntegerValueField(.eventSourceUnixProcessID))
+        return Unmanaged.passUnretained(event)
+    }, userInfo: nil) {
+        CFRunLoopAddSource(CFRunLoopGetMain(), CFMachPortCreateRunLoopSource(nil, tap, 0), .commonModes)
+        say("listening")
+    } else { say("may not listen") }
+    var was = false
+    Timer.scheduledTimer(withTimeInterval: 0.002, repeats: true) { _ in
+        let pressed = CGEventSource.buttonState(.combinedSessionState, button: .left)
+        if pressed != was { say("button \(pressed ? "pressed" : "free")"); was = pressed }
+    }
+    RunLoop.main.run()
 case "width":
     print(Int(NSScreen.screens[0].frame.width))
 default:
