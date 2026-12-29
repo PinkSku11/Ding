@@ -1,0 +1,36 @@
+#!/bin/bash
+# Temporary: only the list test, for quick runs on the try-list branch.
+set -uo pipefail
+cd "$(dirname "$0")/.." || exit 1
+mkdir -p out work
+APP=work/Ding.app
+case "$1" in
+build)
+    sw_vers; xcodebuild -version | head -n 2
+    mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
+    xcrun swiftc -O -swift-version 5 -target arm64-apple-macos14.0 -sdk "$(xcrun --sdk macosx --show-sdk-path)" \
+        -module-name Ding -o "$APP/Contents/MacOS/Ding" Sources/*.swift || { echo failure > out/status.txt; exit 1; }
+    cp Info.plist "$APP/Contents/Info.plist"; printf 'APPL????' > "$APP/Contents/PkgInfo"
+    cp AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
+    codesign --force --sign - "$APP"
+    ditto -c -k --keepParent "$APP" out/Ding-try.zip ;;
+fetch)
+    sw_vers
+    git fetch -q --depth 1 origin try-list-26 && git show FETCH_HEAD:Ding-try.zip > work/app.zip && ditto -x -k work/app.zip work ;;
+test)
+    system_profiler SPDisplaysDataType 2>/dev/null | grep -i resolution
+    defaults write com.shriya.Ding launchedBefore -bool true
+    defaults write -g NSMenuEnableActionImages -bool NO
+    if python3 ci/list-test.py "$APP" out; then echo success > out/status.txt; else echo failure > out/status.txt; fi
+    screencapture -x out/desktop-after.png
+    cp /tmp/ding-list.log out/ 2>/dev/null
+    grep -q success out/status.txt ;;
+publish)
+    cp build.log out/ 2>/dev/null
+    [ -f out/status.txt ] || echo failure > out/status.txt
+    echo "$GITHUB_SHA" >> out/status.txt
+    cd out && git init -q && git checkout -q -b "$RESULTS"
+    git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+    git add -A && git commit -q -m "Results of ${GITHUB_SHA}"
+    git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$RESULTS" ;;
+esac

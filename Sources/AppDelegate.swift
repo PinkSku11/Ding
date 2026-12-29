@@ -7,6 +7,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     private var lastAddAction: (() -> Void)?   // the + in the most recent alarm list (used by the build machine's test)
     private var reopenListOpen = false   // a list away from the bell is on screen
     private var listComingBack: DispatchWorkItem?   // the list due back after the editor, until it shows
+    private weak var nextHeader: NextHeaderView?   // in the open list: the "Next: …" line,
+    private weak var alarmList: AlarmListView?     // and the alarms
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         // Only one Ding at a time, or every alarm would ring twice. The copy you just opened wins.
@@ -32,7 +34,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         Notifier.shared.onSnooze = { id, minutes in Engine.shared.snoozeNow(id, minutes: minutes) }
         Ringer.shared.onChange = { [weak self] in self?.refreshIcon() }
         AlarmStore.shared.onChange = { Engine.shared.recompute() }
-        Engine.shared.onStateChange = { [weak self] in self?.refreshIcon() }
+        Engine.shared.onStateChange = { [weak self] in
+            self?.refreshIcon()
+            self?.refreshList()
+        }
         Engine.shared.start()
         refreshIcon()
 
@@ -55,7 +60,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if let show = UserDefaults.standard.string(forKey: "DingShow") {
             DispatchQueue.main.asyncAfter(deadline: .now() + 1) { [weak self] in
                 switch show {
-                case "menu": self?.openAlarmMenu()
+                case "menu":
+                    // Where the switches are, for clicks on them, once the list is open.
+                    let log = Timer(timeInterval: 1.5, repeats: false) { _ in self?.alarmList?.logSwitches() }
+                    RunLoop.main.add(log, forMode: .common)
+                    self?.openAlarmMenu()
                 case "options": self?.openMenu(self?.buildOptionsMenu())
                 case "editor-cycle":   // another app in front; open, close like Cancel, open again
                     let first = AlarmStore.shared.alarms.first?.id
@@ -247,17 +256,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             alarmsHeader.view = AlarmsHeaderView(onAdd: addAction)
             menu.addItem(alarmsHeader)
 
-            for alarm in alarms {
+            let list = AlarmListView(rows: alarms.map { alarm in
                 let id = alarm.id
-                let item = NSMenuItem()
-                item.view = AlarmRowView(
+                return AlarmRowView(
                     alarm: alarm,
-                    detail: Format.subtitle(alarm),
-                    onToggle: { [weak self, weak headerView] on in
-                        AlarmStore.shared.setOn(id, on)
+                    onToggle: { on in
+                        AlarmStore.shared.setOn(id, on)   // the Engine then brings the open list up to date
                         if !on { Engine.shared.cancelSnooze(id) }   // switched off: no snoozed ring either
-                        if let self { headerView?.setText(self.nextText()) }
-                        return AlarmStore.shared.alarm(id).map(Format.subtitle)
                     },
                     onOpen: { [weak self, weak menu] in
                         let anchor = menu?.items.first?.view?.window?.frame
@@ -265,13 +270,30 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                         let back = self?.listPlace(fromBell: fromBell, anchor: anchor)
                         DispatchQueue.main.async { self?.openEditor(id, anchor: anchor, backTo: back) }
                     })
-                menu.addItem(item)
-            }
+            })
+            let listItem = NSMenuItem()
+            listItem.view = list
+            menu.addItem(listItem)
+            nextHeader = headerView
+            alarmList = list
             let spacer = NSMenuItem()
             spacer.view = MenuSpacerView(height: 8)
             menu.addItem(spacer)
         }
         return menu
+    }
+
+    /// The open list follows every change at once: its Next line, each alarm's switch and details, and the order.
+    private func refreshList() {
+        guard let alarmList else { return }
+        guard NSEvent.pressedMouseButtons & 1 == 0 else {
+            // Nothing moves away under a click: wait until the button is up.
+            let later = Timer(timeInterval: 0.1, repeats: false) { [weak self] _ in self?.refreshList() }
+            RunLoop.main.add(later, forMode: .common)
+            return
+        }
+        nextHeader?.setText(nextText())
+        alarmList.show(sortedAlarms())
     }
 
     /// Times follow the Mac's own format (System Settings → General → Date & Time), so there's nothing to pick here.

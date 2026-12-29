@@ -1,0 +1,50 @@
+name: Try the list
+
+on:
+  push:
+    branches: [try-list]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: try-list
+  cancel-in-progress: true
+
+jobs:
+  macos26:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RESULTS: try-list-26
+    steps:
+      - name: Get the code
+        run: git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" src
+      - name: Build
+        run: |
+          latest="$(ls -d /Applications/Xcode_*.app 2>/dev/null | grep -v -i beta | sort -V | tail -n 1)"
+          if [ -n "$latest" ]; then sudo xcode-select -s "$latest"; fi
+          cd src && bash ci/try-list.sh build 2>&1 | tee -a build.log; exit "${PIPESTATUS[0]}"
+      - name: Test
+        run: cd src && bash ci/try-list.sh test 2>&1 | tee -a build.log; exit "${PIPESTATUS[0]}"
+      - name: Publish
+        if: always()
+        run: cd src && bash ci/try-list.sh publish
+
+  macos27:
+    needs: macos26
+    if: always()
+    runs-on: xcode-27
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RESULTS: try-list-27
+    steps:
+      - name: Get the code
+        run: git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" src
+      - name: Test the app built on macOS 26
+        run: cd src && bash ci/try-list.sh fetch 2>&1 | tee -a build.log && bash ci/try-list.sh test 2>&1 | tee -a build.log; exit "${PIPESTATUS[0]}"
+      - name: Publish
+        if: always()
+        run: cd src && bash ci/try-list.sh publish
