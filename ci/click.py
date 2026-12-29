@@ -90,3 +90,4 @@ elif sys.argv[1] == "timed":
         if start is None:
             start = time.time() - float(at)   # the very first event can take a while to get going
         print(f"{posted:.3f} {what} {x} {y}")
+    time.sleep(0.2)   # don't quit while macOS may still be busy with the last one
