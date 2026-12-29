@@ -134,6 +134,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         RingLog.write("list shown | \(nextText())")
         if fromBell { statusItem.button?.highlight(true) }
         buildAlarmMenu(fromBell: fromBell).popUp(positioning: nil, at: point, in: nil)
+        RingLog.write("menu closed")
         if fromBell { statusItem.button?.highlight(false) }
         reopenListOpen = false
     }
@@ -203,9 +204,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     }
 
     func menuDidClose(_ menu: NSMenu) {
-        let event = NSApp.currentEvent
-        RingLog.write("trace closed | event \(event.map { "\($0.type.rawValue) at \($0.locationInWindow) time \($0.timestamp)" } ?? "none")"
-            + " | pointer \(NSEvent.mouseLocation) buttons \(NSEvent.pressedMouseButtons) active \(NSApp.isActive)")
+        RingLog.write("menu closed")
         if statusItem.menu === menu {
             statusItem.menu = nil
         }

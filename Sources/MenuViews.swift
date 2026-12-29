@@ -357,7 +357,6 @@ final class AlarmListView: NSView {
     }
 
     override func mouseDown(with event: NSEvent) {
-        RingLog.write(String(format: "trace down %.3f clicks %d number %d", event.timestamp, event.clickCount, event.eventNumber))
         let point = convert(event.locationInWindow, from: nil)
         click.end(at: point)   // in case the end of the click before this one is still to come
         // While the rows move, a click is meant for the alarm that was there a moment ago: it doesn't count,
@@ -377,7 +376,6 @@ final class AlarmListView: NSView {
     }
 
     override func mouseUp(with event: NSEvent) {
-        RingLog.write(String(format: "trace up %.3f clicks %d number %d", event.timestamp, event.clickCount, event.eventNumber))
         click.end(at: convert(event.locationInWindow, from: nil))
     }
 
@@ -509,7 +507,6 @@ final class AlarmRowView: NSView {
     }
 
     private func switched(_ on: Bool) {
-        RingLog.write("trace flip \(on ? "on" : "off")")
         updateName(on: on)
         // Save once the knob has settled, so nothing on the main thread interrupts the animation, and so a quick
         // second click still finds the switch in its place. Saving brings the open list up to date.
