@@ -406,9 +406,10 @@ final class AlarmRowView: NSView {
         // Save once the knob has settled, so nothing on the main thread interrupts the animation, and so a quick
         // second click still finds the switch in its place. Saving brings the open list up to date.
         saving?.invalidate()
-        let timer = Timer(timeInterval: 0.35, repeats: false) { [weak self, onToggle] _ in
+        let save = onToggle   // saved even if the list closes first
+        let timer = Timer(timeInterval: 0.35, repeats: false) { [weak self] _ in
             self?.saving = nil
-            onToggle(on)
+            save(on)
         }
         RunLoop.main.add(timer, forMode: .common)
         saving = timer

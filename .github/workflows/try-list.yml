@@ -33,8 +33,6 @@ jobs:
         run: cd src && bash ci/try-list.sh publish
 
   macos27:
-    needs: macos26
-    if: always()
     runs-on: xcode-27
     timeout-minutes: 15
     env:
@@ -43,8 +41,10 @@ jobs:
     steps:
       - name: Get the code
         run: git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" src
-      - name: Test the app built on macOS 26
-        run: cd src && bash ci/try-list.sh fetch 2>&1 | tee -a build.log && bash ci/try-list.sh test 2>&1 | tee -a build.log; exit "${PIPESTATUS[0]}"
+      - name: Build
+        run: cd src && bash ci/try-list.sh build 2>&1 | tee -a build.log; exit "${PIPESTATUS[0]}"
+      - name: Test
+        run: cd src && bash ci/try-list.sh test 2>&1 | tee -a build.log; exit "${PIPESTATUS[0]}"
       - name: Publish
         if: always()
         run: cd src && bash ci/try-list.sh publish

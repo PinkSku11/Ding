@@ -93,17 +93,18 @@ enum Schedule {
         return calendar.date(byAdding: .day, value: 1, to: today) ?? today
     }
 
-    /// Whether the alarm needs the Mac awake right now: its time range is running,
-    /// or a once-a-day alarm is about to ring.
+    /// Whether "Keep Mac awake" applies right now: from half an hour before the alarm's first ring of the day
+    /// until its last one (an alarm that rings once has just the one).
     static func wantsMacAwake(_ alarm: Alarm, at date: Date, calendar: Calendar = .current) -> Bool {
-        guard alarm.isOn, let next = nextRing(for: alarm, after: date, calendar: calendar) else { return false }
-        let wait = next.timeIntervalSince(date)
-        switch alarm.kind {
-        case .once:
-            return wait <= 10 * 60
-        case .repeating:
-            // Inside a range the next ring is never more than one interval away.
-            return wait <= TimeInterval(alarm.intervalMinutes * 60 + 5 * 60)
+        guard alarm.isOn else { return false }
+        let today = calendar.startOfDay(for: date)
+        // Yesterday's rings can run past midnight, and tomorrow's can start soon after it.
+        return (-1...1).contains { offset in
+            guard let day = calendar.date(byAdding: .day, value: offset, to: today),
+                  occurs(alarm, on: day, calendar: calendar) else { return false }
+            let times = ringTimes(for: alarm, day: day, calendar: calendar)
+            guard let first = times.first, let last = times.last else { return false }
+            return date >= first.addingTimeInterval(-30 * 60) && date < last
         }
     }
 }

@@ -207,9 +207,35 @@ do {
     check(Schedule.wantsMacAwake(alarm, at: at(india, 2026, 11, 23, 8, 50), calendar: india), "awake just before it starts")
     check(!Schedule.wantsMacAwake(alarm, at: at(india, 2026, 11, 23, 8), calendar: india), "not an hour before")
     check(!Schedule.wantsMacAwake(alarm, at: at(india, 2026, 11, 23, 23, 30), calendar: india), "not after it ends")
-    let daily = once(7 * 60, days: everyDay)
-    check(Schedule.wantsMacAwake(daily, at: at(india, 2026, 11, 23, 6, 55), calendar: india), "awake 5 min before a once alarm")
-    check(!Schedule.wantsMacAwake(daily, at: at(india, 2026, 11, 23, 6), calendar: india), "not an hour before a once alarm")
+
+    // From exactly 30 minutes before the first ring until the last one, whatever the gap between rings.
+    // 23 November 2026 is a Monday.
+    func awake(_ alarm: Alarm, from: (Int, Int, Int), until: (Int, Int, Int), _ name: String) {
+        let first = at(india, 2026, 11, from.0, from.1, from.2), last = at(india, 2026, 11, until.0, until.1, until.2)
+        check(!Schedule.wantsMacAwake(alarm, at: first.addingTimeInterval(-1), calendar: india), "\(name): not before \(from)")
+        check(Schedule.wantsMacAwake(alarm, at: first, calendar: india), "\(name): from \(from)")
+        check(Schedule.wantsMacAwake(alarm, at: last.addingTimeInterval(-1), calendar: india), "\(name): just before \(until)")
+        check(!Schedule.wantsMacAwake(alarm, at: last, calendar: india), "\(name): until \(until)")
+        var minute = first
+        while minute < last {
+            if !Schedule.wantsMacAwake(alarm, at: minute, calendar: india) {
+                check(false, "\(name): a gap at \(minute)")
+                break
+            }
+            minute.addTimeInterval(60)
+        }
+    }
+    awake(repeating(5 * 60 + 27, 21 * 60 + 27, every: 15, days: weekdays), from: (24, 4, 57), until: (24, 21, 27), "every 15 min")
+    awake(repeating(5 * 60 + 27, 21 * 60 + 27, every: 30, days: weekdays), from: (24, 4, 57), until: (24, 21, 27), "every 30 min")
+    awake(repeating(9 * 60, 18 * 60, every: 2, unit: .hours, days: everyDay), from: (23, 8, 30), until: (23, 17, 0), "every 2 hours")
+    awake(repeating(22 * 60, 2 * 60, every: 30, days: [2]), from: (23, 21, 30), until: (24, 2, 0), "past midnight")
+    awake(once(22 * 60, days: everyDay), from: (23, 21, 30), until: (23, 22, 0), "once at 22:00")
+    awake(once(10, days: everyDay), from: (23, 23, 40), until: (24, 0, 10), "once at 00:10")
+    let trade = repeating(5 * 60 + 27, 21 * 60 + 27, every: 15, days: weekdays)
+    check(!Schedule.wantsMacAwake(trade, at: at(india, 2026, 11, 28, 12), calendar: india), "weekdays: not on Saturday")
+    var off = trade
+    off.isOn = false
+    check(!Schedule.wantsMacAwake(off, at: at(india, 2026, 11, 23, 12), calendar: india), "an alarm that's off doesn't")
 }
 
 // MARK: Words in the menu and notifications (this process runs in India time, English)

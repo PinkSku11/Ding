@@ -8,7 +8,7 @@ A small alarm for the Mac menu bar. Each alarm rings either repeatedly (every fe
 2. Drag Ding into your Applications folder, then open it.
 3. The first time, macOS says it can't check Ding for malware, because Ding isn't from the App Store. Click Done, go to System Settings → Privacy & Security, scroll down and click Open Anyway.
 
-Ding is the bell in the menu bar. Click it for your alarms, and click an alarm to change it or duplicate it; when you save, cancel or delete, the list comes back. A new alarm starts with Glass, played once at half volume. Right-click the bell to have Ding open at login, or to quit.
+Ding is the bell in the menu bar. Click it for your alarms, and click an alarm to change it or duplicate it; when you save, cancel or delete, the list comes back. The next alarm to ring is at the top; switch one off and it goes to the bottom, switch it on and it goes back up. A new alarm starts with Glass, played once at half volume. Right-click the bell to have Ding open at login, or to quit.
 
 Times show the way your Mac shows them, 24-hour or AM/PM, as set in System Settings → General → Date & Time.
 
@@ -32,7 +32,7 @@ If the bell still doesn't appear after that, restart the Mac.
 
 - Ding rings only while it's open, so turn on Open at login if you want it there after a restart.
 - On a MacBook with a notch, menu bar icons that don't fit hide behind the notch. If you can't see the bell, go to System Settings → Menu Bar, check that Ding is on under Allow in the Menu Bar, and turn off icons you don't need to make room.
-- Alarms can't ring while the Mac is asleep. Turn on "Keep Mac awake for this alarm" for the alarms that matter; it can't help when the lid is closed. If the Mac sleeps through an alarm that rings Once, or through a snooze, a notification says so when it wakes up.
+- Alarms can't ring while the Mac is asleep. Turn on "Keep Mac awake for this alarm" for the alarms that matter: it keeps the Mac awake from 30 minutes before the alarm's first ring of the day until its last. It can't wake a Mac that's already asleep, and it can't help when the lid is closed. If the Mac sleeps through an alarm that rings Once, or through a snooze, a notification says so when it wakes up.
 - Ding stays quiet, and shows only the notification, while an app is using the microphone (a call; Siri listening for "Hey Siri" doesn't count), when the alarm's sound is None or its volume is 0, and when the Mac is muted, unless "Ring even when muted" is on. When an app using the microphone or a muted Mac keeps an alarm quiet, its notification says so.
 - When you pick a sound or let go of the volume slider, Ding plays it for you. If it stays quiet because an app is using the microphone, the Mac is muted or an alarm is ringing, a note next to the sound says so.
 - With AirPods, headphones or a headset, alarms play at 30% volume at most.
