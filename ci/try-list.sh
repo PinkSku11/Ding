@@ -25,9 +25,9 @@ test)
     defaults write com.shriya.Ding launchedBefore -bool true
     defaults write -g NSMenuEnableActionImages -bool NO
     git fetch -q --depth 1 origin build && git show FETCH_HEAD:Ding.zip > work/before.zip && mkdir -p work/before && ditto -x -k work/before.zip work/before
-    python3 ci/stress-test.py now "$APP" before work/before/Ding.app now "$APP" before work/before/Ding.app
-    cp /tmp/stress-now.log out/; echo success > out/status.txt
-    python3 ci/click.py key escape >/dev/null; exit 0
+    python3 ci/list-test.py "$APP" out && echo success > out/status.txt || echo failure > out/status.txt
+    for ROUND in 1 2 3; do python3 ci/stress-test.py now "$APP"; cp /tmp/stress-now.log out/stress-$ROUND.log; done
+    python3 ci/click.py key escape >/dev/null; grep -q success out/status.txt; exit
     mkdir -p out/light && sed 's/"-DingDark", "YES", //' ci/list-test.py > ci/list-test-light.py
     echo "-- in light mode"; python3 ci/list-test-light.py "$APP" out/light || echo failure > out/status.txt
     if git fetch -q --depth 1 origin build && git show FETCH_HEAD:Ding.zip > work/before.zip; then
