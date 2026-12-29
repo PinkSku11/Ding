@@ -53,6 +53,7 @@ def start():
     os.makedirs(support, exist_ok=True)
     json.dump(full, open(alarms_file, "w"))
     if os.path.exists(log_file):
+        print(open(log_file).read())
         os.remove(log_file)
     subprocess.run(["open", "-n", app, "--args", "-DingShow", "menu", "-DingDark", "YES", "-DingRingLog", log_file])
     for _ in range(40):
@@ -83,6 +84,7 @@ def play(*steps):
     words = [f"{at}:{what}:{place[0]}:{place[1]}" for at, what, place in steps]
     done = subprocess.run([sys.executable, os.path.join(here, "click.py"), "timed", *words],
                           capture_output=True, text=True).stdout
+    print("    played:", " ".join(done.split("\n")))
     return [float(line.split()[0]) for line in done.splitlines()]
 
 

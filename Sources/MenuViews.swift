@@ -255,6 +255,7 @@ final class AlarmListView: NSView {
         guard order.count == rows.count, order != rows else { return }
         rows = order
         logOrder()
+        RingLog.write(String(format: "trace move | at %.3f", ProcessInfo.processInfo.systemUptime))
 
         let sliding = !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion
         if sliding { slidingUntil = CACurrentMediaTime() + AlarmListView.slideTime }
@@ -290,8 +291,8 @@ final class AlarmListView: NSView {
         return view != nil && CACurrentMediaTime() < slidingUntil ? self : view
     }
 
-    override func mouseDown(with event: NSEvent) {}
-    override func mouseUp(with event: NSEvent) {}
+    override func mouseDown(with event: NSEvent) { trace("list down", event) }
+    override func mouseUp(with event: NSEvent) { trace("list up", event) }
 
     private func logOrder() {
         RingLog.write("list order | " + rows.map(\.name).joined(separator: ", "))
@@ -439,6 +440,7 @@ final class AlarmRowView: NSView {
     override func mouseExited(with event: NSEvent) { hovering = false }
 
     override func mouseUp(with event: NSEvent) {
+        trace("row up \(name)", event)
         let point = convert(event.locationInWindow, from: nil)
         if toggle.frame.insetBy(dx: -4, dy: -4).contains(point) { return }
         onOpen()
@@ -618,11 +620,13 @@ final class MenuSwitch: NSView {
     }
 
     override func mouseDown(with event: NSEvent) {
+        trace("switch down \((superview as? AlarmRowView)?.name ?? "?")", event)
         pressed = true
         apply(animated: true)
     }
 
     override func mouseUp(with event: NSEvent) {
+        trace("switch up \((superview as? AlarmRowView)?.name ?? "?")", event)
         pressed = false
         let point = convert(event.locationInWindow, from: nil)
         let toggled = bounds.insetBy(dx: -6, dy: -6).contains(point)
@@ -705,4 +709,10 @@ final class AccentButton: NSView {
         action()
         return true
     }
+}
+
+/// Temporary: when an event was made and when it got here.
+func trace(_ what: String, _ event: NSEvent) {
+    RingLog.write(String(format: "trace %@ | made %.3f, handled %.3f, current event %.3f", what, event.timestamp,
+                         ProcessInfo.processInfo.systemUptime, NSApp.currentEvent?.timestamp ?? -1))
 }
