@@ -46,6 +46,42 @@ enum MenuMetrics {
     static let labelX: CGFloat = textInset - 2   // a text label draws its text 2 pt in from its frame
 }
 
+// MARK: - Clicks on the menu's own controls
+
+/// Follows a click from the press until the mouse button comes up.
+///
+/// A menu hands the end of a click to whatever is under the pointer by then, and on macOS 27 it now and then keeps it
+/// to itself. So besides `end(at:)`, for the control's mouseUp, this looks at the button too: once it has been up for
+/// a moment without word of it, the click ends where the pointer was then.
+final class MenuClick {
+    private var onEnd: ((NSPoint) -> Void)?
+    private var watch: Timer?
+
+    /// The button went down on `view`. `onEnd` gets the point where it comes up, in the view's coordinates.
+    func begin(in view: NSView, onEnd: @escaping (NSPoint) -> Void) {
+        watch?.invalidate()
+        self.onEnd = onEnd
+        var cameUpAt = NSPoint.zero
+        var checks = 0
+        let timer = Timer(timeInterval: 0.03, repeats: true) { [weak self, weak view] timer in
+            guard let self, let view, let window = view.window, window.isVisible else { return timer.invalidate() }
+            guard NSEvent.pressedMouseButtons & 1 == 0 else { return }
+            if checks == 0 { cameUpAt = view.convert(window.mouseLocationOutsideOfEventStream, from: nil) }
+            checks += 1
+            if checks == 3 { self.end(at: cameUpAt) }
+        }
+        RunLoop.main.add(timer, forMode: .common)
+        watch = timer
+    }
+
+    func end(at point: NSPoint) {
+        watch?.invalidate()
+        guard let onEnd else { return }
+        self.onEnd = nil
+        onEnd(point)
+    }
+}
+
 // MARK: - "Next: …" line with a divider under it
 
 final class NextHeaderView: NSView {
@@ -145,6 +181,7 @@ final class AlarmsHeaderView: NSView {
 
 final class PlusButton: NSView {
     private let action: () -> Void
+    private let click = MenuClick()
     private var trackingArea: NSTrackingArea?
     private var hovering = false {
         didSet { updateColor() }
@@ -198,13 +235,16 @@ final class PlusButton: NSView {
 
     override func mouseEntered(with event: NSEvent) { hovering = true }
     override func mouseExited(with event: NSEvent) { hovering = false }
-    override func mouseDown(with event: NSEvent) {}
+
+    override func mouseDown(with event: NSEvent) {
+        click.begin(in: self) { [weak self] point in
+            guard let self, self.bounds.insetBy(dx: -4, dy: -4).contains(point) else { return }
+            self.action()
+        }
+    }
 
     override func mouseUp(with event: NSEvent) {
-        let point = convert(event.locationInWindow, from: nil)
-        if bounds.insetBy(dx: -4, dy: -4).contains(point) {
-            action()
-        }
+        click.end(at: convert(event.locationInWindow, from: nil))
     }
 
     override func accessibilityPerformPress() -> Bool {
@@ -218,11 +258,11 @@ final class PlusButton: NSView {
 /// All the alarms in one view, so they can slide to new places while the list is open: an alarm that's switched
 /// off goes to the bottom, and one that's switched on goes back up among the others.
 ///
-/// Because rows move, the list takes the mouse for all of them. A menu hands a click's end to whatever is under the
-/// pointer by then, which could be another alarm; here a click belongs to the row it started on.
+/// Because rows move, the list takes the mouse for all of them: a click belongs to the row it started on.
 final class AlarmListView: NSView {
     private static let slideTime: TimeInterval = 0.3
     private var rows: [AlarmRowView]        // from the top down
+    private let click = MenuClick()
     private var pressed: AlarmRowView?      // the mouse button went down on this one
     private var waiting: [Alarm]?           // to show once the button is up
     private var settled: TimeInterval = 0   // when the rows are in their new places, on the clock events use
@@ -314,32 +354,29 @@ final class AlarmListView: NSView {
         guard let window else { return }
         let pointer = convert(window.mouseLocationOutsideOfEventStream, from: nil)
         for row in rows { row.hovering = row.frame.contains(pointer) }
-        if pressed != nil, NSEvent.pressedMouseButtons & 1 == 0 {
-            letGo(at: nil)   // the button came up somewhere outside the list
-        }
     }
 
     override func mouseDown(with event: NSEvent) {
+        let point = convert(event.locationInWindow, from: nil)
+        click.end(at: point)   // in case the end of the click before this one is still to come
         // While the rows move, a click is meant for the alarm that was there a moment ago: it doesn't count,
         // so a quick second click can't switch another alarm.
-        guard event.timestamp >= settled else { return }
-        let point = convert(event.locationInWindow, from: nil)
-        pressed = rows.first { $0.frame.contains(point) }
-        if let pressed { pressed.press(at: convert(point, to: pressed)) }
+        guard event.timestamp >= settled, let row = rows.first(where: { $0.frame.contains(point) }) else { return }
+        pressed = row
+        row.press(at: convert(point, to: row))
+        click.begin(in: self) { [weak self] point in
+            guard let self else { return }
+            self.pressed = nil
+            row.letGo(at: self.convert(point, to: row))
+            if let alarms = self.waiting {
+                self.waiting = nil
+                self.show(alarms)
+            }
+        }
     }
 
     override func mouseUp(with event: NSEvent) {
-        letGo(at: convert(event.locationInWindow, from: nil))
-    }
-
-    private func letGo(at point: NSPoint?) {
-        let row = pressed
-        pressed = nil
-        row?.letGo(at: point.map { convert($0, to: row) })
-        if let alarms = waiting {
-            waiting = nil
-            show(alarms)
-        }
+        click.end(at: convert(event.locationInWindow, from: nil))
     }
 
     private func logOrder() {
@@ -502,13 +539,12 @@ final class AlarmRowView: NSView {
         if isOnSwitch(point) { toggle.press() }
     }
 
-    /// The button came up at `point`, or somewhere outside the list (nil). A click on the switch flips it, and a
-    /// click anywhere else on the row opens the alarm.
-    func letGo(at point: NSPoint?) {
-        let onSwitch = point.map { isOnSwitch($0) } ?? false
+    /// The button came up at `point`. A click on the switch flips it, and a click anywhere else on the row opens
+    /// the alarm.
+    func letGo(at point: NSPoint) {
         if toggle.pressed {
-            toggle.letGo(flip: onSwitch)
-        } else if let point, bounds.contains(point), !onSwitch {
+            toggle.letGo(flip: isOnSwitch(point))
+        } else if bounds.contains(point) && !isOnSwitch(point) {
             onOpen()
         }
     }
@@ -709,6 +745,7 @@ final class MenuSwitch: NSView {
 final class AccentButton: NSView {
     private let label = NSTextField(labelWithString: "")
     private let action: () -> Void
+    private let click = MenuClick()
     private var pressed = false {
         didSet { updateColor() }
     }
@@ -756,14 +793,15 @@ final class AccentButton: NSView {
 
     override func mouseDown(with event: NSEvent) {
         pressed = true
+        click.begin(in: self) { [weak self] point in
+            guard let self else { return }
+            self.pressed = false
+            if self.bounds.contains(point) { self.action() }
+        }
     }
 
     override func mouseUp(with event: NSEvent) {
-        pressed = false
-        let point = convert(event.locationInWindow, from: nil)
-        if bounds.contains(point) {
-            action()
-        }
+        click.end(at: convert(event.locationInWindow, from: nil))
     }
 
     override func accessibilityPerformPress() -> Bool {
