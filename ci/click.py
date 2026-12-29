@@ -6,7 +6,6 @@
     python3 click.py tripleclick X Y   triple-click, which selects all the text in a field
     python3 click.py key return    press Return (also: down, up, escape, delete, tab)
     python3 click.py drag X1 Y1 X2 Y2   press at one point, drag to the other, let go
-    python3 click.py scroll X Y LINES   turn the scroll wheel there; negative goes down
     python3 click.py timed 0:move:X:Y 0.1:down:X:Y 0.15:up:X:Y   steps at exact times, in seconds from the start
 """
 import ctypes
@@ -79,16 +78,6 @@ elif sys.argv[1] == "drag":
     time.sleep(0.1)
     cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, 2, end, 0))     # let go
     print("dragged from", x1, y1, "to", x2, y2)
-elif sys.argv[1] == "scroll":
-    cg.CGEventPost(0, cg.CGEventCreateMouseEvent(None, 5, CGPoint(float(sys.argv[2]), float(sys.argv[3])), 0))
-    time.sleep(0.2)
-    lines = int(sys.argv[4])
-    cg.CGEventCreateScrollWheelEvent.restype = ctypes.c_void_p
-    for _ in range(abs(lines)):
-        cg.CGEventPost(0, ctypes.c_void_p(cg.CGEventCreateScrollWheelEvent(
-            None, ctypes.c_uint32(1), ctypes.c_uint32(1), ctypes.c_int32(1 if lines > 0 else -1))))
-        time.sleep(0.02)
-    print("scrolled", lines)
 elif sys.argv[1] == "timed":
     start = None
     for step in sys.argv[2:]:

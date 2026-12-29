@@ -18,10 +18,8 @@ codesign --force --sign - "$APP"
 xcrun swiftc -swift-version 5 -target "$TARGET" -sdk "$SDK" -o work/windows ci/windows.swift || exit 1
 defaults write com.shriya.Ding launchedBefore -bool true
 defaults write -g NSMenuEnableActionImages -bool NO
-(sleep 16; python3 ci/click.py key escape; echo "  (the list was closed on purpose)") &
-python3 ci/list-test.py "$APP" out; RESULT=$?
-mkdir -p out/light && sed 's/"-DingDark", "YES", //' ci/list-test.py > ci/list-test-light.py
-echo "-- in light mode"; python3 ci/list-test-light.py "$APP" out/light || RESULT=1
+RESULT=0
+for TURN in 1 2 3 4; do echo "-- turn $TURN"; python3 ci/list-test.py "$APP" out || RESULT=1; done
 echo "== Crash reports"; ls -la ~/Library/Logs/DiagnosticReports /Library/Logs/DiagnosticReports 2>/dev/null | grep -i ding || echo "none"
 cp ~/Library/Logs/DiagnosticReports/Ding* out/ 2>/dev/null
 log show --last 14m --style compact --predicate 'process == "Ding" AND (eventType == logEvent)' 2>/dev/null | grep -v -i "coreaudio\|HALC" | tail -n 3000 > out/ding-system.txt

@@ -80,6 +80,20 @@ def still_open():
         raise Closed
 
 
+def list_place():
+    """Where the open list is on screen."""
+    script = ("ObjC.import('CoreGraphics');"
+              "JSON.stringify(ObjC.deepUnwrap(ObjC.castRefToObject("
+              "$.CGWindowListCopyWindowInfo($.kCGWindowListOptionOnScreenOnly, $.kCGNullWindowID)))"
+              ".filter(w => w.kCGWindowOwnerName == 'Ding' && w.kCGWindowLayer == 101).map(w => w.kCGWindowBounds))")
+    found = subprocess.run(["osascript", "-l", "JavaScript", "-e", script], capture_output=True, text=True)
+    frames = json.loads(found.stdout or "[]")
+    if not frames:
+        print("  No list on screen", found.stderr.strip())
+        return None
+    return ", ".join(f"{frames[0][key]:.0f}" for key in ("X", "Y", "Width", "Height"))
+
+
 def orders():
     """Every order the list has shown: (when, names from the top down)."""
     found = []
@@ -100,6 +114,13 @@ def play(*steps):
 
 def click(place, at=0.0):
     return (at, "move", place), (at + 0.1, "down", place), (at + 0.16, "up", place)
+
+
+def glide_and_click(start, place):
+    """The pointer goes there in small steps, like a hand moves it. An open menu doesn't notice in time when it
+    jumps from one part of the menu to another, and then ignores the click."""
+    steps = [(n * 0.02, "move", tuple(round(a + (b - a) * n / 15) for a, b in zip(start, place))) for n in range(16)]
+    play(*steps, (0.4, "down", place), (0.46, "up", place))
 
 
 def check_lit(what, want):
@@ -221,22 +242,28 @@ def test():
         problems.append(f"the rows moved {times[-1] - shown[seen][0]:.2f} s before the press ended")
     shot("list-two-off")
 
-    # A click on the rest of a row opens the alarm, a click on + a new one, and Escape comes back to the list.
+    # A click on the rest of a row opens the alarm, a click on + a new one, and Escape comes back to the list,
+    # in exactly the same place.
     places = start()
+    first_place = list_place()
+    pointer = places[2]
     for what, place in (("a row", (places[1][0] - 230, places[1][1])), ("+", (places[0][0], places[0][1] - 38))):
         still_open()
         before = len(log_lines())
-        play(*click(place))
+        glide_and_click(pointer, place)
+        pointer = place
         time.sleep(1.5)
         shot("list-opened-new" if what == "+" else "list-opened-alarm")
         subprocess.run([sys.executable, os.path.join(here, "click.py"), "key", "escape"], stdout=subprocess.DEVNULL)
         time.sleep(1.5)
         steps = [line.split(" ", 1)[1].split(" | ")[0] for line in log_lines()[before:]]
         steps = [step for step in steps if step in ("list shown", "editor done, back to the list")]
-        good = steps == ["editor done, back to the list", "list shown"]
-        print(f"  {'OK' if good else 'FAIL'}: a click on {what} opens the editor, Escape comes back: {' / '.join(steps)}")
+        place_now = list_place()
+        good = steps == ["editor done, back to the list", "list shown"] and first_place and place_now == first_place
+        print(f"  {'OK' if good else 'FAIL'}: a click on {what} opens the editor, Escape comes back: {' / '.join(steps)}"
+              f" at {place_now}")
         if not good:
-            problems.append(f"clicking {what} and pressing Escape: {steps}")
+            problems.append(f"clicking {what} and pressing Escape: {steps}; the list was at {first_place}, now {place_now}")
 
 
 for attempt in range(3):
