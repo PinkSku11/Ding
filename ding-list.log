@@ -1,0 +1,8 @@
+1798563198.058084 list shown | Next: Trade 15 at 5:12 PM
+1798563198.065084 list order | Trade 15, Trade 30, Sleep, Wind down
+1798563199.5588078 switch 966 121 Trade 15
+1798563199.558989 switch 966 175 Trade 30
+1798563199.55907 switch 966 229 Sleep
+1798563199.559314 switch 966 283 Wind down
+1798563200.7147279 list order | Trade 30, Sleep, Wind down, Trade 15
+1798563201.019757 list order | Trade 30, Wind down, Trade 15, Sleep
