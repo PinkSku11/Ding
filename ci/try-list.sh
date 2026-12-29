@@ -8,12 +8,12 @@ case "$1" in
 build)
     sw_vers; xcodebuild -version | head -n 2
     mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-    xcrun swiftc -O -swift-version 5 -target arm64-apple-macos14.0 -sdk "$(xcrun --sdk macosx --show-sdk-path)" \
+    xcrun swiftc -O -swift-version 5 -target "$(uname -m)-apple-macos14.0" -sdk "$(xcrun --sdk macosx --show-sdk-path)" \
         -module-name Ding -o "$APP/Contents/MacOS/Ding" Sources/*.swift || { echo failure > out/status.txt; exit 1; }
     cp Info.plist "$APP/Contents/Info.plist"; printf 'APPL????' > "$APP/Contents/PkgInfo"
     cp AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
     codesign --force --sign - "$APP"
-    xcrun swiftc -swift-version 5 -target arm64-apple-macos14.0 -sdk "$(xcrun --sdk macosx --show-sdk-path)" -o work/schedule-tests \
+    xcrun swiftc -swift-version 5 -target "$(uname -m)-apple-macos14.0" -sdk "$(xcrun --sdk macosx --show-sdk-path)" -o work/schedule-tests \
         Sources/Models.swift Sources/Schedule.swift Sources/Microphone.swift ci/tests/main.swift && TZ=Asia/Kolkata work/schedule-tests \
         || { echo failure > out/status.txt; exit 1; }
     ditto -c -k --keepParent "$APP" out/Ding-try.zip ;;
