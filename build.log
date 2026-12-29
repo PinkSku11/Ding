@@ -1,0 +1,16 @@
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+version: new
+  It rings at 20:05:00, so the Mac should stay awake from 19:35:00; now it's 19:33:55
+  OK: until 19:35:00 the Mac may sleep
+  OK: kept awake from 19:35:27
+  OK: switched off: free to sleep after 1.2 s
+  OK: switched on: kept awake after 1.2 s
+  OK: between its rings, kept awake (last ring 19:37:00, now 19:35:36)
+  OK: all the way to the last ring
+  OK: free to sleep again at 19:37:00
+1798572961.343245 ring 7D7D7D7D-0000-4000-8000-000000000001 due 1798572960.0 sound played played
+1798573020.1118212 ring 7D7D7D7D-0000-4000-8000-000000000001 due 1798573020.0 sound played played
+== Crash reports
+none

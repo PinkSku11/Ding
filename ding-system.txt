@@ -1,0 +1,406 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-29 19:33:50.992 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde46707930] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-29 19:33:50.993 Df Ding[2797:3655] [com.apple.xpc:connection] [0x7fde47104080] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.agent
+2026-12-29 19:33:51.000 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde470053a0] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.launchservicesd
+2026-12-29 19:33:51.001 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde47005e90] activating connection: mach=true listener=false peer=false name=com.apple.pasteboard.1
+2026-12-29 19:33:51.003 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde47104190] activating connection: mach=true listener=false peer=false name=com.apple.distributed_notifications@Uv3
+2026-12-29 19:33:51.009 Df Ding[2797:364e] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-12-29 19:33:51.010 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde47204080] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-29 19:33:51.094 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde47204080] invalidated after the last release of the connection object
+2026-12-29 19:33:51.095 Df Ding[2797:364e] [com.apple.SkyLight:default] server port 0x00003c0f, session port 0x00003c0f
+2026-12-29 19:33:51.114 Df Ding[2797:364e] [com.apple.SkyLight:default] New connection 0x33b1b main
+2026-12-29 19:33:51.119 Df Ding[2797:364e] [com.apple.processmanager:front-35286506] CHECKIN: pid=2797
+2026-12-29 19:33:51.124 Df Ding[2797:364e] [com.apple.processmanager:front-35286506] CHECKEDIN: pid=2797 asn=0x0-0x3d03d foreground=0
+2026-12-29 19:33:51.124 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde467082e0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-29 19:33:51.124 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde467082e0] Connection returned listener port: 0x4203
+2026-12-29 19:33:51.126 Df Ding[2797:3655] [com.apple.xpc:connection] [0x7fde472042a0] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fde467082e0.peer[133].0x7fde472042a0
+2026-12-29 19:33:51.127 Df Ding[2797:364e] [com.apple.processmanager:front-35286506] FRONTLOGGING: version 1
+2026-12-29 19:33:51.127 Df Ding[2797:364e] [com.apple.processmanager:front-35286506] Registered, pid=2797 ASN=0x0,0x3d03d
+2026-12-29 19:33:51.128 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde46708480] activating connection: mach=true listener=false peer=false name=com.apple.analyticsd
+2026-12-29 19:33:51.132 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde467082e0] Connection returned listener port: 0x4203
+2026-12-29 19:33:51.133 Df Ding[2797:364e] [com.apple.processmanager:front-35286506] BringForward: pid=2797 asn=0x0-0x3d03d bringForward=0 foreground=0 uiElement=1 launchedByLS=1 modifiersCount=1 allDisabled=0
+2026-12-29 19:33:51.133 Df Ding[2797:364e] [com.apple.processmanager:front-35286506] BringFrontModifier: pid=2797 asn=0x0-0x3d03d Modifier 0 hideAfter=0 hideOthers=0 dontMakeFrontmost=0 mouseDown=0/0 seed=0/0
+2026-12-29 19:33:51.135 Df Ding[2797:364e] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-29 19:33:51.137 Df Ding[2797:364e] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-29 19:33:51.138 Df Ding[2797:364e] (libMobileGestalt.dylib) Failed to copy the SysCfgDict MG key with error: 0
+2026-12-29 19:33:51.141 Df Ding[2797:364e] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-29 19:33:51.142 Df Ding[2797:364e] [com.apple.AppKit:Appearance] Post-registration system appearance: (HLTB: 1)
+2026-12-29 19:33:51.145 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde471053a0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-29 19:33:51.153 Df Ding[2797:364e] [com.apple.FrontBoard:Common] FBSWorkspace: endpoint monitoring is disabled.
+2026-12-29 19:33:51.153 Df Ding[2797:364e] [com.apple.FrontBoard:Common] FBSWorkspace: default shell endpoint is disabled.
+2026-12-29 19:33:51.153 Df Ding[2797:364e] [com.apple.runningboard:connection] Initializing connection
+2026-12-29 19:33:51.153 Df Ding[2797:364e] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-29 19:33:51.154 Df Ding[2797:366d] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-29 19:33:51.154 Df Ding[2797:366d] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-29 19:33:51.154 Df Ding[2797:366d] [com.apple.xpc:connection] [0x7fde47208bd0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-29 19:33:51.154 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde467082e0] Connection returned listener port: 0x4203
+2026-12-29 19:33:51.156 Df Ding[2797:366d] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-29 19:33:51.156 Df Ding[2797:366d] [com.apple.runningboard:connection] Identity resolved as app<application.com.shriya.Ding.12887875667.12887876882.E58055B6-5782-4411-A9C3-4EBFD1ADD352(501)>
+2026-12-29 19:33:51.163 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde467082e0] Connection returned listener port: 0x4203
+2026-12-29 19:33:51.169 Df Ding[2797:364e] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-29 19:33:51.169 Df Ding[2797:364e] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-29 19:33:51.170 Df Ding[2797:364e] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-29 19:33:51.170 Df Ding[2797:364e] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-29 19:33:51.173 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde472078d0] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.appleevents
+2026-12-29 19:33:51.175 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde467082e0] Connection returned listener port: 0x4203
+2026-12-29 19:33:51.175 Df Ding[2797:364e] [com.apple.processmanager:front-35286506] SignalReady: pid=2797 asn=0x0-0x3d03d
+2026-12-29 19:33:51.176 Df Ding[2797:364e] [com.apple.processmanager:front-35286506] SIGNAL: pid=2797 asn=0x0x-0x3d03d
+2026-12-29 19:33:51.192 Df Ding[2797:364e] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-29 19:33:51.192 Df Ding[2797:364e] [com.apple.AppKit:StateRestoration] -[NSApplication _reopenWindowsAsNecessaryIncludingRestorableState:withFullFidelity:completionHandler:] shouldRestoreState=1 hasPersistentStateToRestore=0 shouldStillRestoreStateAfterPrompting=0
+2026-12-29 19:33:51.192 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde47005d80] activating connection: mach=true listener=false peer=false name=com.apple.window_proxies
+2026-12-29 19:33:51.192 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde47005d80] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-29 19:33:51.195 Df Ding[2797:364e] [com.apple.AppKit:AutomaticTermination] void _NSEnableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-29 19:33:51.197 Df Ding[2797:364e] [com.apple.AppKit:Appearance] Invalidate NSApp effectiveAppearance
+2026-12-29 19:33:51.224 Df Ding[2797:364e] [com.apple.AppKit:Appearance] NSApp cache appearance:
+-NSRequiresAquaSystemAppearance: 0
+-appearance: <NSCompositeAppearance: 0x6000017a0a20
+ (
+    "<NSDarkAquaAppearance: 0x6000017a0b40>",
+    "<NSSystemAppearance: 0x6000017a9b00>"
+)>
+-effectiveAppearance: <NSCompositeAppearance: 0x6000017a0a20
+ (
+    "<NSDarkAquaAppearance: 0x6000017a0b40>",
+    "<NSSystemAppearance: 0x6000017a9b00>"
+)>
+2026-12-29 19:33:51.234 Df Ding[2797:3656] [com.apple.xpc:connection] [0x7fde471073e0] activating connection: mach=true listener=false peer=false name=com.apple.dock.fullscreen
+2026-12-29 19:33:51.236 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde47211090] activating connection: mach=true listener=false peer=false name=com.apple.fonts
+2026-12-29 19:33:51.268 Df Ding[2797:3656] [com.apple.corespotlight:index] (<private>) deleteSearchableItemsWithDomainIdentifiers, protectionClass:(null), domainIdentifiers number:1
+2026-12-29 19:33:51.269 Df Ding[2797:366f] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-29 19:33:51.269 Df Ding[2797:366f] (CoreSpotlight) sConnectionName: com.apple.spotlight.IndexAgent
+2026-12-29 19:33:51.269 Df Ding[2797:366f] (CoreSpotlight) Start service name com.apple.spotlight.IndexAgent
+2026-12-29 19:33:51.269 Df Ding[2797:366f] [com.apple.xpc:connection] [0x7fde47106e40] activating connection: mach=true listener=false peer=false name=com.apple.spotlight.IndexAgent
+2026-12-29 19:33:51.269 Df Ding[2797:364e] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.controlcenter.statusitems
+2026-12-29 19:33:51.269 Df Ding[2797:364e] [com.apple.xpc:connection] [0x7fde4670d0e0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-29 19:33:51.275 Df Ding[2797:364e] [com.apple.FrontBoard:Common] FBSWorkspace registering source: <private>
+2026-12-29 19:33:51.290 Df Ding[2797:364e] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <private>
+2026-12-29 19:33:51.293 Df Ding[2797:364e] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000017a4cf0 <private>> attempting immediate handshake from activate
+2026-12-29 19:33:51.293 Df Ding[2797:364e] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000017a4cf0 <private>> sent handshake
+2026-12-29 19:33:51.345 Df Ding[2797:364e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSStatusItemSceneHostSettings__ on FBSSceneSettings
+2026-12-29 19:33:51.347 Df Ding[2797:364e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSStatusItemSceneClientSettings__ on FBSSceneClientSettings
+2026-12-29 19:33:51.349 Df Ding[2797:364e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-29 19:33:51.350 Df Ding[2797:364e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-29 19:33:51.351 Df Ding[2797:364e] [com.apple.FrontBoard:Common] Requesting scene <FBSScene: 0x6000014a4be0; com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93> from com.apple.controlcenter.statusitems
+2026-12-29 19:33:51.355 Df Ding[2797:364e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-29 19:33:51.359 Df Ding[2797:364e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSHostedViewSceneSettings__ on FBSSceneSettings
+2026-12-29 19:33:51.359 Df Ding[2797:364e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSClientHostedViewSceneSettings__ on FBSSceneClientSettings
+2026-12-29 19:33:51.363 Df Ding[2797:364e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSStatusItemAuxiliaryViewSceneSettings__ on FBSSceneSettings
+2026-12-29 19:33:51.363 Df Ding[2797:364e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSClientStatusItemAuxiliaryViewSceneSettings__ on FBSSceneClientSettings
+2026-12-29 19:33:51.364 Df Ding[2797:364e] [com.apple.FrontBoard:Common] Requesting scene <FBSScene: 0x6000014ad040; com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView> from com.apple.controlcenter.statusitems
+2026-12-29 19:33:51.406 Df Ding[2797:3656] [com.apple.FrontBoard:Common] Request for <FBSScene: 0x6000014a4be0; com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93> complete!
+2026-12-29 19:33:51.408 Df Ding[2797:3656] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000017a4cf0 <private>> Reconnecting scene com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93
+2026-12-29 19:33:51.413 Df Ding[2797:3656] [com.apple.FrontBoard:Common] Request for <FBSScene: 0x6000014ad040; com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView> complete!
+2026-12-29 19:33:51.413 Df Ding[2797:3656] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000017a4cf0 <private>> Reconnecting scene com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView
+2026-12-29 19:33:51.425 Df Ding[2797:3655] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:33:51.425 Df Ding[2797:3655] [com.apple.xpc:connection] [0x7fde47005af0] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-29 19:33:51.426 Df Ding[2797:3655] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-29 19:33:51.426 Df Ding[2797:3655] [com.apple.xpc:connection] [0x7fde4710ae80] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-29 19:33:51.427 Df Ding[2797:3655] [com.apple.xpc:connection] [0x7fde4710ae80] Connection returned listener port: 0xaf03
+2026-12-29 19:33:51.508 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:33:51.522 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:33:51.523 Df Ding[2797:364e] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Creating a user notification center
+2026-12-29 19:33:51.524 Df Ding[2797:3656] [com.apple.xpc:connection] [0x7fde47211490] activating connection: mach=true listener=false peer=false name=com.apple.usernotifications.listener
+2026-12-29 19:33:51.524 Df Ding[2797:364e] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Setting 1 notification categories
+2026-12-29 19:33:51.531 Df Ding[2797:364e] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Requesting authorization with options 4
+2026-12-29 19:33:51.531 Df Ding[2797:364e] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Getting delivered notifications
+2026-12-29 19:33:51.552 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:33:51.558 Df Ding[2797:3656] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Got 0 delivered notifications [ hasCompletionHandler: 1 ]
+2026-12-29 19:33:51.565 Df Ding[2797:3672] [com.apple.BoardServices:XPCErrors] [C:2] Alloc <private>
+2026-12-29 19:33:51.565 Df Ding[2797:3672] [com.apple.xpc:connection] [0x7fde4700ef60] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-29 19:33:51.573 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:33:51.595 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:33:51.597 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:33:51.686 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:33:51.688 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:33:51.694 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView] Received action(s) in scene-update: NSSceneFenceAction
+2026-12-29 19:33:51.756 Df Ding[2797:3656] [com.apple.xpc:connection] [0x7fde47005af0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-29 19:33:51.756 Df Ding[2797:3656] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-29 19:33:51.756 Df Ding[2797:3656] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:33:51.756 Df Ding[2797:3656] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:33:51.756 Df Ding[2797:3656] [com.apple.xpc:connection] [0x7fde47214870] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-29 19:33:51.756 E  Ding[2797:3655] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:33:51.756 E  Ding[2797:3655] [com.apple.AppKit:Application] Error registering app with intents framework: Error Domain=NSCocoaErrorDomain Code=4097 UserInfo={NSDebugDescription=<private>}
+2026-12-29 19:33:51.757 Df Ding[2797:3656] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-29 19:33:51.757 Df Ding[2797:3656] [com.apple.xpc:connection] [0x7fde4710ae80] Connection returned listener port: 0xaf03
+2026-12-29 19:33:51.762 Df Ding[2797:3672] [com.apple.xpc:connection] [0x7fde47214870] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-29 19:33:51.762 Df Ding[2797:3672] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-29 19:33:51.762 Df Ding[2797:3672] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:33:51.762 Df Ding[2797:3672] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:33:51.762 Df Ding[2797:3672] [com.apple.xpc:connection] [0x7fde47012fb0] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-29 19:33:51.762 E  Ding[2797:3656] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:33:51.762 E  Ding[2797:3656] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:33:51.762 Df Ding[2797:3672] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-29 19:33:51.762 Df Ding[2797:3672] [com.apple.xpc:connection] [0x7fde4710ae80] Connection returned listener port: 0xaf03
+2026-12-29 19:33:51.763 Df Ding[2797:3656] [com.apple.xpc:connection] [0x7fde47012fb0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-29 19:33:51.763 Df Ding[2797:3656] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-29 19:33:51.763 E  Ding[2797:3672] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:33:51.763 E  Ding[2797:3672] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:33:51.763 Df Ding[2797:3656] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:33:51.764 Df Ding[2797:3656] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:33:51.764 Df Ding[2797:3656] [com.apple.xpc:connection] [0x7fde4710ffc0] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-29 19:33:51.764 Df Ding[2797:3656] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-29 19:33:51.764 Df Ding[2797:3656] [com.apple.xpc:connection] [0x7fde4710ae80] Connection returned listener port: 0xaf03
+2026-12-29 19:33:51.765 Df Ding[2797:3672] [com.apple.xpc:connection] [0x7fde4710ffc0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-29 19:33:51.765 Df Ding[2797:3672] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-29 19:33:51.765 E  Ding[2797:3672] [com.apple.appintents:Connection] Will NOT re-try to establish the connection
+2026-12-29 19:33:51.765 E  Ding[2797:3656] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:33:51.765 E  Ding[2797:3656] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:33:51.769 Df Ding[2797:3656] [com.apple.corespotlight:index] *warn* MailCS ======%%% _setMailMessageAttributes skip:1
+2026-12-29 19:33:51.769 Df Ding[2797:3656] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-29 19:33:52.121 Df Ding[2797:3672] [com.apple.CoreAnalytics:client] Received configuration update from daemon (initial)
+2026-12-29 19:33:52.618 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:33:52.964 Df Ding[2797:3672] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-29 19:33:56.227 Df Ding[2797:364e] [com.apple.AppKit:AutomaticTermination] void _updateToReflectAutomaticTerminationState(void) Setting _kLSApplicationWouldBeTerminatedByTALKey=1
+2026-12-29 19:34:00.696 Df Ding[2797:366e] [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2026-12-29 19:34:03.000 Df Ding[2797:366e] [com.apple.launchservices:default] LSExceptions shared instance invalidated for timeout.
+2026-12-29 19:35:28.341 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:28.342 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:28.343 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:28.344 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:28.345 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:28.348 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:29.790 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:29.790 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:29.791 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:29.792 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:29.792 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:29.794 Df Ding[2797:364e] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:7AE5A452-1C10-4ED4-A6D5-BB449DA4AC93] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:32.054 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece807f30] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-29 19:35:32.054 Df Ding[4667:4f18] [com.apple.xpc:connection] [0x7fbece808040] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.agent
+2026-12-29 19:35:32.058 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece808350] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.launchservicesd
+2026-12-29 19:35:32.059 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece8087d0] activating connection: mach=true listener=false peer=false name=com.apple.pasteboard.1
+2026-12-29 19:35:32.060 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece808da0] activating connection: mach=true listener=false peer=false name=com.apple.distributed_notifications@Uv3
+2026-12-29 19:35:32.064 Df Ding[4667:4f15] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-12-29 19:35:32.065 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece808eb0] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-29 19:35:32.071 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece808eb0] invalidated after the last release of the connection object
+2026-12-29 19:35:32.072 Df Ding[4667:4f15] [com.apple.SkyLight:default] server port 0x0000310f, session port 0x0000310f
+2026-12-29 19:35:32.085 Df Ding[4667:4f15] [com.apple.SkyLight:default] New connection 0x42047 main
+2026-12-29 19:35:32.090 Df Ding[4667:4f15] [com.apple.processmanager:front-35286506] CHECKIN: pid=4667
+2026-12-29 19:35:32.094 Df Ding[4667:4f15] [com.apple.processmanager:front-35286506] CHECKEDIN: pid=4667 asn=0x0-0x3f03f foreground=0
+2026-12-29 19:35:32.094 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece904080] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-29 19:35:32.094 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece904080] Connection returned listener port: 0x4203
+2026-12-29 19:35:32.095 Df Ding[4667:4f19] [com.apple.xpc:connection] [0x7fbece904820] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fbece904080.peer[133].0x7fbece904820
+2026-12-29 19:35:32.096 Df Ding[4667:4f15] [com.apple.processmanager:front-35286506] FRONTLOGGING: version 1
+2026-12-29 19:35:32.096 Df Ding[4667:4f15] [com.apple.processmanager:front-35286506] Registered, pid=4667 ASN=0x0,0x3f03f
+2026-12-29 19:35:32.097 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbecea04240] activating connection: mach=true listener=false peer=false name=com.apple.analyticsd
+2026-12-29 19:35:32.098 Df Ding[4667:4f19] [com.apple.xpc:connection] [0x7fbecea04460] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-29 19:35:32.098 Df Ding[4667:4f18] [com.apple.CoreAnalytics:client] Received configuration update from daemon (initial)
+2026-12-29 19:35:32.098 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece904080] Connection returned listener port: 0x4203
+2026-12-29 19:35:32.099 Df Ding[4667:4f15] [com.apple.processmanager:front-35286506] BringForward: pid=4667 asn=0x0-0x3f03f bringForward=0 foreground=0 uiElement=1 launchedByLS=1 modifiersCount=1 allDisabled=0
+2026-12-29 19:35:32.099 Df Ding[4667:4f15] [com.apple.processmanager:front-35286506] BringFrontModifier: pid=4667 asn=0x0-0x3f03f Modifier 0 hideAfter=0 hideOthers=0 dontMakeFrontmost=0 mouseDown=0/0 seed=0/0
+2026-12-29 19:35:32.100 Df Ding[4667:4f15] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-29 19:35:32.103 Df Ding[4667:4f15] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-29 19:35:32.104 Df Ding[4667:4f15] (libMobileGestalt.dylib) Failed to copy the SysCfgDict MG key with error: 0
+2026-12-29 19:35:32.106 Df Ding[4667:4f15] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-29 19:35:32.107 Df Ding[4667:4f15] [com.apple.AppKit:Appearance] Post-registration system appearance: (HLTB: 1)
+2026-12-29 19:35:32.110 Df Ding[4667:4f15] [com.apple.FrontBoard:Common] FBSWorkspace: endpoint monitoring is disabled.
+2026-12-29 19:35:32.110 Df Ding[4667:4f15] [com.apple.FrontBoard:Common] FBSWorkspace: default shell endpoint is disabled.
+2026-12-29 19:35:32.110 Df Ding[4667:4f15] [com.apple.runningboard:connection] Initializing connection
+2026-12-29 19:35:32.111 Df Ding[4667:4f15] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-29 19:35:32.111 Df Ding[4667:4f18] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-29 19:35:32.111 Df Ding[4667:4f18] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-29 19:35:32.111 Df Ding[4667:4f18] [com.apple.xpc:connection] [0x7fbecea05230] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-29 19:35:32.112 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece904080] Connection returned listener port: 0x4203
+2026-12-29 19:35:32.113 Df Ding[4667:4f18] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-29 19:35:32.113 Df Ding[4667:4f18] [com.apple.runningboard:connection] Identity resolved as app<application.com.shriya.Ding.12887875667.12887876882.71A9A47F-B158-4938-8008-EC5C9A3B5D5D(501)>
+2026-12-29 19:35:32.119 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece904080] Connection returned listener port: 0x4203
+2026-12-29 19:35:32.127 Df Ding[4667:4f1c] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:35:32.127 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbece907b80] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-29 19:35:32.127 Df Ding[4667:4f1c] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-29 19:35:32.127 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbece8041c0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-29 19:35:32.128 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbece8041c0] Connection returned listener port: 0x6c03
+2026-12-29 19:35:32.129 Df Ding[4667:4f18] [com.apple.xpc:connection] [0x7fbece907b80] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-29 19:35:32.129 Df Ding[4667:4f18] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-29 19:35:32.130 E  Ding[4667:4f1c] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:35:32.130 E  Ding[4667:4f1c] [com.apple.AppKit:Application] Error registering app with intents framework: Error Domain=NSCocoaErrorDomain Code=4097 UserInfo={NSDebugDescription=<private>}
+2026-12-29 19:35:32.130 Df Ding[4667:4f18] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:35:32.130 Df Ding[4667:4f15] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-29 19:35:32.130 Df Ding[4667:4f18] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:35:32.130 Df Ding[4667:4f18] [com.apple.xpc:connection] [0x7fbece807040] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-29 19:35:32.131 Df Ding[4667:4f18] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-29 19:35:32.131 Df Ding[4667:4f18] [com.apple.xpc:connection] [0x7fbece8041c0] Connection returned listener port: 0x6c03
+2026-12-29 19:35:32.131 Df Ding[4667:4f15] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-29 19:35:32.131 Df Ding[4667:4f15] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-29 19:35:32.132 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbece807040] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-29 19:35:32.132 Df Ding[4667:4f1c] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-29 19:35:32.132 Df Ding[4667:4f15] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-29 19:35:32.132 E  Ding[4667:4f18] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:35:32.132 E  Ding[4667:4f18] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:35:32.132 Df Ding[4667:4f19] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:35:32.132 Df Ding[4667:4f19] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:35:32.132 Df Ding[4667:4f19] [com.apple.xpc:connection] [0x7fbecdf09670] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-29 19:35:32.133 Df Ding[4667:4f19] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-29 19:35:32.133 Df Ding[4667:4f19] [com.apple.xpc:connection] [0x7fbece8041c0] Connection returned listener port: 0x6c03
+2026-12-29 19:35:32.133 Df Ding[4667:4f18] [com.apple.xpc:connection] [0x7fbecdf09670] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-29 19:35:32.133 Df Ding[4667:4f18] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-29 19:35:32.134 E  Ding[4667:4f19] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:35:32.134 E  Ding[4667:4f19] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:35:32.134 Df Ding[4667:4f1c] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:35:32.134 Df Ding[4667:4f1c] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-29 19:35:32.134 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbecea04f20] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-29 19:35:32.134 Df Ding[4667:4f1c] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-29 19:35:32.134 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbece8041c0] Connection returned listener port: 0x6c03
+2026-12-29 19:35:32.135 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbecdf075d0] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.appleevents
+2026-12-29 19:35:32.135 Df Ding[4667:4f19] [com.apple.xpc:connection] [0x7fbecea04f20] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-29 19:35:32.135 Df Ding[4667:4f19] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-29 19:35:32.135 E  Ding[4667:4f19] [com.apple.appintents:Connection] Will NOT re-try to establish the connection
+2026-12-29 19:35:32.135 E  Ding[4667:4f1c] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:35:32.135 E  Ding[4667:4f1c] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-29 19:35:32.135 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece904080] Connection returned listener port: 0x4203
+2026-12-29 19:35:32.136 Df Ding[4667:4f15] [com.apple.processmanager:front-35286506] SignalReady: pid=4667 asn=0x0-0x3f03f
+2026-12-29 19:35:32.137 Df Ding[4667:4f15] [com.apple.processmanager:front-35286506] SIGNAL: pid=4667 asn=0x0x-0x3f03f
+2026-12-29 19:35:32.152 Df Ding[4667:4f15] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-29 19:35:32.152 Df Ding[4667:4f15] [com.apple.AppKit:StateRestoration] -[NSApplication _reopenWindowsAsNecessaryIncludingRestorableState:withFullFidelity:completionHandler:] shouldRestoreState=1 hasPersistentStateToRestore=0 shouldStillRestoreStateAfterPrompting=0
+2026-12-29 19:35:32.152 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece8086c0] activating connection: mach=true listener=false peer=false name=com.apple.window_proxies
+2026-12-29 19:35:32.152 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece8086c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-29 19:35:32.153 Df Ding[4667:4f15] [com.apple.AppKit:AutomaticTermination] void _NSEnableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-29 19:35:32.154 Df Ding[4667:4f15] [com.apple.AppKit:Appearance] Invalidate NSApp effectiveAppearance
+2026-12-29 19:35:32.182 Df Ding[4667:4f15] [com.apple.AppKit:Appearance] NSApp cache appearance:
+-NSRequiresAquaSystemAppearance: 0
+-appearance: <NSCompositeAppearance: 0x600002ec1950
+ (
+    "<NSDarkAquaAppearance: 0x600002ec1cb0>",
+    "<NSSystemAppearance: 0x600002ec8090>"
+)>
+-effectiveAppearance: <NSCompositeAppearance: 0x600002ec1950
+ (
+    "<NSDarkAquaAppearance: 0x600002ec1cb0>",
+    "<NSSystemAppearance: 0x600002ec8090>"
+)>
+2026-12-29 19:35:32.189 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbece908b80] activating connection: mach=true listener=false peer=false name=com.apple.dock.fullscreen
+2026-12-29 19:35:32.189 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbecea11970] activating connection: mach=true listener=false peer=false name=com.apple.fonts
+2026-12-29 19:35:32.196 Df Ding[4667:4f1c] [com.apple.corespotlight:index] (<private>) deleteSearchableItemsWithDomainIdentifiers, protectionClass:(null), domainIdentifiers number:1
+2026-12-29 19:35:32.197 Df Ding[4667:4f1c] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-29 19:35:32.197 Df Ding[4667:4f1c] (CoreSpotlight) sConnectionName: com.apple.spotlight.IndexAgent
+2026-12-29 19:35:32.197 Df Ding[4667:4f1c] (CoreSpotlight) Start service name com.apple.spotlight.IndexAgent
+2026-12-29 19:35:32.197 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbece8086c0] activating connection: mach=true listener=false peer=false name=com.apple.spotlight.IndexAgent
+2026-12-29 19:35:32.197 Df Ding[4667:4f15] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.controlcenter.statusitems
+2026-12-29 19:35:32.197 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbecea12230] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-29 19:35:32.197 Df Ding[4667:4f15] [com.apple.FrontBoard:Common] FBSWorkspace registering source: <private>
+2026-12-29 19:35:32.199 Df Ding[4667:4f15] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <private>
+2026-12-29 19:35:32.199 Df Ding[4667:4f15] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600002ec8fc0 <private>> attempting immediate handshake from activate
+2026-12-29 19:35:32.199 Df Ding[4667:4f15] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600002ec8fc0 <private>> sent handshake
+2026-12-29 19:35:32.199 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSStatusItemSceneHostSettings__ on FBSSceneSettings
+2026-12-29 19:35:32.201 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSStatusItemSceneClientSettings__ on FBSSceneClientSettings
+2026-12-29 19:35:32.202 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-29 19:35:32.203 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-29 19:35:32.204 Df Ding[4667:4f15] [com.apple.FrontBoard:Common] Requesting scene <FBSScene: 0x600002dc0a00; com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9> from com.apple.controlcenter.statusitems
+2026-12-29 19:35:32.205 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-29 19:35:32.206 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSHostedViewSceneSettings__ on FBSSceneSettings
+2026-12-29 19:35:32.207 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSClientHostedViewSceneSettings__ on FBSSceneClientSettings
+2026-12-29 19:35:32.207 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSStatusItemAuxiliaryViewSceneSettings__ on FBSSceneSettings
+2026-12-29 19:35:32.207 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSClientStatusItemAuxiliaryViewSceneSettings__ on FBSSceneClientSettings
+2026-12-29 19:35:32.207 Df Ding[4667:4f15] [com.apple.FrontBoard:Common] Requesting scene <FBSScene: 0x600002dc4820; com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView> from com.apple.controlcenter.statusitems
+2026-12-29 19:35:32.208 Df Ding[4667:4f1c] [com.apple.FrontBoard:Common] Request for <FBSScene: 0x600002dc0a00; com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9> complete!
+2026-12-29 19:35:32.209 Df Ding[4667:4f1c] [com.apple.FrontBoard:Common] Request for <FBSScene: 0x600002dc4820; com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView> complete!
+2026-12-29 19:35:32.209 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:32.209 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Dropping transition context because the scene is reconnecting
+2026-12-29 19:35:32.211 Df Ding[4667:4f1c] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600002ec8fc0 <private>> Reconnecting scene com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9
+2026-12-29 19:35:32.212 Df Ding[4667:4f1c] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600002ec8fc0 <private>> Reconnecting scene com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView
+2026-12-29 19:35:32.217 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:32.217 Df Ding[4667:4f15] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Creating a user notification center
+2026-12-29 19:35:32.218 Df Ding[4667:4f15] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Setting 1 notification categories
+2026-12-29 19:35:32.218 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbece90cc10] activating connection: mach=true listener=false peer=false name=com.apple.usernotifications.listener
+2026-12-29 19:35:32.219 Df Ding[4667:4f15] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Requesting authorization with options 4
+2026-12-29 19:35:32.219 Df Ding[4667:4f15] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Getting delivered notifications
+2026-12-29 19:35:32.227 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:32.228 Df Ding[4667:4f19] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Requested authorization [ didGrant: 0 hasError: 1 hasCompletionHandler: 1 ]
+2026-12-29 19:35:32.228 Df Ding[4667:4f19] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Got 0 delivered notifications [ hasCompletionHandler: 1 ]
+2026-12-29 19:35:32.233 Df Ding[4667:4f1c] [com.apple.BoardServices:XPCErrors] [C:2] Alloc <private>
+2026-12-29 19:35:32.233 Df Ding[4667:4f1c] [com.apple.xpc:connection] [0x7fbecdf12d40] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-29 19:35:32.237 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:32.248 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Received action(s) in scene-update: NSSceneFenceAction
+2026-12-29 19:35:32.250 E  Ding[4667:4f15] [com.apple.AppKit:WarnOnce] It's not legal to call -layoutSubtreeIfNeeded on a view which is already being laid out.  If you are implementing the view's -layout method, you can call -[super layout] instead.  Break on void _NSDetectedLayoutRecursion(void) to debug.  This will be logged only once.  This may break in the future.
+2026-12-29 19:35:32.250 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:32.267 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:32.362 Df Ding[4667:4f1c] [com.apple.corespotlight:index] *warn* MailCS ======%%% _setMailMessageAttributes skip:1
+2026-12-29 19:35:32.363 Df Ding[4667:4f1c] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-29 19:35:33.297 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:33.460 Df Ding[4667:4f19] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-29 19:35:37.171 Df Ding[4667:4f15] [com.apple.AppKit:AutomaticTermination] void _updateToReflectAutomaticTerminationState(void) Setting _kLSApplicationWouldBeTerminatedByTALKey=1
+2026-12-29 19:35:43.007 Df Ding[4667:4f19] [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2026-12-29 19:35:43.152 Df Ding[4667:51d3] [com.apple.launchservices:default] LSExceptions shared instance invalidated for timeout.
+2026-12-29 19:35:59.934 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:59.946 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:59.949 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:59.950 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:59.951 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:35:59.954 Df Ding[4667:4f15] [com.apple.audio.caulk:alloc] Registered notify signal com.apple.caulk.alloc.rtdump (0)
+2026-12-29 19:35:59.961 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece90c1b0] activating connection: mach=true listener=false peer=false name=com.apple.cmio.registerassistantservice.system-extensions
+2026-12-29 19:35:59.993 Df Ding[4667:4f15] [com.apple.cameracapture:] <<<< AVAUVoiceIOChatFlavor >>>> AVAUVoiceIOInitializeListenersForBundleID: for <private> -> <private>
+2026-12-29 19:35:59.996 Df Ding[4667:4f15] [com.apple.cameracapture:] <<<< AVAUVoiceIOChatFlavor >>>> vpio_preferenceChangedListener: new value ((null)) for key AUVoiceIOClients/com-shriya-Ding/AUVoiceIOChatFlavor, translatedBundleID com.shriya.Ding, bundleIDs {(
+    "com.shriya.Ding"
+)}
+2026-12-29 19:35:59.997 Df Ding[4667:4f15] [com.apple.cameracapture:] <<<< AVAUVoiceIOChatFlavor >>>> vpio_preferenceChangedListener: new value ((null)) for key AUVoiceIOClients/com-shriya-Ding/AUVoiceIOIsAutoChatFlavorEnabled, translatedBundleID com.shriya.Ding, bundleIDs {(
+    "com.shriya.Ding"
+)}
+2026-12-29 19:35:59.997 Df Ding[4667:4f15] (libMobileGestalt.dylib) NVRAM plist not available.
+2026-12-29 19:35:59.997 Df Ding[4667:4f15] [com.apple.cameracapture:] <<<< AVAUVoiceIOChatFlavor >>>> AVAUVoiceIOGetSupportedChatFlavorsForBundleID: Default supported chat flavors: <private>-><private> get supported chat flavors: <private>
+2026-12-29 19:35:59.997 Df Ding[4667:4f15] [com.apple.cameracapture:] <<<< AVAUVoiceIOChatFlavor >>>> AVAUVoiceIOGetSupportedChatFlavorsForBundleID: <private>-><private> get supported chat flavors: <private>
+2026-12-29 19:35:59.998 Df Ding[4667:4f15] [com.apple.cameracapture:] <<<< AVAUVoiceIOChatFlavor >>>> AVAUVoiceIOSetHiddenChatFlavorsForBundleID: <private>-><private> setting to: <private>
+2026-12-29 19:36:00.004 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece917db0] activating connection: mach=true listener=false peer=false name=com.apple.tccd
+2026-12-29 19:36:00.013 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece917db0] invalidated after the last release of the connection object
+2026-12-29 19:36:00.013 Df Ding[4667:4f15] [com.apple.cameracapture:] <<<< AVAUVoiceIOChatFlavor >>>> AVAUVoiceIOSetSupportedChatFlavorsForBundleID: <private>-><private> setting to: <private>
+2026-12-29 19:36:00.053 E  Ding[4667:4f15] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600001cf8f20> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-29 19:36:00.151 Df Ding[4667:4f15] [com.apple.cameracapture:] <<<< AVAUVoiceIOChatFlavor >>>> AVAUVoiceIOGetPreferredChatFlavorForBundleID: <private>-><private> get value: 0
+2026-12-29 19:36:00.345 Df Ding[4667:4f15] [com.apple.audio.caulk:alloc] Registered notify signal com.apple.caulk.alloc.audiodump (0)
+2026-12-29 19:36:00.654 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbecea2df40] activating connection: mach=true listener=false peer=false name=com.apple.audio.AudioComponentRegistrar
+	App = Ding
+	Route = neither built-in speakers nor headphones
+	contentType = 'moov'
+	isRunning = 1
+	overrideSpatialMode = 0
+	preferencesVersion = 1
+
+	Spatial preferences: {
+		prefersHeadTrackedSpatialization = 0
+		prefersLossyAudioSources = 0
+		maxSpatializableChannels = 0
+		alwaysSpatialize = 0
+		spatialAudioSourceCount = 1
+		spatialAudioSources = [ '?src' ]
+	}
+}
+2026-12-29 19:36:01.070 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece922950] activating connection: mach=true listener=false peer=false name=com.apple.audio.AudioSession
+2026-12-29 19:36:01.124 E  Ding[4667:4f15] [com.apple.libsqlite3:logging-persist] cannot open file at line 51044 of [f0ca7bba1c]
+2026-12-29 19:36:01.124 E  Ding[4667:4f15] [com.apple.libsqlite3:logging-persist] os_unix.c:51044: (2) open(/private/var/db/DetachedSignatures) - No such file or directory
+2026-12-29 19:36:01.127 E  Ding[4667:4f15] [com.apple.audioanalytics:carc] Failed to read entitlements for process.
+2026-12-29 19:36:01.127 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbecea204b0] activating connection: mach=true listener=false peer=false name=com.apple.audioanalyticsd
+2026-12-29 19:36:01.129 E  Ding[4667:4f15] [com.apple.audioanalytics:carc] Reporter disconnected. { function=sendMessage, reporterID=20044612370433 }
+)}
+2026-12-29 19:36:01.151 Df Ding[4667:4f15] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Adding notification request 5201-ECF2 to destinations: Default, contentDate: (null)
+2026-12-29 19:36:01.156 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:36:01.163 Df Ding[4667:51d3] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Added notification request: [ hasError: 0 hasCompletionHandler: 1 ]
+)}
+2026-12-29 19:36:28.821 Df Ding[4667:4f15] [com.apple.BoardServices:XPCErrors] [C:3] Alloc com.apple.backboard.hid-services.xpc
+2026-12-29 19:36:28.821 Df Ding[4667:4f15] [com.apple.xpc:connection] [0x7fbece914ce0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-29 19:36:28.822 E  Ding[4667:5647] [com.apple.BaseBoard:Common] Unable to obtain a task name port right for pid 166: (os/kern) failure (0x5)
+2026-12-29 19:36:28.828 Df Ding[4667:5647] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-29 19:36:28.835 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:36:28.889 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:36:28.899 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
+2026-12-29 19:36:28.981 Df Ding[4667:5ee3] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-29 19:36:44.352 Df Ding[4667:4f15] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Removing 1 delivered notifications with identifiers (
+    "5201-ECF2"
+)
+2026-12-29 19:36:59.812 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+	App = Ding
+	Route = neither built-in speakers nor headphones
+	contentType = 'moov'
+	isRunning = 1
+	overrideSpatialMode = 0
+	preferencesVersion = 1
+
+	Spatial preferences: {
+		prefersHeadTrackedSpatialization = 0
+		prefersLossyAudioSources = 0
+		maxSpatializableChannels = 0
+		alwaysSpatialize = 0
+		spatialAudioSourceCount = 1
+		spatialAudioSources = [ '?src' ]
+	}
+}
+)}
+2026-12-29 19:36:59.890 Df Ding[4667:4f15] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Adding notification request DE3F-DB32 to destinations: Default, contentDate: (null)
+2026-12-29 19:36:59.893 Df Ding[4667:5edb] [com.apple.UserNotifications:Connections] [com.shriya.Ding] Added notification request: [ hasError: 0 hasCompletionHandler: 1 ]
+2026-12-29 19:36:59.893 Df Ding[4667:4f15] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:9E543549-9FD5-4EFD-9A40-9F1DD3D326D9] Sending action(s) in update: NSSceneFenceAction
