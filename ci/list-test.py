@@ -102,6 +102,11 @@ def check_lit(what, want):
         problems.append(f"{what}: {lit} lit up, expected {want}")
 
 
+def tap(place):
+    """A tap on a trackpad: the button goes down and up in the same instant."""
+    return (0, "move", place), (0.3, "down", place), (0.3, "up", place)
+
+
 def shot(name):
     subprocess.run(["screencapture", "-x", os.path.join(out, name + ".png")])
 
@@ -163,9 +168,9 @@ check_lit("the pointer on the third row", ["Wind down"])
 seen = len(orders())
 filming = film("list-on")
 time.sleep(1.5)
-play(*click(places[3]))
+play(*tap(places[3]))
 time.sleep(1.2)
-check("Trade 30 on again", [], seen)
+check("Trade 30 on again, with a tap", [], seen)
 shot("list-on")
 filming.wait()
 

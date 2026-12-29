@@ -25,6 +25,8 @@ test)
     defaults write com.shriya.Ding launchedBefore -bool true
     defaults write -g NSMenuEnableActionImages -bool NO
     if python3 ci/list-test.py "$APP" out; then echo success > out/status.txt; else echo failure > out/status.txt; fi
+    mkdir -p out/light && sed 's/"-DingDark", "YES", //' ci/list-test.py > ci/list-test-light.py
+    echo "-- in light mode"; python3 ci/list-test-light.py "$APP" out/light || echo failure > out/status.txt
     if git fetch -q --depth 1 origin build && git show FETCH_HEAD:Ding.zip > work/before.zip; then
         mkdir -p work/before && ditto -x -k work/before.zip work/before
         python3 ci/tall-test.py out before work/before/Ding.app now "$APP"
