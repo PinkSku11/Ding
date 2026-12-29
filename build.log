@@ -1,0 +1,477 @@
+== Machine
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+Xcode 26.6
+Build version 17F113
+SDK 26.5
+swift-driver version: 1.148.6 Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+
+== Compiling for arm64
+
+== Compiling for x86_64
+
+== Scheduling tests
+142 of 142 checks passed
+
+== Putting Ding.app together
+/Users/runner/work/Ding/Ding/src/.ci-work/Ding.app/Contents/Info.plist: OK
+/Users/runner/work/Ding/Ding/src/.ci-work/Ding.app: valid on disk
+/Users/runner/work/Ding/Ding/src/.ci-work/Ding.app: satisfies its Designated Requirement
+Architectures in the fat file: /Users/runner/work/Ding/Ding/src/.ci-work/Ding.app/Contents/MacOS/Ding are: x86_64 arm64 
+2.5M	/Users/runner/work/Ding/Ding/src/.ci-work/Ding.app
+
+== Test run, with screenshots
+OK: menu
+OK: editor
+OK: new-alarm
+OK: new-from-menu
+OK: menu-light
+OK: options
+
+== Opening Ding again while it runs (as a click on its notification does): macOS gets its answer at once,
+   and the alarm list shows, without the options
+This build: answered after 0.1 s (exit 0) 
+pressed escape
+OK: opening Ding again is answered at once, and the list still shows
+
+== Switching alarms off and on in the open list: they go to the bottom and back up, there and then
+  The switches are at [(1862.0, 121.0), (1862.0, 175.0), (1862.0, 229.0), (1862.0, 283.0)]
+  OK: Trade 30 off: Trade 15 / Sleep / Wind down / Trade 30 (1 move)
+  OK: the row now under the pointer: Sleep lit up
+  OK: the pointer away from the list: none lit up
+  OK: the pointer on the third row: Wind down lit up
+  OK: Trade 30 on again, with a tap: Trade 15 / Trade 30 / Sleep / Wind down (1 move)
+  OK: Trade 30 off and on with a quick double click: Trade 15 / Trade 30 / Sleep / Wind down (0 moves)
+  OK: pressed on one switch, let go on the next: Trade 15 / Trade 30 / Sleep / Wind down (0 moves)
+  OK: Trade 15 off, with a second click during the slide: Trade 30 / Sleep / Wind down / Trade 15 (1 move)
+  OK: Trade 15 off, then Sleep off with a slow press: Trade 30 / Wind down / Trade 15 / Sleep (2 moves)
+  OK: a click on a row opens the editor, Escape comes back: editor done, back to the list / list shown at 1562, 31, 352, 292
+  OK: a click on + opens the editor, Escape comes back: editor done, back to the list / list shown at 1562, 31, 352, 292
+
+== Click test: another app in front; open the editor, close it, open it again, then use it
+Front app while the editor is open: Finder
+triple-clicked at 1856.0 101.0
+typed 'Morning stretch'
+clicked at 1854.0 144.0
+pressed return
+Saved by typing and pressing Return: name 'Morning stretch', rings once
+
+== Arrows in the editor: From, Until, Every and Play sound; then typing, Tab and Return
+1798573856.866687 arrows From 1865 176 13 22
+1798573856.8678021 arrows Until 1865 216 13 22
+1798573856.868136 arrows Every 1775 257 13 22
+1798573856.8685532 arrows Play_sound 1775 389 13 22
+clicked at 1871.0 182.0
+clicked at 1871.0 232.0
+clicked at 1781.0 263.0
+clicked at 1781.0 263.0
+clicked at 1781.0 405.0
+clicked at 1781.0 395.0
+clicked at 1781.0 395.0
+pressed return
+After the arrows: from 600, until 1320, every 17, plays 3
+OK: the arrows moved the hours and the numbers by one
+Where the arrows were each time: {'From': [('1865', '176', '13', '22')], 'Until': [('1865', '216', '13', '22')], 'Every': [('1775', '257', '13', '22')], 'Play_sound': [('1775', '389', '13', '22')]}
+OK: no box moved, even when 'time' became 'times'
+triple-clicked at 1755.0 268.0
+typed '2x0'
+pressed tab
+typed '5'
+pressed up
+pressed return
+After typing: every 20, plays 6
+OK: typing, Tab to the next box and the up arrow key work
+-- a time typed into From, then the minutes stepped with the up arrow key and the arrows
+triple-clicked at 1845.0 187.0
+typed '7:45'
+pressed up
+clicked at 1871.0 182.0
+pressed tab
+-- the pointer over the arrows and over the text
+moved to 1781.0 263.0
+moved to 1755.0 268.0
+moved to 1871.0 222.0
+pressed return
+After typing a time: from 467, until 1320
+OK: a typed time counts, and with the cursor in the minutes the key and the arrows change the minutes
+
+== Done in the editor opened from the list: the list comes back
+clicked at 1656.0 121.0
+pressed escape
+moved to 1656.0 160.0
+clicked at 1656.0 121.0
+pressed return
+pressed escape
+    0.00 s  list shown | Next: Water break at 8:00 PM
+    0.02 s  list order | Water break, Vitamins, Stretch, Morning walk
+    0.17 s  highlight on Stretch
+    1.50 s  switch 1862 121 Water break
+    1.50 s  switch 1862 175 Vitamins
+    1.50 s  switch 1862 229 Stretch
+    1.50 s  switch 1862 283 Morning walk
+    4.01 s  highlight on Water break
+    4.01 s  highlight off Stretch
+    4.50 s  menu closed
+    6.67 s  editor done, back to the list
+    6.93 s  list shown | Next: Water break at 8:00 PM
+    6.93 s  list order | Water break, Vitamins, Stretch, Morning walk
+    7.01 s  highlight on Water break
+    9.28 s  highlight off Water break
+    9.28 s  highlight on Vitamins
+    9.73 s  highlight on Water break
+    9.74 s  highlight off Vitamins
+   10.20 s  menu closed
+   13.04 s  editor done, back to the list
+   13.29 s  list shown | Next: Water break at 8:00 PM
+   13.30 s  list order | Water break, Vitamins, Stretch, Morning walk
+   13.38 s  highlight on Water break
+   15.84 s  menu closed
+OK: after Escape and after Save, the list came back
+OK: empty
+
+== Ring test: an alarm set two minutes ahead should ring on time
+Alarm due at minute 1194 of the day; waiting...
+OK: ringing
+
+== Live test: real alarms over the next few minutes
+First ring at 1798574100, waiting 373 s
+Output and volume for the first ring: to Null_Audio_Device worn false level 0.3
+  Every minute  due +0 min, started  0.9 s after, sound played
+  Every minute  due +1 min, started  0.2 s after, sound played
+  Every minute  due +2 min, started  0.1 s after, sound played
+  Every minute  due +3 min, started  0.3 s after, sound played
+  Every minute  due +4 min, started  0.4 s after, sound played
+  One-off       due +1 min, started  2.0 s after, sound played
+  The one-off was snoozed with the Snooze 15 min button: snooze for 15 min
+  Snoozed       due 64 s after its first ring, started  0.2 s after, sound played
+  Same minute   due +2 min, started  1.9 s after, sound played
+  After a snooze due +1 min, started  3.6 s after, sound played
+  Silent        due +3 min, started  2.1 s after, sound silent
+  Long sound    due +4 min, started  2.1 s after, sound played
+  Long sound    due +5 min while still playing: let the first finish
+  Notifications left in Notification Center: ['Same minute']; cleared: ['After a snooze', 'Every minute', 'Long sound', 'One-off', 'Silent']
+  Seconds each notification stayed after its ring: [0.1, 15.5, 15.6, 15.6, 15.6, 15.7, 15.7, 15.7, 15.7]
+Live test: every ring came on time, the one-off switched itself off, the switched-off alarm stayed quiet,
+a sound longer than its gap finished without piling up rings, and a snoozed alarm rang again on time.
+
+== Over a blue desktop: the editor and the menu
+wrote /tmp/ding-blue.png
+OK: blue-editor
+OK: blue-new
+OK: blue-menu
+OK: blue-options
+
+== One of your sounds deleted: the editor shows Glass, which plays instead
+OK: blue-editor-missing-sound
+
+== A snoozed alarm that's off (a one-time alarm switches itself off): the Next line shows it
+OK: blue-menu-snoozed
+
+== Duplicate: the editor becomes an unsaved copy named "Water break copy"; Return saves it
+clicked at 1456.0 55.0
+pressed return
+After Duplicate and Return: 5 alarms (was 4), copies named 'Water break copy': 1
+
+== Preview experiment: pick sounds and move the volume like a person would, and log every step
+-- the same sound again (Glass, already picked)
+clicked at 1869.0 358.0
+clicked at 1869.0 358.0
+-- the next sound, then quickly the ones after it
+clicked at 1869.0 358.0
+pressed down
+pressed return
+clicked at 1869.0 358.0
+pressed down
+pressed return
+clicked at 1869.0 358.0
+pressed down
+pressed return
+clicked at 1869.0 358.0
+pressed down
+pressed return
+clicked at 1869.0 358.0
+pressed down
+pressed return
+clicked at 1869.0 358.0
+pressed down
+pressed return
+-- the volume slider: drags, and a click on the bar
+dragged from 1806.0 441.0 to 1696.0 441.0
+dragged from 1696.0 441.0 to 1776.0 441.0
+clicked at 1746.0 441.0
+dragged from 1746.0 441.0 to 1656.0 441.0
+-- what Ding did:
+    0.00 s  picked Glass (was Glass)
+    0.26 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+    0.26 s  volume saved 0.30 muted false
+    0.52 s  preview played sound Glass volume 0.80 plays 2 times
+    3.91 s  player finished ok after 3.39s 
+    3.91 s  preview stopped (it ended) after 3.39s
+    3.91 s  volume restored 0.30
+    4.08 s  picked Hero (was Glass)
+    4.10 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+    4.10 s  volume saved 0.30 muted false
+    4.20 s  preview played sound Hero volume 0.80 plays 2 times
+    6.40 s  player finished ok after 2.21s 
+    6.40 s  preview stopped (it ended) after 2.21s
+    6.41 s  volume restored 0.30
+    8.49 s  picked Morse (was Hero)
+    8.51 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+    8.51 s  volume saved 0.30 muted false
+    8.59 s  preview played sound Morse volume 0.80 plays 2 times
+   10.09 s  player finished ok after 1.50s 
+   10.09 s  preview stopped (it ended) after 1.50s
+   10.10 s  volume restored 0.30
+   10.73 s  picked Ping (was Morse)
+   10.74 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+   10.74 s  volume saved 0.30 muted false
+   10.81 s  preview played sound Ping volume 0.80 plays 2 times
+   13.74 s  picked Pop (was Ping)
+   13.74 s  preview stopped (a new one started) after 2.93s
+   13.76 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+   13.77 s  volume kept 0.30
+   13.81 s  preview played sound Pop volume 0.80 plays 2 times
+   16.19 s  picked Purr (was Pop)
+   16.19 s  preview stopped (a new one started) after 2.38s
+   16.21 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+   16.22 s  volume kept 0.30
+   16.26 s  preview played sound Purr volume 0.80 plays 2 times
+   17.86 s  player finished ok after 1.60s 
+   17.86 s  preview stopped (it ended) after 1.60s
+   17.87 s  volume restored 0.30
+   18.40 s  picked Sosumi (was Purr)
+   18.43 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+   18.43 s  volume saved 0.30 muted false
+   18.51 s  preview played sound Sosumi volume 0.80 plays 2 times
+   20.70 s  slider pressed at 0.80
+   21.67 s  player finished ok after 3.16s 
+   21.67 s  preview stopped (it ended) after 3.16s
+   21.69 s  volume restored 0.30
+   21.74 s  slider let go at 0.22
+   21.76 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.22105263
+   21.76 s  volume saved 0.30 muted false
+   21.85 s  preview played sound Sosumi volume 0.22 plays 1 times
+   23.47 s  player finished ok after 1.62s 
+   23.47 s  preview stopped (it ended) after 1.62s
+   23.48 s  volume restored 0.30
+   24.17 s  slider pressed at 0.22
+   24.97 s  slider let go at 0.64
+   24.99 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.6421053
+   24.99 s  volume saved 0.30 muted false
+   25.07 s  preview played sound Sosumi volume 0.64 plays 1 times
+   26.70 s  player finished ok after 1.63s 
+   26.70 s  preview stopped (it ended) after 1.63s
+   26.70 s  volume restored 0.30
+   27.21 s  slider pressed at 0.64
+   27.32 s  slider let go at 0.49
+   27.34 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.49473685
+   27.34 s  volume saved 0.30 muted false
+   27.41 s  preview played sound Sosumi volume 0.49 plays 1 times
+   29.03 s  player finished ok after 1.62s 
+   29.03 s  preview stopped (it ended) after 1.63s
+   29.03 s  volume restored 0.30
+   29.77 s  slider pressed at 0.49
+   30.47 s  slider let go at 0.02
+   30.48 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.021052632
+   30.48 s  volume saved 0.30 muted false
+   30.55 s  preview played sound Sosumi volume 0.02 plays 1 times
+   32.18 s  player finished ok after 1.62s 
+   32.18 s  preview stopped (it ended) after 1.63s
+   32.18 s  volume restored 0.30
+-- the Mac's own volume: 30 before, 30 after
+   saved 9 times, put back 9 times, kept 2 times; 2 sounds replaced another
+OK: one sound replacing another keeps the Mac's own volume, which is put back at the end
+
+== The note next to the sound: why a sound you try stays silent
+Mac muted: true
+clicked at 1869.0 358.0
+pressed down
+pressed return
+Mac muted: false
+    0.00 s  picked Hero (was Glass)
+    0.10 s  preview silent-muted sound Hero volume 0.80 plays 2 times
+OK: a sound tried on a muted Mac stays silent, and the note says why
+-- an alarm that rings on a muted Mac: its notification says why it's silent
+    0.00 s  notification ding.0A3DADE9-5D57-403D-B850-049BDBC9EB24 | Water break | No sound: the Mac is muted | 8:02 PM / Next at 8:15 PM
+    0.00 s  ring 6F1C1D2E-0000-4000-8000-000000000001 due 1798574566.901544 sound silent silent-muted
+OK: the notification of a silent ring says "No sound: the Mac is muted"
+-- a long app name in the note
+
+== The Mac's time format: Ding shows times as the Mac does, 24-hour or AM/PM
+OK: blue-options-mac24
+OK: blue-editor-mac24
+Next time on this Mac as it is: '8:15 PM'; with the Mac's 24-hour switch on: '20:15'
+OK: times follow the Mac's format
+
+== Microphone: a call keeps Ding quiet, Siri listening for "Hey Siri" doesn't
+clicked at 1869.0 358.0
+pressed down
+pressed return
+clicked at 1869.0 358.0
+pressed down
+pressed return
+"corespeechd": recorded 120 buffers in 12 s
+"Recorder": recorded 120 buffers in 12 s
+    0.00 s  picked Hero (was Glass)
+    0.21 s  sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+    0.22 s  volume saved 0.30 muted false
+    0.47 s  preview played sound Hero volume 0.80 plays 2 times
+    2.67 s  player finished ok after 2.20s 
+    2.67 s  preview stopped (it ended) after 2.20s
+    2.68 s  volume restored 0.30
+   12.57 s  picked Morse (was Hero)
+   12.58 s  preview silent-mic:Recorder sound Morse volume 0.80 plays 2 times
+OK: the sound played while "corespeechd" recorded, and stayed quiet while "Recorder" did
+
+== Missed while asleep: an alarm whose time passes while Ding can't run says so afterwards
+Morning walk is due in 45 s; Ding stands still for 120 s, as if the Mac were asleep...
+    0.00 s  skipped 6F1C1D2E-0000-4000-8000-0000000000C1 due 1798574700.0
+    0.00 s  skipped 6F1C1D2E-0000-4000-8000-0000000000C2 due 1798574700.0
+    0.00 s  missed 6F1C1D2E-0000-4000-8000-0000000000C1 due 1798574700.0
+    0.01 s  notification ding.missed.6F1C1D2E-0000-4000-8000-0000000000C1 | Morning walk |  | Missed at 8:05 PM while your Mac was asleep
+OK: the missed alarm set for a time didn't ring late; a notification says it was missed, and the
+    alarm that rings every minute just carried on
+
+== Snoozed for longer than its gap: an alarm that rings every minute stays quiet until the snooze is up
+A ring is due in 149 s; the alarm is snoozed until 185 s from now...
+    0.00 s  list shown | Next: Water break at 8:09 PM (snoozed)
+    0.04 s  list order | Water break
+    1.50 s  switch 1862 121 Water break
+   34.65 s  quiet 6F1C1D2E-0000-4000-8000-0000000000D1 due 1798574820.0
+   94.65 s  quiet 6F1C1D2E-0000-4000-8000-0000000000D1 due 1798574880.0
+  154.65 s  quiet 6F1C1D2E-0000-4000-8000-0000000000D1 due 1798574940.0
+  190.85 s  sound 6F1C1D2E-0000-4000-8000-0000000000D1 to Null_Audio_Device worn false level 0.3
+  190.85 s  volume saved 0.30 muted false
+  191.00 s  notification ding.DD7F6C40-0A75-4C35-A4A0-42FD23EA6498 | Water break |  | 8:09 PM (snoozed) / Next at 8:10 PM
+  191.00 s  ring 6F1C1D2E-0000-4000-8000-0000000000D1 due 1798574976.0 sound played played
+  192.74 s  player finished ok after 1.74s 
+  192.74 s  clear 6F1C1D2E-0000-4000-8000-0000000000D1 ding.DD7F6C40-0A75-4C35-A4A0-42FD23EA6498
+  192.74 s  volume restored 0.30
+  208.42 s  removed ding.DD7F6C40-0A75-4C35-A4A0-42FD23EA6498
+  214.66 s  sound 6F1C1D2E-0000-4000-8000-0000000000D1 to Null_Audio_Device worn false level 0.3
+  214.66 s  volume saved 0.30 muted false
+  214.71 s  notification ding.F753C7D3-D6DC-42E6-86A1-7FB905FEE1E4 | Water break |  | 8:10 PM / Next at 8:11 PM
+  214.71 s  ring 6F1C1D2E-0000-4000-8000-0000000000D1 due 1798575000.0 sound played played
+  216.46 s  player finished ok after 1.74s 
+  216.46 s  clear 6F1C1D2E-0000-4000-8000-0000000000D1 ding.F753C7D3-D6DC-42E6-86A1-7FB905FEE1E4
+  216.46 s  volume restored 0.30
+OK: while snoozed, the alarm that rings every minute stayed quiet; it rang when the snooze was up and
+    then carried on as usual, and the list's Next line showed the snooze
+
+== A ring comes on time while the alarm list is open, and the list follows it
+The list opens now; the alarm is due in 48 s...
+    0.00 s  list shown | Next: Water break at 8:11 PM
+    0.01 s  list order | Water break, Just once, Later
+    1.50 s  switch 1862 121 Water break
+    1.50 s  switch 1862 175 Just once
+    1.50 s  switch 1862 229 Later
+   45.82 s  off 6F1C1D2E-0000-4000-8000-0000000000E2
+   46.24 s  sound 6F1C1D2E-0000-4000-8000-0000000000E1 to Null_Audio_Device worn false level 0.3
+   46.25 s  volume saved 0.30 muted false
+   46.51 s  notification ding.A1BDA47C-7958-4B29-AAC8-71490C9A24EE | Water break |  | 8:11 PM / Next at 8:12 PM
+   46.51 s  ring 6F1C1D2E-0000-4000-8000-0000000000E1 due 1798575060.0 sound played played
+   46.52 s  list order | Water break, Later, Just once
+OK: with the list open, the alarm rang 0.69 s after it was due
+OK: the one-time alarm switched itself off and went to the bottom of the open list
+
+== Battery: what Ding uses while it waits for its alarms (2 minutes, nothing ringing)
+Mac: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz (x86_64), 4 cores
+Code Type:       X86-64
+Physical footprint:         5212K
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)  Energy Impact
+ControlCenter                      411    0.24      83.34  0.00    0.00               0.07    0.00              0.02            
+Finder                             413    0.10      43.23  0.00    0.00               0.00    0.00              0.01            
+Ding                               37851  0.03      40.60  0.00    0.00               0.03    0.00              0.00            
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)  Energy Impact
+Finder                             413    0.21      86.08  0.00    0.00               0.02    0.00              0.02            
+ControlCenter                      411    0.13      79.39  0.00    0.00               0.07    0.02              0.01            
+Ding                               37851  0.02      38.06  0.00    0.00               0.03    0.00              0.00            
+CPU time used in 121 s: 0.00 s, 0.000% of one core
+
+== Making Ding.dmg
+created: /Users/runner/work/Ding/Ding/src/out/Ding.dmg
+Checksumming Protective Master Boot Record (MBR : 0)…
+Protective Master Boot Record (MBR :: verified   CRC32 $83C7881A
+Checksumming GPT Header (Primary GPT Header : 1)…
+ GPT Header (Primary GPT Header : 1): verified   CRC32 $7ECEA02B
+Checksumming GPT Partition Data (Primary GPT Table : 2)…
+GPT Partition Data (Primary GPT Tabl: verified   CRC32 $5F33CA30
+Checksumming  (Apple_Free : 3)…
+                    (Apple_Free : 3): verified   CRC32 $00000000
+Checksumming disk image (Apple_APFS : 4)…
+         disk image (Apple_APFS : 4): verified   CRC32 $B44BA71B
+Checksumming  (Apple_Free : 5)…
+                    (Apple_Free : 5): verified   CRC32 $00000000
+Checksumming GPT Partition Data (Backup GPT Table : 6)…
+GPT Partition Data (Backup GPT Table: verified   CRC32 $5F33CA30
+Checksumming GPT Header (Backup GPT Header : 7)…
+  GPT Header (Backup GPT Header : 7): verified   CRC32 $2DD2A938
+verified   CRC32 $017B298A
+hdiutil: verify: checksum of "/Users/runner/work/Ding/Ding/src/out/Ding.dmg" is VALID
+
+== Making Ding.zip
+/Users/runner/work/Ding/Ding/src/.ci-work/zip-check/Ding.app: valid on disk
+/Users/runner/work/Ding/Ding/src/.ci-work/zip-check/Ding.app: satisfies its Designated Requirement
+OK: unzipped app starts
+total 23040
+drwxr-xr-x  58 runner  staff     1856 Dec 29 20:13 .
+drwxr-xr-x  15 runner  staff      480 Dec 29 19:42 ..
+-rw-r--r--@  1 runner  staff   206316 Dec 29 19:51 arrows-after.png
+-rw-r--r--@  1 runner  staff   205488 Dec 29 19:50 arrows-before.png
+-rw-r--r--@  1 runner  staff   206332 Dec 29 19:51 arrows-time-typed.png
+-rw-r--r--@  1 runner  staff   206259 Dec 29 19:51 arrows-typed.png
+-rw-r--r--@  1 runner  staff   189430 Dec 29 19:51 back-after-escape.png
+-rw-r--r--@  1 runner  staff   189671 Dec 29 19:52 back-after-save.png
+-rw-r--r--@  1 runner  staff   205554 Dec 29 19:52 back-editor-again.png
+-rw-r--r--@  1 runner  staff   227066 Dec 29 20:01 blue-editor-duplicate.png
+-rw-r--r--@  1 runner  staff   228262 Dec 29 20:03 blue-editor-mac24.png
+-rw-r--r--@  1 runner  staff   229053 Dec 29 20:01 blue-editor-missing-sound.png
+-rw-r--r--@  1 runner  staff   228924 Dec 29 20:00 blue-editor.png
+-rw-r--r--@  1 runner  staff   169205 Dec 29 20:03 blue-menu-mac24.png
+-rw-r--r--@  1 runner  staff   219920 Dec 29 20:01 blue-menu-snoozed.png
+-rw-r--r--@  1 runner  staff   219115 Dec 29 20:00 blue-menu.png
+-rw-r--r--@  1 runner  staff   213124 Dec 29 20:00 blue-new.png
+-rw-r--r--@  1 runner  staff   183421 Dec 29 20:03 blue-options-mac24.png
+-rw-r--r--@  1 runner  staff   183349 Dec 29 20:01 blue-options.png
+-rw-r--r--@  1 runner  staff   208102 Dec 29 19:50 click-after.png
+-rw-r--r--@  1 runner  staff   214173 Dec 29 19:50 click-before.png
+-rw-r--r--@  1 runner  staff   159913 Dec 29 19:50 click-saved.png
+-rw-r--r--@  1 runner  staff   214377 Dec 29 19:50 click-typed.png
+-rw-r--r--@  1 runner  staff  1231551 Dec 29 20:13 Ding.dmg
+-rw-r--r--   1 runner  staff   842965 Dec 29 20:13 Ding.zip
+-rw-r--r--@  1 runner  staff   205574 Dec 29 19:48 editor.png
+-rw-r--r--@  1 runner  staff   170985 Dec 29 19:52 empty.png
+-rw-r--r--@  1 runner  staff   193344 Dec 29 19:50 list-first-off.png
+-rw-r--r--@  1 runner  staff   193367 Dec 29 19:49 list-off-pointer-away.png
+-rw-------   1 runner  staff    19073 Dec 29 19:49 list-off.mov
+-rw-r--r--@  1 runner  staff   167167 Dec 29 19:49 list-off.png
+-rw-------   1 runner  staff    62682 Dec 29 19:49 list-on.mov
+-rw-r--r--@  1 runner  staff   168532 Dec 29 19:49 list-on.png
+-rw-r--r--@  1 runner  staff   205144 Dec 29 19:50 list-opened-alarm.png
+-rw-r--r--@  1 runner  staff   193296 Dec 29 19:50 list-opened-new.png
+-rw-r--r--@  1 runner  staff   194541 Dec 29 19:49 list-start.png
+-rw-r--r--@  1 runner  staff   192269 Dec 29 19:50 list-two-off.png
+-rw-r--r--@  1 runner  staff   188828 Dec 29 19:49 menu-light.png
+-rw-r--r--@  1 runner  staff   196693 Dec 29 20:06 menu-snoozed-every-minute.png
+-rw-r--r--@  1 runner  staff   189603 Dec 29 19:48 menu.png
+-rw-r--r--@  1 runner  staff   232325 Dec 29 20:04 mic-call.png
+-rw-r--r--@  1 runner  staff   229271 Dec 29 20:03 mic-siri-listening.png
+-rw-r--r--@  1 runner  staff   193450 Dec 29 19:48 new-alarm.png
+-rw-r--r--@  1 runner  staff   193432 Dec 29 19:49 new-from-menu.png
+-rw-r--r--@  1 runner  staff   166578 Dec 29 19:49 options.png
+-rw-r--r--@  1 runner  staff     2560 Dec 29 19:51 pointer-every-arrows.png
+-rw-r--r--@  1 runner  staff     2652 Dec 29 19:51 pointer-every-text.png
+-rw-r--r--@  1 runner  staff     3517 Dec 29 19:51 pointer-until-arrows.png
+-rw-r--r--@  1 runner  staff   229104 Dec 29 20:02 preview-after.png
+-rw-r--r--@  1 runner  staff     4512 Dec 29 20:02 preview-log.txt
+-rw-r--r--@  1 runner  staff   228673 Dec 29 20:02 preview-note-gone.png
+-rw-r--r--@  1 runner  staff   232292 Dec 29 20:02 preview-note-long.png
+-rw-r--r--@  1 runner  staff   231232 Dec 29 20:02 preview-note-muted.png
+-rw-r--r--@  1 runner  staff   244302 Dec 29 20:01 preview-popup-open.png
+-rw-r--r--@  1 runner  staff   184442 Dec 29 19:49 reopen.png
+-rw-r--r--@  1 runner  staff     6469 Dec 29 20:00 ring-log.txt
+-rw-r--r--@  1 runner  staff   207906 Dec 29 20:11 ring-with-list-open.png
+-rw-r--r--@  1 runner  staff   160977 Dec 29 19:54 ringing.png
+
+BUILD SUCCEEDED

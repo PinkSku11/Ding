@@ -1,0 +1,77 @@
+1798574514.415225 picked Glass (was Glass)
+1798574514.670476 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+1798574514.67339 volume saved 0.30 muted false
+1798574514.932123 preview played sound Glass volume 0.80 plays 2 times
+1798574518.3205318 player finished ok after 3.39s 
+1798574518.32098 preview stopped (it ended) after 3.39s
+1798574518.327376 volume restored 0.30
+1798574518.49818 picked Hero (was Glass)
+1798574518.516417 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+1798574518.519285 volume saved 0.30 muted false
+1798574518.611497 preview played sound Hero volume 0.80 plays 2 times
+1798574520.8178802 player finished ok after 2.21s 
+1798574520.81826 preview stopped (it ended) after 2.21s
+1798574520.823637 volume restored 0.30
+1798574522.9028769 picked Morse (was Hero)
+1798574522.926931 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+1798574522.929565 volume saved 0.30 muted false
+1798574523.008316 preview played sound Morse volume 0.80 plays 2 times
+1798574524.505835 player finished ok after 1.50s 
+1798574524.506188 preview stopped (it ended) after 1.50s
+1798574524.5130439 volume restored 0.30
+1798574525.140424 picked Ping (was Morse)
+1798574525.1556358 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+1798574525.1596088 volume saved 0.30 muted false
+1798574525.22559 preview played sound Ping volume 0.80 plays 2 times
+1798574528.154839 picked Pop (was Ping)
+1798574528.1555882 preview stopped (a new one started) after 2.93s
+1798574528.180218 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+1798574528.180653 volume kept 0.30
+1798574528.2219338 preview played sound Pop volume 0.80 plays 2 times
+1798574530.602917 picked Purr (was Pop)
+1798574530.6035 preview stopped (a new one started) after 2.38s
+1798574530.630019 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+1798574530.630583 volume kept 0.30
+1798574530.6711612 preview played sound Purr volume 0.80 plays 2 times
+1798574532.274075 player finished ok after 1.60s 
+1798574532.274663 preview stopped (it ended) after 1.60s
+1798574532.2806711 volume restored 0.30
+1798574532.818646 picked Sosumi (was Purr)
+1798574532.842032 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.8
+1798574532.8448439 volume saved 0.30 muted false
+1798574532.923425 preview played sound Sosumi volume 0.80 plays 2 times
+1798574535.114011 slider pressed at 0.80
+1798574536.085289 player finished ok after 3.16s 
+1798574536.085876 preview stopped (it ended) after 3.16s
+1798574536.104969 volume restored 0.30
+1798574536.159814 slider let go at 0.22
+1798574536.173604 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.22105263
+1798574536.175967 volume saved 0.30 muted false
+1798574536.264441 preview played sound Sosumi volume 0.22 plays 1 times
+1798574537.8844419 player finished ok after 1.62s 
+1798574537.884777 preview stopped (it ended) after 1.62s
+1798574537.89028 volume restored 0.30
+1798574538.582282 slider pressed at 0.22
+1798574539.386637 slider let go at 0.64
+1798574539.401235 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.6421053
+1798574539.4038 volume saved 0.30 muted false
+1798574539.4872808 preview played sound Sosumi volume 0.64 plays 1 times
+1798574541.1127481 player finished ok after 1.63s 
+1798574541.113303 preview stopped (it ended) after 1.63s
+1798574541.118757 volume restored 0.30
+1798574541.620319 slider pressed at 0.64
+1798574541.739716 slider let go at 0.49
+1798574541.751046 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.49473685
+1798574541.754029 volume saved 0.30 muted false
+1798574541.82026 preview played sound Sosumi volume 0.49 plays 1 times
+1798574543.4449859 player finished ok after 1.62s 
+1798574543.445311 preview stopped (it ended) after 1.63s
+1798574543.449692 volume restored 0.30
+1798574544.183866 slider pressed at 0.49
+1798574544.885191 slider let go at 0.02
+1798574544.896851 sound 6F1C1D2E-0000-4000-8000-000000000001 to Null_Audio_Device worn false level 0.021052632
+1798574544.898972 volume saved 0.30 muted false
+1798574544.966511 preview played sound Sosumi volume 0.02 plays 1 times
+1798574546.5914202 player finished ok after 1.62s 
+1798574546.591679 preview stopped (it ended) after 1.63s
+1798574546.5961351 volume restored 0.30
