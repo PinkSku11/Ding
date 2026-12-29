@@ -509,6 +509,7 @@ final class AlarmRowView: NSView {
     }
 
     private func switched(_ on: Bool) {
+        RingLog.write("trace flip \(on ? "on" : "off")")
         updateName(on: on)
         // Save once the knob has settled, so nothing on the main thread interrupts the animation, and so a quick
         // second click still finds the switch in its place. Saving brings the open list up to date.

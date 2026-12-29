@@ -1,0 +1,48 @@
+name: Count clicks
+
+on:
+  push:
+    branches: [try-clicks]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: try-clicks
+  cancel-in-progress: true
+
+jobs:
+  count:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: macos-26-intel, version: new, results: try-clicks-new1 }
+          - { os: macos-26-intel, version: new, results: try-clicks-new2 }
+          - { os: macos-26-intel, version: old, results: try-clicks-old }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RESULTS: ${{ matrix.results }}
+      VERSION: ${{ matrix.version }}
+    steps:
+      - name: Get the code
+        run: |
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" src
+          cd src && git fetch -q --depth 1 origin 8a18ae80164e372e9bd05264107034894be0b08b
+      - name: Build and count
+        run: |
+          latest="$(ls -d /Applications/Xcode_*.app 2>/dev/null | grep -v -i beta | sort -V | tail -n 1)"
+          if [ -n "$latest" ]; then sudo xcode-select -s "$latest"; fi
+          cd src && bash ci/try-clicks.sh 2>&1 | tee -a build.log; exit "${PIPESTATUS[0]}"
+      - name: Publish
+        if: always()
+        run: |
+          cd src && mkdir -p out && cp build.log out/ 2>/dev/null
+          [ -f out/status.txt ] || echo failure > out/status.txt
+          echo "$GITHUB_SHA" >> out/status.txt
+          cd out && git init -q && git checkout -q -b "$RESULTS"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Results of ${GITHUB_SHA}"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$RESULTS"
